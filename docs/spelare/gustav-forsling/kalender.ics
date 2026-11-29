@@ -60,14 +60,13 @@ URL:https://patv.se/match/washington-capitals-florida-panthers-27-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020416@patv.se
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T000000
 DTEND;TZID=Europe/Stockholm:20261129T030000
-SUMMARY:Florida Panthers – Tampa Bay Lightning (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Gustav Forsling\, Jacob Markström\, Dennis Hildeby\, Pontus Holmberg
- \, Victor Hedman. https://patv.se/match/florida-panthers-tampa-bay-lightni
- ng-28-nov/
+SUMMARY:Florida Panthers – Tampa Bay Lightning 1–2
+DESCRIPTION:NHL. Slutresultat 1–2. Svenskar: Gustav Forsling\, Jacob Mark
+ strom\, Dennis Hildeby\, Pontus Holmberg\, Victor Hedman. https://patv.se/
+ match/florida-panthers-tampa-bay-lightning-28-nov/
 URL:https://patv.se/match/florida-panthers-tampa-bay-lightning-28-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -92,5 +91,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Oliver Ekman Larsson\, William Nylander\, Gustav Forsling\, Jacob Mar
  kström. https://patv.se/match/toronto-maple-leafs-florida-panthers-3-dec/
 URL:https://patv.se/match/toronto-maple-leafs-florida-panthers-3-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020465@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T190000
+DTEND;TZID=Europe/Stockholm:20261205T220000
+SUMMARY:Montréal Canadiens – Florida Panthers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Engström\, Oliver Kapanen\, Gustav Forsling\, Jacob Markström.
+  https://patv.se/match/montreal-canadiens-florida-panthers-5-dec/
+URL:https://patv.se/match/montreal-canadiens-florida-panthers-5-dec/
 END:VEVENT
 END:VCALENDAR

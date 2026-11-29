@@ -92,4 +92,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  /match/boston-bruins-colorado-avalanche-1-dec/
 URL:https://patv.se/match/boston-bruins-colorado-avalanche-1-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020464@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T190000
+DTEND;TZID=Europe/Stockholm:20261205T220000
+SUMMARY:Boston Bruins – Detroit Red Wings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Lindholm\, Hampus Lindholm\, Albert Johansson\, Andreas Englund
+ \, Anton Johansson\, Lucas Raymond\, Viktor Arvidsson\, William Wallinder.
+  https://patv.se/match/boston-bruins-detroit-red-wings-5-dec/
+URL:https://patv.se/match/boston-bruins-detroit-red-wings-5-dec/
+END:VEVENT
 END:VCALENDAR

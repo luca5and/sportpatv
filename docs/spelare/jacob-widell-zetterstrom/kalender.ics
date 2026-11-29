@@ -46,12 +46,22 @@ URL:https://patv.se/match/wolverhampton-derby-county-24-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:561971@patv.se
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261128T160000
 DTEND;TZID=Europe/Stockholm:20261128T180000
-SUMMARY:Derby County – Watford (Viaplay)
-DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jacob Widell Zet
- terström. https://patv.se/match/derby-county-watford-28-nov/
+SUMMARY:Derby County – Watford 0–0
+DESCRIPTION:Championship. Slutresultat 0–0. Svenskar: Jacob Widell Zetter
+ ström. https://patv.se/match/derby-county-watford-28-nov/
 URL:https://patv.se/match/derby-county-watford-28-nov/
+END:VEVENT
+BEGIN:VEVENT
+UID:561988@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T133000
+DTEND;TZID=Europe/Stockholm:20261205T153000
+SUMMARY:Middlesbrough – Derby County (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jacob Widell Zet
+ terström. https://patv.se/match/middlesbrough-derby-county-5-dec/
+URL:https://patv.se/match/middlesbrough-derby-county-5-dec/
 END:VEVENT
 END:VCALENDAR

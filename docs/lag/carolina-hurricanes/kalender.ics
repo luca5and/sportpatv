@@ -70,14 +70,13 @@ URL:https://patv.se/match/tampa-bay-lightning-carolina-hurricanes-25-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020421@patv.se
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
 DTEND;TZID=Europe/Stockholm:20261129T040000
-SUMMARY:Carolina Hurricanes – Ottawa Senators (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: André Burakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel Ersson
- \, William Eklund. https://patv.se/match/carolina-hurricanes-ottawa-senato
- rs-28-nov/
+SUMMARY:Carolina Hurricanes – Ottawa Senators 3–2
+DESCRIPTION:NHL. Slutresultat 3–2. Svenskar: Andre Burakovsky\, Fabian Ze
+ tterlund\, Linus Ullmark\, Samuel Ersson\, William Eklund. https://patv.se
+ /match/carolina-hurricanes-ottawa-senators-28-nov/
 URL:https://patv.se/match/carolina-hurricanes-ottawa-senators-28-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -102,5 +101,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Isac Lundeström. https://patv.se/match/carolina-hurricanes-columbus-
  blue-jackets-3-dec/
 URL:https://patv.se/match/carolina-hurricanes-columbus-blue-jackets-3-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020471@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T010000
+DTEND;TZID=Europe/Stockholm:20261206T040000
+SUMMARY:Carolina Hurricanes – Toronto Maple Leafs (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Oliver Ekman Larsson\, William Nylander. https://patv.se/match/caroli
+ na-hurricanes-toronto-maple-leafs-5-dec/
+URL:https://patv.se/match/carolina-hurricanes-toronto-maple-leafs-5-dec/
 END:VEVENT
 END:VCALENDAR

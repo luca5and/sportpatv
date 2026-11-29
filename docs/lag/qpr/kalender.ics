@@ -24,4 +24,14 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:561986@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T160000
+DTEND;TZID=Europe/Stockholm:20261205T180000
+SUMMARY:Stoke – QPR (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Svante Ingelsson
+ \, Viktor Johansson. https://patv.se/match/stoke-qpr-5-dec/
+URL:https://patv.se/match/stoke-qpr-5-dec/
+END:VEVENT
 END:VCALENDAR

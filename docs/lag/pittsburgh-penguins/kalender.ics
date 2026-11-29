@@ -82,15 +82,15 @@ URL:https://patv.se/match/buffalo-sabres-pittsburgh-penguins-27-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020420@patv.se
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
 DTEND;TZID=Europe/Stockholm:20261129T040000
-SUMMARY:Pittsburgh Penguins – Toronto Maple Leafs (Viaplay eller Disney+?
- )
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Elmer Söderblom\, Erik Karlsson\, Rickard Rakell\, Oliver Ekman Lars
- son\, William Nylander. https://patv.se/match/pittsburgh-penguins-toronto-
- maple-leafs-28-nov/
+SUMMARY:Pittsburgh Penguins – Toronto Maple Leafs 3–2 efter förlängni
+ ng
+DESCRIPTION:NHL. Slutresultat 3–2 efter förlängning. Svenskar: Elmer So
+ derblom\, Erik Karlsson\, Rickard Rakell\, Oliver Ekman-Larsson\, William 
+ Nylander. https://patv.se/match/pittsburgh-penguins-toronto-maple-leafs-28
+ -nov/
 URL:https://patv.se/match/pittsburgh-penguins-toronto-maple-leafs-28-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -116,5 +116,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  mer Söderblom\, Erik Karlsson\, Rickard Rakell. https://patv.se/match/st-
  louis-blues-pittsburgh-penguins-2-dec/
 URL:https://patv.se/match/st-louis-blues-pittsburgh-penguins-2-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020467@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T210000
+DTEND;TZID=Europe/Stockholm:20261206T000000
+SUMMARY:Pittsburgh Penguins – New Jersey Devils (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elmer Söderblom\, Erik Karlsson\, Rickard Rakell\, Jesper Boqvist\, 
+ Jesper Bratt. https://patv.se/match/pittsburgh-penguins-new-jersey-devils-
+ 5-dec/
+URL:https://patv.se/match/pittsburgh-penguins-new-jersey-devils-5-dec/
 END:VEVENT
 END:VCALENDAR

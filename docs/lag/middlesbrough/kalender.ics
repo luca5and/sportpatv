@@ -44,4 +44,14 @@ DESCRIPTION:Championship. Slutresultat 2–1. Svenskar: Melker Widell. http
  s://patv.se/match/middlesbrough-swansea-24-nov/
 URL:https://patv.se/match/middlesbrough-swansea-24-nov/
 END:VEVENT
+BEGIN:VEVENT
+UID:561988@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T133000
+DTEND;TZID=Europe/Stockholm:20261205T153000
+SUMMARY:Middlesbrough – Derby County (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jacob Widell Zet
+ terström. https://patv.se/match/middlesbrough-derby-county-5-dec/
+URL:https://patv.se/match/middlesbrough-derby-county-5-dec/
+END:VEVENT
 END:VCALENDAR

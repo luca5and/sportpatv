@@ -75,15 +75,14 @@ URL:https://patv.se/match/columbus-blue-jackets-detroit-red-wings-27-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020417@patv.se
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
 DTEND;TZID=Europe/Stockholm:20261129T040000
-SUMMARY:Detroit Red Wings – Nashville Predators (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Albert Johansson\, Andreas Englund\, Anton Johansson\, Lucas Raymond\
- , Viktor Arvidsson\, William Wallinder\, Adam Edström\, Adam Wilsby\, Fil
- ip Forsberg\, Nils Höglander. https://patv.se/match/detroit-red-wings-nas
- hville-predators-28-nov/
+SUMMARY:Detroit Red Wings – Nashville Predators 2–3
+DESCRIPTION:NHL. Slutresultat 2–3. Svenskar: Albert Johansson\, Andreas E
+ nglund\, Anton Johansson\, Lucas Raymond\, Viktor Arvidsson\, William Wall
+ inder\, Adam Edstrom\, Adam Wilsby\, Filip Forsberg\, Nils Hoglander. http
+ s://patv.se/match/detroit-red-wings-nashville-predators-28-nov/
 URL:https://patv.se/match/detroit-red-wings-nashville-predators-28-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -109,5 +108,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  , Viktor Arvidsson\, William Wallinder\, Gabriel Landeskog. https://patv.s
  e/match/detroit-red-wings-colorado-avalanche-3-dec/
 URL:https://patv.se/match/detroit-red-wings-colorado-avalanche-3-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020464@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T190000
+DTEND;TZID=Europe/Stockholm:20261205T220000
+SUMMARY:Boston Bruins – Detroit Red Wings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Lindholm\, Hampus Lindholm\, Albert Johansson\, Andreas Englund
+ \, Anton Johansson\, Lucas Raymond\, Viktor Arvidsson\, William Wallinder.
+  https://patv.se/match/boston-bruins-detroit-red-wings-5-dec/
+URL:https://patv.se/match/boston-bruins-detroit-red-wings-5-dec/
 END:VEVENT
 END:VCALENDAR

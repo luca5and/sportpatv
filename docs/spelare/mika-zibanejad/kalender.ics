@@ -58,13 +58,13 @@ URL:https://patv.se/match/chicago-blackhawks-new-york-rangers-27-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020419@patv.se
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
 DTEND;TZID=Europe/Stockholm:20261129T040000
-SUMMARY:New York Rangers – Calgary Flames (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Marcus Pettersson\, Mika Zibanejad\, Mikael Backlund. https://patv.se
- /match/new-york-rangers-calgary-flames-28-nov/
+SUMMARY:New York Rangers – Calgary Flames 1–0
+DESCRIPTION:NHL. Slutresultat 1–0. Svenskar: Marcus Pettersson\, Mika Zib
+ anejad\, Mikael Backlund. https://patv.se/match/new-york-rangers-calgary-f
+ lames-28-nov/
 URL:https://patv.se/match/new-york-rangers-calgary-flames-28-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -88,5 +88,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Marcus Pettersson\, Mika Zibanejad\, Alexander Wennberg\, Ivar Stenbe
  rg. https://patv.se/match/new-york-rangers-san-jose-sharks-3-dec/
 URL:https://patv.se/match/new-york-rangers-san-jose-sharks-3-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020470@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T010000
+DTEND;TZID=Europe/Stockholm:20261206T040000
+SUMMARY:New York Rangers – Colorado Avalanche (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Marcus Pettersson\, Mika Zibanejad\, Gabriel Landeskog. https://patv.
+ se/match/new-york-rangers-colorado-avalanche-5-dec/
+URL:https://patv.se/match/new-york-rangers-colorado-avalanche-5-dec/
 END:VEVENT
 END:VCALENDAR

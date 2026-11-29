@@ -81,13 +81,13 @@ URL:https://patv.se/match/new-jersey-devils-calgary-flames-27-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020419@patv.se
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
 DTEND;TZID=Europe/Stockholm:20261129T040000
-SUMMARY:New York Rangers – Calgary Flames (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Marcus Pettersson\, Mika Zibanejad\, Mikael Backlund. https://patv.se
- /match/new-york-rangers-calgary-flames-28-nov/
+SUMMARY:New York Rangers – Calgary Flames 1–0
+DESCRIPTION:NHL. Slutresultat 1–0. Svenskar: Marcus Pettersson\, Mika Zib
+ anejad\, Mikael Backlund. https://patv.se/match/new-york-rangers-calgary-f
+ lames-28-nov/
 URL:https://patv.se/match/new-york-rangers-calgary-flames-28-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -112,5 +112,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Mikael Backlund\, Noah Östlund\, Rasmus Dahlin. https://patv.se/matc
  h/calgary-flames-buffalo-sabres-3-dec/
 URL:https://patv.se/match/calgary-flames-buffalo-sabres-3-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020468@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T213000
+DTEND;TZID=Europe/Stockholm:20261206T003000
+SUMMARY:Calgary Flames – Washington Capitals (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Mikael Backlund\, Rasmus Sandin\, Timothy Liljegren. https://patv.se/
+ match/calgary-flames-washington-capitals-5-dec/
+URL:https://patv.se/match/calgary-flames-washington-capitals-5-dec/
 END:VEVENT
 END:VCALENDAR

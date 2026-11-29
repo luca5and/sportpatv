@@ -70,13 +70,13 @@ URL:https://patv.se/match/philadelphia-flyers-vancouver-canucks-27-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020423@patv.se
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T013000
 DTEND;TZID=Europe/Stockholm:20261129T043000
-SUMMARY:Philadelphia Flyers – New York Islanders (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Emil Heineman\, Simon Holmström\, Victor Eklund. https://patv.se/mat
- ch/philadelphia-flyers-new-york-islanders-28-nov/
+SUMMARY:Philadelphia Flyers – New York Islanders 1–2
+DESCRIPTION:NHL. Slutresultat 1–2. Svenskar: Emil Heineman\, Simon Holmst
+ rom\, Victor Eklund. https://patv.se/match/philadelphia-flyers-new-york-is
+ landers-28-nov/
 URL:https://patv.se/match/philadelphia-flyers-new-york-islanders-28-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -101,5 +101,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Emil Heineman\, Simon Holmström\, Victor Eklund. https://patv.se/mat
  ch/philadelphia-flyers-new-york-islanders-3-dec/
 URL:https://patv.se/match/philadelphia-flyers-new-york-islanders-3-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020473@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T020000
+DTEND;TZID=Europe/Stockholm:20261206T050000
+SUMMARY:Minnesota Wild – Philadelphia Flyers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Filip Gustavsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin
+ . https://patv.se/match/minnesota-wild-philadelphia-flyers-5-dec/
+URL:https://patv.se/match/minnesota-wild-philadelphia-flyers-5-dec/
 END:VEVENT
 END:VCALENDAR

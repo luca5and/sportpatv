@@ -71,14 +71,13 @@ URL:https://patv.se/match/tampa-bay-lightning-ottawa-senators-27-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020416@patv.se
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T000000
 DTEND;TZID=Europe/Stockholm:20261129T030000
-SUMMARY:Florida Panthers – Tampa Bay Lightning (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Gustav Forsling\, Jacob Markström\, Dennis Hildeby\, Pontus Holmberg
- \, Victor Hedman. https://patv.se/match/florida-panthers-tampa-bay-lightni
- ng-28-nov/
+SUMMARY:Florida Panthers – Tampa Bay Lightning 1–2
+DESCRIPTION:NHL. Slutresultat 1–2. Svenskar: Gustav Forsling\, Jacob Mark
+ strom\, Dennis Hildeby\, Pontus Holmberg\, Victor Hedman. https://patv.se/
+ match/florida-panthers-tampa-bay-lightning-28-nov/
 URL:https://patv.se/match/florida-panthers-tampa-bay-lightning-28-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -93,5 +92,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  Victor Hedman. https://patv.se/match/montreal-canadiens-tampa-bay-lightnin
  g-2-dec/
 URL:https://patv.se/match/montreal-canadiens-tampa-bay-lightning-2-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020469@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T010000
+DTEND;TZID=Europe/Stockholm:20261206T040000
+SUMMARY:Ottawa Senators – Tampa Bay Lightning (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: André Burakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel Ersson
+ \, William Eklund\, Dennis Hildeby\, Pontus Holmberg\, Victor Hedman. http
+ s://patv.se/match/ottawa-senators-tampa-bay-lightning-5-dec/
+URL:https://patv.se/match/ottawa-senators-tampa-bay-lightning-5-dec/
 END:VEVENT
 END:VCALENDAR

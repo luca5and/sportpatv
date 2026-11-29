@@ -36,13 +36,23 @@ URL:https://patv.se/match/tottenham-ipswich-town-21-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:560653@patv.se
-DTSTAMP:20261126T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261128T183000
 DTEND;TZID=Europe/Stockholm:20261128T203000
-SUMMARY:Ipswich Town – Aston Villa (Viaplay)
-DESCRIPTION:Premier League. TV i Sverige: Viaplay (bör sändas). Svenskar:
-  Victor Nilsson Lindelöf. https://patv.se/match/ipswich-town-aston-villa-
- 28-nov/
+SUMMARY:Ipswich Town – Aston Villa 2–2
+DESCRIPTION:Premier League. Slutresultat 2–2. Svenskar: Victor Nilsson-Li
+ ndelöf. https://patv.se/match/ipswich-town-aston-villa-28-nov/
 URL:https://patv.se/match/ipswich-town-aston-villa-28-nov/
+END:VEVENT
+BEGIN:VEVENT
+UID:560674@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T160000
+DTEND;TZID=Europe/Stockholm:20261205T180000
+SUMMARY:Leeds United – Ipswich Town (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Gabriel Gudmundsson. https://patv.se/match/leeds-unite
+ d-ipswich-town-5-dec/
+URL:https://patv.se/match/leeds-united-ipswich-town-5-dec/
 END:VEVENT
 END:VCALENDAR

@@ -79,13 +79,12 @@ URL:https://patv.se/match/nashville-predators-utah-mammoth-27-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020424@patv.se
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T020000
 DTEND;TZID=Europe/Stockholm:20261129T050000
-SUMMARY:Dallas Stars – Utah Mammoth (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Nils Lundkvist\, Oskar Bäck\, Kevin Stenlund. https://patv.se/match/
- dallas-stars-utah-mammoth-28-nov/
+SUMMARY:Dallas Stars – Utah Mammoth 7–4
+DESCRIPTION:NHL. Slutresultat 7–4. Svenskar: Nils Lundkvist\, Oskar Bäck
+ \, Kevin Stenlund. https://patv.se/match/dallas-stars-utah-mammoth-28-nov/
 URL:https://patv.se/match/dallas-stars-utah-mammoth-28-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -120,5 +119,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Rasmus Andersson\, Victor Olofsson\, William Karlsson\, Kevin Stenlun
  d. https://patv.se/match/vegas-golden-knights-utah-mammoth-3-dec/
 URL:https://patv.se/match/vegas-golden-knights-utah-mammoth-3-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020474@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T040000
+DTEND;TZID=Europe/Stockholm:20261206T070000
+SUMMARY:Los Angeles Kings – Utah Mammoth (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adrian Kempe\, Andre Lee\, Anton Forsberg\, Erik Gustafsson\, Kevin S
+ tenlund. https://patv.se/match/los-angeles-kings-utah-mammoth-5-dec/
+URL:https://patv.se/match/los-angeles-kings-utah-mammoth-5-dec/
 END:VEVENT
 END:VCALENDAR

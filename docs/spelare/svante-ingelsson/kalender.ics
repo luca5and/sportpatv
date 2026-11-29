@@ -46,12 +46,22 @@ URL:https://patv.se/match/stoke-millwall-25-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:561974@patv.se
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261128T160000
 DTEND;TZID=Europe/Stockholm:20261128T180000
-SUMMARY:West Ham – Stoke (Viaplay)
-DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Svante Ingelsson
- \, Viktor Johansson. https://patv.se/match/west-ham-stoke-28-nov/
+SUMMARY:West Ham – Stoke 1–0
+DESCRIPTION:Championship. Slutresultat 1–0. Svenskar: Svante Ingelsson\, 
+ Viktor Johansson. https://patv.se/match/west-ham-stoke-28-nov/
 URL:https://patv.se/match/west-ham-stoke-28-nov/
+END:VEVENT
+BEGIN:VEVENT
+UID:561986@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T160000
+DTEND;TZID=Europe/Stockholm:20261205T180000
+SUMMARY:Stoke – QPR (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Svante Ingelsson
+ \, Viktor Johansson. https://patv.se/match/stoke-qpr-5-dec/
+URL:https://patv.se/match/stoke-qpr-5-dec/
 END:VEVENT
 END:VCALENDAR

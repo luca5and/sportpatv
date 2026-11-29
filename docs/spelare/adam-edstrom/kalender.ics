@@ -60,15 +60,14 @@ URL:https://patv.se/match/nashville-predators-utah-mammoth-27-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020417@patv.se
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
 DTEND;TZID=Europe/Stockholm:20261129T040000
-SUMMARY:Detroit Red Wings – Nashville Predators (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Albert Johansson\, Andreas Englund\, Anton Johansson\, Lucas Raymond\
- , Viktor Arvidsson\, William Wallinder\, Adam Edström\, Adam Wilsby\, Fil
- ip Forsberg\, Nils Höglander. https://patv.se/match/detroit-red-wings-nas
- hville-predators-28-nov/
+SUMMARY:Detroit Red Wings – Nashville Predators 2–3
+DESCRIPTION:NHL. Slutresultat 2–3. Svenskar: Albert Johansson\, Andreas E
+ nglund\, Anton Johansson\, Lucas Raymond\, Viktor Arvidsson\, William Wall
+ inder\, Adam Edstrom\, Adam Wilsby\, Filip Forsberg\, Nils Hoglander. http
+ s://patv.se/match/detroit-red-wings-nashville-predators-28-nov/
 URL:https://patv.se/match/detroit-red-wings-nashville-predators-28-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -95,5 +94,18 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  n Frondell. https://patv.se/match/nashville-predators-chicago-blackhawks-3
  -dec/
 URL:https://patv.se/match/nashville-predators-chicago-blackhawks-3-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020466@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T200000
+DTEND;TZID=Europe/Stockholm:20261205T230000
+SUMMARY:Nashville Predators – Columbus Blue Jackets (Viaplay eller Disney
+ +?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils Höglander\, Isac
+  Lundeström. https://patv.se/match/nashville-predators-columbus-blue-jack
+ ets-5-dec/
+URL:https://patv.se/match/nashville-predators-columbus-blue-jackets-5-dec/
 END:VEVENT
 END:VCALENDAR

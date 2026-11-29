@@ -34,4 +34,15 @@ DESCRIPTION:Premier League. TV i Sverige: Viaplay (bör sändas). Svenskar:
   Elliot Stroud. https://patv.se/match/crystal-palace-hull-city-29-nov/
 URL:https://patv.se/match/crystal-palace-hull-city-29-nov/
 END:VEVENT
+BEGIN:VEVENT
+UID:560679@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T160000
+DTEND;TZID=Europe/Stockholm:20261205T180000
+SUMMARY:Aston Villa – Crystal Palace (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Victor Nilsson Lindelöf. https://patv.se/match/aston-
+ villa-crystal-palace-5-dec/
+URL:https://patv.se/match/aston-villa-crystal-palace-5-dec/
+END:VEVENT
 END:VCALENDAR

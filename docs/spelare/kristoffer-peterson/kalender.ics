@@ -44,4 +44,14 @@ DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Kristoffer Peterso
  n\, Marcus Linday. https://patv.se/match/sittard-heerenveen-29-nov/
 URL:https://patv.se/match/sittard-heerenveen-29-nov/
 END:VEVENT
+BEGIN:VEVENT
+UID:558813@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T210000
+DTEND;TZID=Europe/Stockholm:20261205T230000
+SUMMARY:Sittard – Zwolle (Viaplay)
+DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Kristoffer Peterso
+ n. https://patv.se/match/sittard-zwolle-5-dec/
+URL:https://patv.se/match/sittard-zwolle-5-dec/
+END:VEVENT
 END:VCALENDAR

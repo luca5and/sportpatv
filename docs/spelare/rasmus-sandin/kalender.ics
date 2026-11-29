@@ -70,14 +70,13 @@ URL:https://patv.se/match/washington-capitals-florida-panthers-27-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020422@patv.se
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
 DTEND;TZID=Europe/Stockholm:20261129T040000
-SUMMARY:St. Louis Blues – Washington Capitals (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Calle Rosén\, Jonatan Berggren\, Otto Stenberg\, Philip Broberg\, Ra
- smus Sandin\, Timothy Liljegren. https://patv.se/match/st-louis-blues-wash
- ington-capitals-28-nov/
+SUMMARY:St. Louis Blues – Washington Capitals 1–4
+DESCRIPTION:NHL. Slutresultat 1–4. Svenskar: Calle Rosen\, Jonatan Berggr
+ en\, Otto Stenberg\, Philip Broberg\, Rasmus Sandin\, Timothy Liljegren. h
+ ttps://patv.se/match/st-louis-blues-washington-capitals-28-nov/
 URL:https://patv.se/match/st-louis-blues-washington-capitals-28-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -104,5 +103,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
   Timothy Liljegren. https://patv.se/match/edmonton-oilers-washington-capit
  als-3-dec/
 URL:https://patv.se/match/edmonton-oilers-washington-capitals-3-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020468@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T213000
+DTEND;TZID=Europe/Stockholm:20261206T003000
+SUMMARY:Calgary Flames – Washington Capitals (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Mikael Backlund\, Rasmus Sandin\, Timothy Liljegren. https://patv.se/
+ match/calgary-flames-washington-capitals-5-dec/
+URL:https://patv.se/match/calgary-flames-washington-capitals-5-dec/
 END:VEVENT
 END:VCALENDAR

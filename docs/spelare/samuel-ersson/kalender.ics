@@ -84,14 +84,13 @@ URL:https://patv.se/match/tampa-bay-lightning-ottawa-senators-27-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020421@patv.se
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
 DTEND;TZID=Europe/Stockholm:20261129T040000
-SUMMARY:Carolina Hurricanes – Ottawa Senators (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: André Burakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel Ersson
- \, William Eklund. https://patv.se/match/carolina-hurricanes-ottawa-senato
- rs-28-nov/
+SUMMARY:Carolina Hurricanes – Ottawa Senators 3–2
+DESCRIPTION:NHL. Slutresultat 3–2. Svenskar: Andre Burakovsky\, Fabian Ze
+ tterlund\, Linus Ullmark\, Samuel Ersson\, William Eklund. https://patv.se
+ /match/carolina-hurricanes-ottawa-senators-28-nov/
 URL:https://patv.se/match/carolina-hurricanes-ottawa-senators-28-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -118,5 +117,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  \, William Eklund\, Jesper Boqvist\, Jesper Bratt. https://patv.se/match/o
  ttawa-senators-new-jersey-devils-3-dec/
 URL:https://patv.se/match/ottawa-senators-new-jersey-devils-3-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020469@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T010000
+DTEND;TZID=Europe/Stockholm:20261206T040000
+SUMMARY:Ottawa Senators – Tampa Bay Lightning (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: André Burakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel Ersson
+ \, William Eklund\, Dennis Hildeby\, Pontus Holmberg\, Victor Hedman. http
+ s://patv.se/match/ottawa-senators-tampa-bay-lightning-5-dec/
+URL:https://patv.se/match/ottawa-senators-tampa-bay-lightning-5-dec/
 END:VEVENT
 END:VCALENDAR

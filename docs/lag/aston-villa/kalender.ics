@@ -48,13 +48,12 @@ URL:https://patv.se/match/galatasaray-aston-villa-24-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:560653@patv.se
-DTSTAMP:20261126T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261128T183000
 DTEND;TZID=Europe/Stockholm:20261128T203000
-SUMMARY:Ipswich Town – Aston Villa (Viaplay)
-DESCRIPTION:Premier League. TV i Sverige: Viaplay (bör sändas). Svenskar:
-  Victor Nilsson Lindelöf. https://patv.se/match/ipswich-town-aston-villa-
- 28-nov/
+SUMMARY:Ipswich Town – Aston Villa 2–2
+DESCRIPTION:Premier League. Slutresultat 2–2. Svenskar: Victor Nilsson-Li
+ ndelöf. https://patv.se/match/ipswich-town-aston-villa-28-nov/
 URL:https://patv.se/match/ipswich-town-aston-villa-28-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -67,5 +66,16 @@ DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
  räftat). Svenskar: Victor Nilsson Lindelöf. https://patv.se/match/aston-
  villa-everton-2-dec/
 URL:https://patv.se/match/aston-villa-everton-2-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:560679@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T160000
+DTEND;TZID=Europe/Stockholm:20261205T180000
+SUMMARY:Aston Villa – Crystal Palace (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Victor Nilsson Lindelöf. https://patv.se/match/aston-
+ villa-crystal-palace-5-dec/
+URL:https://patv.se/match/aston-villa-crystal-palace-5-dec/
 END:VEVENT
 END:VCALENDAR

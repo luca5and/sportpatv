@@ -123,4 +123,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  hlin. https://patv.se/match/vancouver-canucks-buffalo-sabres-4-dec/
 URL:https://patv.se/match/vancouver-canucks-buffalo-sabres-4-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020475@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T040000
+DTEND;TZID=Europe/Stockholm:20261206T070000
+SUMMARY:Vancouver Canucks – Dallas Stars (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Pettersson #25\, Elias Pettersson #40\, Jonathan Lekkerimäki\,
+  Liam Öhgren\, Linus Karlsson\, Tom Willander\, Nils Lundkvist\, Oskar B
+ äck. https://patv.se/match/vancouver-canucks-dallas-stars-5-dec/
+URL:https://patv.se/match/vancouver-canucks-dallas-stars-5-dec/
+END:VEVENT
 END:VCALENDAR

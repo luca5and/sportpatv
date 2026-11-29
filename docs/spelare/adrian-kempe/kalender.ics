@@ -72,13 +72,13 @@ URL:https://patv.se/match/anaheim-ducks-los-angeles-kings-27-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020426@patv.se
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T030000
 DTEND;TZID=Europe/Stockholm:20261129T060000
-SUMMARY:Los Angeles Kings – Anaheim Ducks (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adrian Kempe\, Andre Lee\, Anton Forsberg\, Erik Gustafsson\, Leo Car
- lsson. https://patv.se/match/los-angeles-kings-anaheim-ducks-28-nov/
+SUMMARY:Los Angeles Kings – Anaheim Ducks 5–4
+DESCRIPTION:NHL. Slutresultat 5–4. Svenskar: Adrian Kempe\, Andre Lee\, A
+ nton Forsberg\, Erik Gustafsson\, Leo Carlsson. https://patv.se/match/los-
+ angeles-kings-anaheim-ducks-28-nov/
 URL:https://patv.se/match/los-angeles-kings-anaheim-ducks-28-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -104,5 +104,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ustavsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin. https://pa
  tv.se/match/los-angeles-kings-minnesota-wild-3-dec/
 URL:https://patv.se/match/los-angeles-kings-minnesota-wild-3-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020474@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T040000
+DTEND;TZID=Europe/Stockholm:20261206T070000
+SUMMARY:Los Angeles Kings – Utah Mammoth (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adrian Kempe\, Andre Lee\, Anton Forsberg\, Erik Gustafsson\, Kevin S
+ tenlund. https://patv.se/match/los-angeles-kings-utah-mammoth-5-dec/
+URL:https://patv.se/match/los-angeles-kings-utah-mammoth-5-dec/
 END:VEVENT
 END:VCALENDAR

@@ -44,4 +44,14 @@ DESCRIPTION:La Liga. Slutresultat 1–3. Svenskar: Simon Eriksson. https://
  patv.se/match/levante-santander-27-nov/
 URL:https://patv.se/match/levante-santander-27-nov/
 END:VEVENT
+BEGIN:VEVENT
+UID:564772@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T140000
+DTEND;TZID=Europe/Stockholm:20261205T160000
+SUMMARY:Santander – Deportivo (Disney+)
+DESCRIPTION:La Liga. TV i Sverige: Disney+. Svenskar: Simon Eriksson. https
+ ://patv.se/match/santander-deportivo-5-dec/
+URL:https://patv.se/match/santander-deportivo-5-dec/
+END:VEVENT
 END:VCALENDAR

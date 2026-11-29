@@ -81,15 +81,13 @@ URL:https://patv.se/match/colorado-avalanche-montreal-canadiens-25-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020415@patv.se
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261128T220000
 DTEND;TZID=Europe/Stockholm:20261129T010000
-SUMMARY:Vegas Golden Knights – Montréal Canadiens (Viaplay eller Disney+
- ?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Rasmus Andersson\, Victor Olofsson\, William Karlsson\, Adam Engströ
- m\, Oliver Kapanen. https://patv.se/match/vegas-golden-knights-montreal-ca
- nadiens-28-nov/
+SUMMARY:Vegas Golden Knights – Montréal Canadiens 6–2
+DESCRIPTION:NHL. Slutresultat 6–2. Svenskar: Rasmus Andersson\, Victor Ol
+ ofsson\, William Karlsson\, Adam Engstrom\, Oliver Kapanen. https://patv.s
+ e/match/vegas-golden-knights-montreal-canadiens-28-nov/
 URL:https://patv.se/match/vegas-golden-knights-montreal-canadiens-28-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -115,5 +113,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  Victor Hedman. https://patv.se/match/montreal-canadiens-tampa-bay-lightnin
  g-2-dec/
 URL:https://patv.se/match/montreal-canadiens-tampa-bay-lightning-2-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020465@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T190000
+DTEND;TZID=Europe/Stockholm:20261205T220000
+SUMMARY:Montréal Canadiens – Florida Panthers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Engström\, Oliver Kapanen\, Gustav Forsling\, Jacob Markström.
+  https://patv.se/match/montreal-canadiens-florida-panthers-5-dec/
+URL:https://patv.se/match/montreal-canadiens-florida-panthers-5-dec/
 END:VEVENT
 END:VCALENDAR

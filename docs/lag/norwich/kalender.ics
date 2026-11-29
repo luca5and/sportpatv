@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:561973@patv.se
-DTSTAMP:20261122T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261128T133000
 DTEND;TZID=Europe/Stockholm:20261128T153000
-SUMMARY:Preston NE – Norwich (Viaplay)
-DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jusef Erabi. htt
- ps://patv.se/match/preston-ne-norwich-28-nov/
+SUMMARY:Preston NE – Norwich 1–1
+DESCRIPTION:Championship. Slutresultat 1–1. Svenskar: Jusef Erabi. https:
+ //patv.se/match/preston-ne-norwich-28-nov/
 URL:https://patv.se/match/preston-ne-norwich-28-nov/
 END:VEVENT
 END:VCALENDAR

@@ -56,4 +56,15 @@ DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
  n-hove-2-dec/
 URL:https://patv.se/match/bournemouth-brighton-hove-2-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:560680@patv.se
+DTSTAMP:20261129T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T183000
+DTEND;TZID=Europe/Stockholm:20261205T203000
+SUMMARY:Nottingham – Brighton Hove (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Yasin Ayari. https://patv.se/match/nottingham-brighton
+ -hove-5-dec/
+URL:https://patv.se/match/nottingham-brighton-hove-5-dec/
+END:VEVENT
 END:VCALENDAR
