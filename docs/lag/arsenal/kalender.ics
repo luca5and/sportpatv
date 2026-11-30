@@ -46,12 +46,12 @@ URL:https://patv.se/match/arsenal-dortmund-24-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:560654@patv.se
-DTSTAMP:20261126T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T173000
 DTEND;TZID=Europe/Stockholm:20261129T193000
-SUMMARY:Arsenal – Man City (Viaplay)
-DESCRIPTION:Premier League. TV i Sverige: Viaplay (bör sändas). Svenskar:
-  Viktor Gyökeres. https://patv.se/match/arsenal-man-city-29-nov/
+SUMMARY:Arsenal – Man City 2–2
+DESCRIPTION:Premier League. Slutresultat 2–2. Svenskar: Viktor Gyökeres.
+  https://patv.se/match/arsenal-man-city-29-nov/
 URL:https://patv.se/match/arsenal-man-city-29-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -64,5 +64,16 @@ DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
  räftat). Svenskar: Viktor Gyökeres. https://patv.se/match/brentford-arse
  nal-2-dec/
 URL:https://patv.se/match/brentford-arsenal-2-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:560672@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T173000
+DTEND;TZID=Europe/Stockholm:20261206T193000
+SUMMARY:Tottenham – Arsenal (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Dejan Kulusevski\, Lucas Bergvall\, Viktor Gyökeres. 
+ https://patv.se/match/tottenham-arsenal-6-dec/
+URL:https://patv.se/match/tottenham-arsenal-6-dec/
 END:VEVENT
 END:VCALENDAR

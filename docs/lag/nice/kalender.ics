@@ -44,4 +44,14 @@ DESCRIPTION:Ligue 1. Slutresultat 4–1. Svenskar: Isak Jansson. https://pa
  tv.se/match/nice-troyes-28-nov/
 URL:https://patv.se/match/nice-troyes-28-nov/
 END:VEVENT
+BEGIN:VEVENT
+UID:559607@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T204500
+DTEND;TZID=Europe/Stockholm:20261206T224500
+SUMMARY:Marseille – Nice (Viaplay)
+DESCRIPTION:Ligue 1. TV i Sverige: Viaplay. Svenskar: Isak Jansson. https:/
+ /patv.se/match/marseille-nice-6-dec/
+URL:https://patv.se/match/marseille-nice-6-dec/
+END:VEVENT
 END:VCALENDAR

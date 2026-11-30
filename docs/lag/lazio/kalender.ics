@@ -24,4 +24,14 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:558504@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T150000
+DTEND;TZID=Europe/Stockholm:20261206T170000
+SUMMARY:Lazio – Atalanta (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Isak Hien. https://p
+ atv.se/match/lazio-atalanta-6-dec/
+URL:https://patv.se/match/lazio-atalanta-6-dec/
+END:VEVENT
 END:VCALENDAR

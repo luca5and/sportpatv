@@ -24,4 +24,14 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:559607@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T204500
+DTEND;TZID=Europe/Stockholm:20261206T224500
+SUMMARY:Marseille – Nice (Viaplay)
+DESCRIPTION:Ligue 1. TV i Sverige: Viaplay. Svenskar: Isak Jansson. https:/
+ /patv.se/match/marseille-nice-6-dec/
+URL:https://patv.se/match/marseille-nice-6-dec/
+END:VEVENT
 END:VCALENDAR

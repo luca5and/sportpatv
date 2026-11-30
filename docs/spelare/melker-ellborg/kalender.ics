@@ -37,13 +37,13 @@ URL:https://patv.se/match/aston-villa-sunderland-21-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:560660@patv.se
-DTSTAMP:20261126T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T150500
 DTEND;TZID=Europe/Stockholm:20261129T170500
-SUMMARY:Sunderland – Tottenham (Viaplay)
-DESCRIPTION:Premier League. TV i Sverige: Viaplay (bör sändas). Svenskar:
-  Melker Ellborg\, Dejan Kulusevski\, Lucas Bergvall. https://patv.se/match
- /sunderland-tottenham-29-nov/
+SUMMARY:Sunderland – Tottenham 0–2
+DESCRIPTION:Premier League. Slutresultat 0–2. Svenskar: Melker Ellborg\, 
+ Dejan Kulusevski\, Lucas Bergvall. https://patv.se/match/sunderland-totten
+ ham-29-nov/
 URL:https://patv.se/match/sunderland-tottenham-29-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -56,5 +56,16 @@ DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
  räftat). Svenskar: Alexander Isak\, Melker Ellborg. https://patv.se/match
  /liverpool-sunderland-2-dec/
 URL:https://patv.se/match/liverpool-sunderland-2-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:560675@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T150000
+DTEND;TZID=Europe/Stockholm:20261206T170000
+SUMMARY:Newcastle – Sunderland (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Anthony Elanga\, Melker Ellborg. https://patv.se/match
+ /newcastle-sunderland-6-dec/
+URL:https://patv.se/match/newcastle-sunderland-6-dec/
 END:VEVENT
 END:VCALENDAR

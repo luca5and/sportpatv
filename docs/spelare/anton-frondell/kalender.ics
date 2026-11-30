@@ -81,14 +81,13 @@ URL:https://patv.se/match/chicago-blackhawks-new-york-rangers-27-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020428@patv.se
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T200000
 DTEND;TZID=Europe/Stockholm:20261129T230000
-SUMMARY:Chicago Blackhawks – Minnesota Wild (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Anton Frondell\, Filip Gustavsson\, Jesper Wallstedt\, Joel Eriksson 
- Ek\, Jonas Brodin. https://patv.se/match/chicago-blackhawks-minnesota-wild
- -29-nov/
+SUMMARY:Chicago Blackhawks – Minnesota Wild 3–2
+DESCRIPTION:NHL. Slutresultat 3–2. Svenskar: Anton Frondell\, Filip Gusta
+ vsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin. https://patv.s
+ e/match/chicago-blackhawks-minnesota-wild-29-nov/
 URL:https://patv.se/match/chicago-blackhawks-minnesota-wild-29-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -125,5 +124,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ton Frondell. https://patv.se/match/st-louis-blues-chicago-blackhawks-4-de
  c/
 URL:https://patv.se/match/st-louis-blues-chicago-blackhawks-4-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020479@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261207T010000
+DTEND;TZID=Europe/Stockholm:20261207T040000
+SUMMARY:Chicago Blackhawks – Edmonton Oilers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Frondell\, Filip Hållander\, Mattias Ekholm\, Mattias Janmark.
+  https://patv.se/match/chicago-blackhawks-edmonton-oilers-6-dec/
+URL:https://patv.se/match/chicago-blackhawks-edmonton-oilers-6-dec/
 END:VEVENT
 END:VCALENDAR

@@ -44,4 +44,14 @@ DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Isak Hien. https://p
  atv.se/match/lecce-atalanta-30-nov/
 URL:https://patv.se/match/lecce-atalanta-30-nov/
 END:VEVENT
+BEGIN:VEVENT
+UID:558504@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T150000
+DTEND;TZID=Europe/Stockholm:20261206T170000
+SUMMARY:Lazio – Atalanta (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Isak Hien. https://p
+ atv.se/match/lazio-atalanta-6-dec/
+URL:https://patv.se/match/lazio-atalanta-6-dec/
+END:VEVENT
 END:VCALENDAR

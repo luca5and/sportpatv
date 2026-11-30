@@ -44,4 +44,14 @@ DESCRIPTION:Serie A. Slutresultat 3–0. Svenskar: Pontus Almqvist. https:/
  /patv.se/match/frosinone-parma-28-nov/
 URL:https://patv.se/match/frosinone-parma-28-nov/
 END:VEVENT
+BEGIN:VEVENT
+UID:558505@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T204500
+DTEND;TZID=Europe/Stockholm:20261206T224500
+SUMMARY:Milan – Parma (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Pontus Almqvist. htt
+ ps://patv.se/match/milan-parma-6-dec/
+URL:https://patv.se/match/milan-parma-6-dec/
+END:VEVENT
 END:VCALENDAR

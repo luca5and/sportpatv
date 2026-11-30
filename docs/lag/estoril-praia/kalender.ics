@@ -26,12 +26,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:567363@patv.se
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T190000
 DTEND;TZID=Europe/Stockholm:20261129T210000
-SUMMARY:Gil Vicente – Estoril Praia (kanal ej klar)
-DESCRIPTION:Primeira Liga. TV i Sverige: Ej bekräftat. Svenskar: André Pi
- cornell. https://patv.se/match/gil-vicente-estoril-praia-29-nov/
+SUMMARY:Gil Vicente – Estoril Praia 4–1
+DESCRIPTION:Primeira Liga. Slutresultat 4–1. Svenskar: Andre Picornell. h
+ ttps://patv.se/match/gil-vicente-estoril-praia-29-nov/
 URL:https://patv.se/match/gil-vicente-estoril-praia-29-nov/
+END:VEVENT
+BEGIN:VEVENT
+UID:567370@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T190000
+DTEND;TZID=Europe/Stockholm:20261206T210000
+SUMMARY:Estoril Praia – Vitória SC (kanal ej klar)
+DESCRIPTION:Primeira Liga. TV i Sverige: Ej bekräftat. Svenskar: Victor An
+ dersson. https://patv.se/match/estoril-praia-vitoria-sc-6-dec/
+URL:https://patv.se/match/estoril-praia-vitoria-sc-6-dec/
 END:VEVENT
 END:VCALENDAR

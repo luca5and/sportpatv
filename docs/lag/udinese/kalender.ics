@@ -36,12 +36,22 @@ URL:https://patv.se/match/bologna-udinese-22-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:558517@patv.se
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T123000
 DTEND;TZID=Europe/Stockholm:20261129T143000
-SUMMARY:Udinese – Fiorentina (TV4 Play)
-DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Jesper Karlström\, 
- Alieu Njie. https://patv.se/match/udinese-fiorentina-29-nov/
+SUMMARY:Udinese – Fiorentina 1–0
+DESCRIPTION:Serie A. Slutresultat 1–0. Svenskar: Jesper Karlström\, Alie
+ u Njie. https://patv.se/match/udinese-fiorentina-29-nov/
 URL:https://patv.se/match/udinese-fiorentina-29-nov/
+END:VEVENT
+BEGIN:VEVENT
+UID:558500@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T180000
+DTEND;TZID=Europe/Stockholm:20261206T200000
+SUMMARY:Juventus – Udinese (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Jesper Karlström. h
+ ttps://patv.se/match/juventus-udinese-6-dec/
+URL:https://patv.se/match/juventus-udinese-6-dec/
 END:VEVENT
 END:VCALENDAR

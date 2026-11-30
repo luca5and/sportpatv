@@ -122,4 +122,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  tle-kraken-4-dec/
 URL:https://patv.se/match/anaheim-ducks-seattle-kraken-4-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020481@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261207T020000
+DTEND;TZID=Europe/Stockholm:20261207T050000
+SUMMARY:Seattle Kraken – Buffalo Sabres (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Larsson\, Noah Östlund\, Rasmus Dahlin. https://patv.se/match/s
+ eattle-kraken-buffalo-sabres-6-dec/
+URL:https://patv.se/match/seattle-kraken-buffalo-sabres-6-dec/
+END:VEVENT
 END:VCALENDAR

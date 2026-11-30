@@ -26,13 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:560657@patv.se
-DTSTAMP:20261126T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T150500
 DTEND;TZID=Europe/Stockholm:20261129T170500
-SUMMARY:Fulham – Bournemouth (Viaplay)
-DESCRIPTION:Premier League. TV i Sverige: Viaplay (bör sändas). Svenskar:
-  Hugo Larsson\, Jonah Kusi-Asare. https://patv.se/match/fulham-bournemouth
- -29-nov/
+SUMMARY:Fulham – Bournemouth 1–2
+DESCRIPTION:Premier League. Slutresultat 1–2. Svenskar: Hugo Larsson\, Jo
+ nah Kusi-Asare. https://patv.se/match/fulham-bournemouth-29-nov/
 URL:https://patv.se/match/fulham-bournemouth-29-nov/
 END:VEVENT
 BEGIN:VEVENT

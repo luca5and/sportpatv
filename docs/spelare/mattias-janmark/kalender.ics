@@ -115,4 +115,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  als-3-dec/
 URL:https://patv.se/match/edmonton-oilers-washington-capitals-3-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020479@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261207T010000
+DTEND;TZID=Europe/Stockholm:20261207T040000
+SUMMARY:Chicago Blackhawks – Edmonton Oilers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Frondell\, Filip Hållander\, Mattias Ekholm\, Mattias Janmark.
+  https://patv.se/match/chicago-blackhawks-edmonton-oilers-6-dec/
+URL:https://patv.se/match/chicago-blackhawks-edmonton-oilers-6-dec/
+END:VEVENT
 END:VCALENDAR

@@ -125,4 +125,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
   https://patv.se/match/montreal-canadiens-florida-panthers-5-dec/
 URL:https://patv.se/match/montreal-canadiens-florida-panthers-5-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020478@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261207T010000
+DTEND;TZID=Europe/Stockholm:20261207T040000
+SUMMARY:Montréal Canadiens – Ottawa Senators (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Engström\, Oliver Kapanen\, André Burakovsky\, Fabian Zetterlu
+ nd\, Linus Ullmark\, Samuel Ersson\, William Eklund. https://patv.se/match
+ /montreal-canadiens-ottawa-senators-6-dec/
+URL:https://patv.se/match/montreal-canadiens-ottawa-senators-6-dec/
+END:VEVENT
 END:VCALENDAR

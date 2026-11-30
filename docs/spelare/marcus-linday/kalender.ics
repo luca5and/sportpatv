@@ -37,12 +37,22 @@ URL:https://patv.se/match/groningen-heerenveen-21-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:558821@patv.se
-DTSTAMP:20261123T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T143000
 DTEND;TZID=Europe/Stockholm:20261129T163000
-SUMMARY:Sittard – Heerenveen (Viaplay)
-DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Kristoffer Peterso
- n\, Marcus Linday. https://patv.se/match/sittard-heerenveen-29-nov/
+SUMMARY:Sittard – Heerenveen 1–2
+DESCRIPTION:Eredivisie. Slutresultat 1–2. Svenskar: Kristoffer Peterson\,
+  Marcus Linday. https://patv.se/match/sittard-heerenveen-29-nov/
 URL:https://patv.se/match/sittard-heerenveen-29-nov/
+END:VEVENT
+BEGIN:VEVENT
+UID:558815@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T121500
+DTEND;TZID=Europe/Stockholm:20261206T141500
+SUMMARY:Heerenveen – Cambuur (Viaplay)
+DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Marcus Linday. htt
+ ps://patv.se/match/heerenveen-cambuur-6-dec/
+URL:https://patv.se/match/heerenveen-cambuur-6-dec/
 END:VEVENT
 END:VCALENDAR

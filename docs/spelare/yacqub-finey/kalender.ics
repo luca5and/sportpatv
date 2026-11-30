@@ -44,4 +44,14 @@ DESCRIPTION:Eredivisie. Slutresultat 1–0. Svenskar: Casper Widell\, Yacqu
  b Finey. https://patv.se/match/excelsior-telstar-28-nov/
 URL:https://patv.se/match/excelsior-telstar-28-nov/
 END:VEVENT
+BEGIN:VEVENT
+UID:558810@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T164500
+DTEND;TZID=Europe/Stockholm:20261206T184500
+SUMMARY:Den Haag – Excelsior (Viaplay)
+DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Casper Widell\, Ya
+ cqub Finey. https://patv.se/match/den-haag-excelsior-6-dec/
+URL:https://patv.se/match/den-haag-excelsior-6-dec/
+END:VEVENT
 END:VCALENDAR

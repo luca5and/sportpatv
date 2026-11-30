@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:560656@patv.se
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T130000
 DTEND;TZID=Europe/Stockholm:20261129T150000
-SUMMARY:Everton – Liverpool (Prime Video)
-DESCRIPTION:Premier League. TV i Sverige: Prime Video. Svenskar: Alexander 
- Isak. https://patv.se/match/everton-liverpool-29-nov/
+SUMMARY:Everton – Liverpool 1–1
+DESCRIPTION:Premier League. Slutresultat 1–1. Svenskar: Alexander Isak. h
+ ttps://patv.se/match/everton-liverpool-29-nov/
 URL:https://patv.se/match/everton-liverpool-29-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -44,5 +44,16 @@ DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
  räftat). Svenskar: Victor Nilsson Lindelöf. https://patv.se/match/aston-
  villa-everton-2-dec/
 URL:https://patv.se/match/aston-villa-everton-2-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:560681@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T150000
+DTEND;TZID=Europe/Stockholm:20261206T170000
+SUMMARY:Everton – Fulham (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Hugo Larsson\, Jonah Kusi-Asare. https://patv.se/match
+ /everton-fulham-6-dec/
+URL:https://patv.se/match/everton-fulham-6-dec/
 END:VEVENT
 END:VCALENDAR

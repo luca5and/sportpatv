@@ -34,4 +34,14 @@ DESCRIPTION:Eredivisie. Slutresultat 2–1. Svenskar: Armin Ćulum. https:/
  /patv.se/match/twente-willem-ii-22-nov/
 URL:https://patv.se/match/twente-willem-ii-22-nov/
 END:VEVENT
+BEGIN:VEVENT
+UID:558818@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T143000
+DTEND;TZID=Europe/Stockholm:20261206T163000
+SUMMARY:Go Ahead – Twente (Viaplay)
+DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Victor Edvardsen. 
+ https://patv.se/match/go-ahead-twente-6-dec/
+URL:https://patv.se/match/go-ahead-twente-6-dec/
+END:VEVENT
 END:VCALENDAR

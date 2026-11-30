@@ -36,13 +36,13 @@ URL:https://patv.se/match/tottenham-ipswich-town-21-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:560660@patv.se
-DTSTAMP:20261126T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T150500
 DTEND;TZID=Europe/Stockholm:20261129T170500
-SUMMARY:Sunderland – Tottenham (Viaplay)
-DESCRIPTION:Premier League. TV i Sverige: Viaplay (bör sändas). Svenskar:
-  Melker Ellborg\, Dejan Kulusevski\, Lucas Bergvall. https://patv.se/match
- /sunderland-tottenham-29-nov/
+SUMMARY:Sunderland – Tottenham 0–2
+DESCRIPTION:Premier League. Slutresultat 0–2. Svenskar: Melker Ellborg\, 
+ Dejan Kulusevski\, Lucas Bergvall. https://patv.se/match/sunderland-totten
+ ham-29-nov/
 URL:https://patv.se/match/sunderland-tottenham-29-nov/
 END:VEVENT
 BEGIN:VEVENT
@@ -55,5 +55,16 @@ DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
  räftat). Svenskar: Dejan Kulusevski\, Lucas Bergvall\, Hugo Larsson\, Jon
  ah Kusi-Asare. https://patv.se/match/tottenham-fulham-3-dec/
 URL:https://patv.se/match/tottenham-fulham-3-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:560672@patv.se
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T173000
+DTEND;TZID=Europe/Stockholm:20261206T193000
+SUMMARY:Tottenham – Arsenal (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Dejan Kulusevski\, Lucas Bergvall\, Viktor Gyökeres. 
+ https://patv.se/match/tottenham-arsenal-6-dec/
+URL:https://patv.se/match/tottenham-arsenal-6-dec/
 END:VEVENT
 END:VCALENDAR
