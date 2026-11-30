@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:567359@patv.se
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Stockholm:20261130T211500
 DTEND;TZID=Europe/Stockholm:20261130T231500
-SUMMARY:Casa Pia – Braga (kanal ej klar)
-DESCRIPTION:Primeira Liga. TV i Sverige: Ej bekräftat. Svenskar: Gustaf La
- gerbielke. https://patv.se/match/casa-pia-braga-30-nov/
+SUMMARY:Casa Pia – Braga (TV4 Play)
+DESCRIPTION:Primeira Liga. TV i Sverige: TV4 Play. Svenskar: Gustaf Lagerbi
+ elke. https://patv.se/match/casa-pia-braga-30-nov/
 URL:https://patv.se/match/casa-pia-braga-30-nov/
 END:VEVENT
 END:VCALENDAR
