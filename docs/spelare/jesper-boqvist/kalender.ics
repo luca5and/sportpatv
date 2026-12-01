@@ -125,4 +125,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  5-dec/
 URL:https://patv.se/match/pittsburgh-penguins-new-jersey-devils-5-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020484@patv.se
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Stockholm:20261208T010000
+DTEND;TZID=Europe/Stockholm:20261208T040000
+SUMMARY:New York Rangers – New Jersey Devils (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Marcus Pettersson\, Mika Zibanejad\, Jesper Boqvist\, Jesper Bratt. h
+ ttps://patv.se/match/new-york-rangers-new-jersey-devils-7-dec/
+URL:https://patv.se/match/new-york-rangers-new-jersey-devils-7-dec/
+END:VEVENT
 END:VCALENDAR

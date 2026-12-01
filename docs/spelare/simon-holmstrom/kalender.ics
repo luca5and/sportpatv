@@ -94,37 +94,49 @@ URL:https://patv.se/match/philadelphia-flyers-new-york-islanders-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020438@patv.se
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T010000
 DTEND;TZID=Europe/Stockholm:20261202T040000
 SUMMARY:New York Islanders – Florida Panthers (Viaplay eller Disney+?)
 DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Emil Heineman\, Simon Holmström\, Victor Eklund\, Gustav Forsling\, 
- Jacob Markström. https://patv.se/match/new-york-islanders-florida-panther
- s-1-dec/
+ kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund\, G
+ ustav Forsling\, Jacob Markström. https://patv.se/match/new-york-islander
+ s-florida-panthers-1-dec/
 URL:https://patv.se/match/new-york-islanders-florida-panthers-1-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020452@patv.se
-DTSTAMP:20261127T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T013000
 DTEND;TZID=Europe/Stockholm:20261204T043000
 SUMMARY:Philadelphia Flyers – New York Islanders (Viaplay eller Disney+?)
 DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Emil Heineman\, Simon Holmström\, Victor Eklund. https://patv.se/mat
- ch/philadelphia-flyers-new-york-islanders-3-dec/
+ kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund. ht
+ tps://patv.se/match/philadelphia-flyers-new-york-islanders-3-dec/
 URL:https://patv.se/match/philadelphia-flyers-new-york-islanders-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020460@patv.se
-DTSTAMP:20261128T000000Z
+DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T010000
 DTEND;TZID=Europe/Stockholm:20261205T040000
 SUMMARY:New York Islanders – San Jose Sharks (Viaplay eller Disney+?)
 DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Emil Heineman\, Simon Holmström\, Victor Eklund\, Alexander Wennberg
- \, Ivar Stenberg. https://patv.se/match/new-york-islanders-san-jose-sharks
- -4-dec/
+ kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund\, A
+ lexander Wennberg\, Ivar Stenberg. https://patv.se/match/new-york-islander
+ s-san-jose-sharks-4-dec/
 URL:https://patv.se/match/new-york-islanders-san-jose-sharks-4-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020482@patv.se
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=Europe/Stockholm:20261207T190000
+DTEND;TZID=Europe/Stockholm:20261207T220000
+SUMMARY:New York Islanders – Colorado Avalanche (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund\, G
+ abriel Landeskog. https://patv.se/match/new-york-islanders-colorado-avalan
+ che-7-dec/
+URL:https://patv.se/match/new-york-islanders-colorado-avalanche-7-dec/
 END:VEVENT
 END:VCALENDAR
