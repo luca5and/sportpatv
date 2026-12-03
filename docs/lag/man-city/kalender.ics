@@ -46,13 +46,22 @@ URL:https://patv.se/match/arsenal-man-city-29-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:560669@patv.se
-DTSTAMP:20261126T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T203000
 DTEND;TZID=Europe/Stockholm:20261202T223000
-SUMMARY:Man City – Leeds United (Viaplay eller Prime Video?)
-DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
- räftat). Svenskar: Gabriel Gudmundsson. https://patv.se/match/man-city-le
- eds-united-2-dec/
+SUMMARY:Man City – Leeds United 2–0
+DESCRIPTION:Premier League. Slutresultat 2–0. Svenskar: Gabriel Gudmundss
+ on. https://patv.se/match/man-city-leeds-united-2-dec/
 URL:https://patv.se/match/man-city-leeds-united-2-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:575415@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261208T210000
+DTEND;TZID=Europe/Stockholm:20261208T230000
+SUMMARY:Barça – Man City (Viaplay)
+DESCRIPTION:Champions League. TV i Sverige: Viaplay. Svenskar: Roony Bardgh
+ ji. https://patv.se/match/barca-man-city-8-dec/
+URL:https://patv.se/match/barca-man-city-8-dec/
 END:VEVENT
 END:VCALENDAR

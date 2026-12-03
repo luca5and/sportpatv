@@ -56,13 +56,12 @@ URL:https://patv.se/match/arsenal-man-city-29-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:560667@patv.se
-DTSTAMP:20261126T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T211500
 DTEND;TZID=Europe/Stockholm:20261202T231500
-SUMMARY:Brentford – Arsenal (Viaplay eller Prime Video?)
-DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
- räftat). Svenskar: Viktor Gyökeres. https://patv.se/match/brentford-arse
- nal-2-dec/
+SUMMARY:Brentford – Arsenal 1–1
+DESCRIPTION:Premier League. Slutresultat 1–1. Svenskar: Viktor Gyökeres.
+  https://patv.se/match/brentford-arsenal-2-dec/
 URL:https://patv.se/match/brentford-arsenal-2-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -75,5 +74,15 @@ DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
  räftat). Svenskar: Dejan Kulusevski\, Lucas Bergvall\, Viktor Gyökeres. 
  https://patv.se/match/tottenham-arsenal-6-dec/
 URL:https://patv.se/match/tottenham-arsenal-6-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:575280@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T210000
+DTEND;TZID=Europe/Stockholm:20261209T230000
+SUMMARY:Arsenal – Real Madrid (Viaplay)
+DESCRIPTION:Champions League. TV i Sverige: Viaplay. Svenskar: Viktor Gyök
+ eres. https://patv.se/match/arsenal-real-madrid-9-dec/
+URL:https://patv.se/match/arsenal-real-madrid-9-dec/
 END:VEVENT
 END:VCALENDAR

@@ -26,13 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:560667@patv.se
-DTSTAMP:20261126T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T211500
 DTEND;TZID=Europe/Stockholm:20261202T231500
-SUMMARY:Brentford – Arsenal (Viaplay eller Prime Video?)
-DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
- räftat). Svenskar: Viktor Gyökeres. https://patv.se/match/brentford-arse
- nal-2-dec/
+SUMMARY:Brentford – Arsenal 1–1
+DESCRIPTION:Premier League. Slutresultat 1–1. Svenskar: Viktor Gyökeres.
+  https://patv.se/match/brentford-arsenal-2-dec/
 URL:https://patv.se/match/brentford-arsenal-2-dec/
 END:VEVENT
 END:VCALENDAR

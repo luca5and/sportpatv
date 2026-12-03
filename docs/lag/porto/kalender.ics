@@ -24,4 +24,14 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:575295@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T210000
+DTEND;TZID=Europe/Stockholm:20261209T230000
+SUMMARY:Liverpool – Porto (Viaplay)
+DESCRIPTION:Champions League. TV i Sverige: Viaplay. Svenskar: Alexander Is
+ ak. https://patv.se/match/liverpool-porto-9-dec/
+URL:https://patv.se/match/liverpool-porto-9-dec/
+END:VEVENT
 END:VCALENDAR

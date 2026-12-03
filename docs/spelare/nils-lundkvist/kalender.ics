@@ -80,13 +80,12 @@ URL:https://patv.se/match/dallas-stars-utah-mammoth-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020442@patv.se
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T034000
 DTEND;TZID=Europe/Stockholm:20261202T064000
-SUMMARY:Seattle Kraken – Dallas Stars (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adam Larsson\, Nils Lundkvist\, Oskar Bäck. https://patv.se/match/se
- attle-kraken-dallas-stars-1-dec/
+SUMMARY:Seattle Kraken – Dallas Stars 2–4
+DESCRIPTION:NHL. Slutresultat 2–4. Svenskar: Adam Larsson\, Nils Lundkvis
+ t\, Oskar Bäck. https://patv.se/match/seattle-kraken-dallas-stars-1-dec/
 URL:https://patv.se/match/seattle-kraken-dallas-stars-1-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -111,5 +110,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
   Liam Öhgren\, Linus Karlsson\, Tom Willander\, Nils Lundkvist\, Oskar B
  äck. https://patv.se/match/vancouver-canucks-dallas-stars-5-dec/
 URL:https://patv.se/match/vancouver-canucks-dallas-stars-5-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020497@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261210T013000
+DTEND;TZID=Europe/Stockholm:20261210T043000
+SUMMARY:Dallas Stars – Toronto Maple Leafs (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Nils Lundkvist\, Oskar Bäck\, Oliver Ekman Larsson\, William Nylande
+ r. https://patv.se/match/dallas-stars-toronto-maple-leafs-9-dec/
+URL:https://patv.se/match/dallas-stars-toronto-maple-leafs-9-dec/
 END:VEVENT
 END:VCALENDAR

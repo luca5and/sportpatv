@@ -92,13 +92,13 @@ URL:https://patv.se/match/new-jersey-devils-winnipeg-jets-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020437@patv.se
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T013000
 DTEND;TZID=Europe/Stockholm:20261202T043000
-SUMMARY:New Jersey Devils – San Jose Sharks (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Jesper Boqvist\, Jesper Bratt\, Alexander Wennberg\, Ivar Stenberg. h
- ttps://patv.se/match/new-jersey-devils-san-jose-sharks-1-dec/
+SUMMARY:New Jersey Devils – San Jose Sharks 5–2
+DESCRIPTION:NHL. Slutresultat 5–2. Svenskar: Jesper Boqvist\, Jesper Brat
+ t\, Alexander Wennberg\, Ivar Stenberg. https://patv.se/match/new-jersey-d
+ evils-san-jose-sharks-1-dec/
 URL:https://patv.se/match/new-jersey-devils-san-jose-sharks-1-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -135,5 +135,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Marcus Pettersson\, Mika Zibanejad\, Jesper Boqvist\, Jesper Bratt. h
  ttps://patv.se/match/new-york-rangers-new-jersey-devils-7-dec/
 URL:https://patv.se/match/new-york-rangers-new-jersey-devils-7-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020496@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261210T010000
+DTEND;TZID=Europe/Stockholm:20261210T040000
+SUMMARY:New Jersey Devils – Detroit Red Wings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Jesper Boqvist\, Jesper Bratt\, Albert Johansson\, Andreas Englund\, 
+ Anton Johansson\, Lucas Raymond\, Viktor Arvidsson\, William Wallinder. ht
+ tps://patv.se/match/new-jersey-devils-detroit-red-wings-9-dec/
+URL:https://patv.se/match/new-jersey-devils-detroit-red-wings-9-dec/
 END:VEVENT
 END:VCALENDAR

@@ -44,4 +44,14 @@ DESCRIPTION:Ligue 1. TV i Sverige: Viaplay. Svenskar: Sion Oppong. https://
  patv.se/match/toulouse-psg-4-dec/
 URL:https://patv.se/match/toulouse-psg-4-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:575416@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261208T210000
+DTEND;TZID=Europe/Stockholm:20261208T230000
+SUMMARY:Aston Villa – PSG (Viaplay)
+DESCRIPTION:Champions League. TV i Sverige: Viaplay. Svenskar: Victor Nilss
+ on Lindelöf. https://patv.se/match/aston-villa-psg-8-dec/
+URL:https://patv.se/match/aston-villa-psg-8-dec/
+END:VEVENT
 END:VCALENDAR

@@ -34,4 +34,14 @@ DESCRIPTION:La Liga. Slutresultat 2–1. Svenskar: Carl Starfelt\, Williot
  Swedberg. https://patv.se/match/real-madrid-celta-21-nov/
 URL:https://patv.se/match/real-madrid-celta-21-nov/
 END:VEVENT
+BEGIN:VEVENT
+UID:575280@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T210000
+DTEND;TZID=Europe/Stockholm:20261209T230000
+SUMMARY:Arsenal – Real Madrid (Viaplay)
+DESCRIPTION:Champions League. TV i Sverige: Viaplay. Svenskar: Viktor Gyök
+ eres. https://patv.se/match/arsenal-real-madrid-9-dec/
+URL:https://patv.se/match/arsenal-real-madrid-9-dec/
+END:VEVENT
 END:VCALENDAR

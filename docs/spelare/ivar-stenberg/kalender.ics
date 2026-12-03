@@ -81,13 +81,13 @@ URL:https://patv.se/match/colorado-avalanche-san-jose-sharks-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020437@patv.se
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T013000
 DTEND;TZID=Europe/Stockholm:20261202T043000
-SUMMARY:New Jersey Devils – San Jose Sharks (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Jesper Boqvist\, Jesper Bratt\, Alexander Wennberg\, Ivar Stenberg. h
- ttps://patv.se/match/new-jersey-devils-san-jose-sharks-1-dec/
+SUMMARY:New Jersey Devils – San Jose Sharks 5–2
+DESCRIPTION:NHL. Slutresultat 5–2. Svenskar: Jesper Boqvist\, Jesper Brat
+ t\, Alexander Wennberg\, Ivar Stenberg. https://patv.se/match/new-jersey-d
+ evils-san-jose-sharks-1-dec/
 URL:https://patv.se/match/new-jersey-devils-san-jose-sharks-1-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -124,5 +124,28 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  g\, Ivar Stenberg. https://patv.se/match/pittsburgh-penguins-san-jose-shar
  ks-6-dec/
 URL:https://patv.se/match/pittsburgh-penguins-san-jose-sharks-6-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020495@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T040000
+DTEND;TZID=Europe/Stockholm:20261209T070000
+SUMMARY:San Jose Sharks – Seattle Kraken (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Alexander Wennberg\, Ivar Stenberg\, Adam Larsson. https://patv.se/ma
+ tch/san-jose-sharks-seattle-kraken-8-dec/
+URL:https://patv.se/match/san-jose-sharks-seattle-kraken-8-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020498@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261210T033000
+DTEND;TZID=Europe/Stockholm:20261210T063000
+SUMMARY:Los Angeles Kings – San Jose Sharks (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adrian Kempe\, Andre Lee\, Anton Forsberg\, Erik Gustafsson\, Alexand
+ er Wennberg\, Ivar Stenberg. https://patv.se/match/los-angeles-kings-san-j
+ ose-sharks-9-dec/
+URL:https://patv.se/match/los-angeles-kings-san-jose-sharks-9-dec/
 END:VEVENT
 END:VCALENDAR

@@ -26,14 +26,13 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nhl-2026020438@patv.se
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T010000
 DTEND;TZID=Europe/Stockholm:20261202T040000
-SUMMARY:New York Islanders – Florida Panthers (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund\, G
- ustav Forsling\, Jacob Markström. https://patv.se/match/new-york-islander
- s-florida-panthers-1-dec/
+SUMMARY:New York Islanders – Florida Panthers 3–6
+DESCRIPTION:NHL. Slutresultat 3–6. Svenskar: Emil Heineman\, Pierre Engva
+ ll\, Simon Holmstrom\, Victor Eklund\, Gustav Forsling\, Jacob Markstrom. 
+ https://patv.se/match/new-york-islanders-florida-panthers-1-dec/
 URL:https://patv.se/match/new-york-islanders-florida-panthers-1-dec/
 END:VEVENT
 BEGIN:VEVENT

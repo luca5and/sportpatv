@@ -140,4 +140,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ks-6-dec/
 URL:https://patv.se/match/pittsburgh-penguins-san-jose-sharks-6-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020489@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T013000
+DTEND;TZID=Europe/Stockholm:20261209T043000
+SUMMARY:Pittsburgh Penguins – Chicago Blackhawks (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elmer Söderblom\, Erik Karlsson\, Rickard Rakell\, Anton Frondell. h
+ ttps://patv.se/match/pittsburgh-penguins-chicago-blackhawks-8-dec/
+URL:https://patv.se/match/pittsburgh-penguins-chicago-blackhawks-8-dec/
+END:VEVENT
 END:VCALENDAR

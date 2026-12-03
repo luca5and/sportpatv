@@ -83,13 +83,13 @@ URL:https://patv.se/match/boston-bruins-vancouver-canucks-29-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020440@patv.se
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T020000
 DTEND;TZID=Europe/Stockholm:20261202T050000
-SUMMARY:Boston Bruins – Colorado Avalanche (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Elias Lindholm\, Hampus Lindholm\, Gabriel Landeskog. https://patv.se
- /match/boston-bruins-colorado-avalanche-1-dec/
+SUMMARY:Boston Bruins – Colorado Avalanche 3–6
+DESCRIPTION:NHL. Slutresultat 3–6. Svenskar: Elias Lindholm\, Hampus Lind
+ holm\, Gabriel Landeskog. https://patv.se/match/boston-bruins-colorado-ava
+ lanche-1-dec/
 URL:https://patv.se/match/boston-bruins-colorado-avalanche-1-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -103,5 +103,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  \, Anton Johansson\, Lucas Raymond\, Viktor Arvidsson\, William Wallinder.
   https://patv.se/match/boston-bruins-detroit-red-wings-5-dec/
 URL:https://patv.se/match/boston-bruins-detroit-red-wings-5-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020488@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T010000
+DTEND;TZID=Europe/Stockholm:20261209T040000
+SUMMARY:Florida Panthers – Boston Bruins (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Gustav Forsling\, Jacob Markström\, Elias Lindholm\, Hampus Lindholm
+ . https://patv.se/match/florida-panthers-boston-bruins-8-dec/
+URL:https://patv.se/match/florida-panthers-boston-bruins-8-dec/
 END:VEVENT
 END:VCALENDAR

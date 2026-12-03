@@ -64,4 +64,14 @@ DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Noel Törnqvist\, Ad
  rian Lahdo. https://patv.se/match/monza-como-1907-5-dec/
 URL:https://patv.se/match/monza-como-1907-5-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:575422@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T184500
+DTEND;TZID=Europe/Stockholm:20261209T204500
+SUMMARY:Real Betis – Como 1907 (Viaplay)
+DESCRIPTION:Champions League. TV i Sverige: Viaplay. Svenskar: Adrian Lahdo
+ . https://patv.se/match/real-betis-como-1907-9-dec/
+URL:https://patv.se/match/real-betis-como-1907-9-dec/
+END:VEVENT
 END:VCALENDAR

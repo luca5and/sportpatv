@@ -109,14 +109,26 @@ URL:https://patv.se/match/nashville-predators-columbus-blue-jackets-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020477@patv.se
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T230000
 DTEND;TZID=Europe/Stockholm:20261207T020000
 SUMMARY:St. Louis Blues – Nashville Predators (Viaplay eller Disney+?)
 DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Calle Rosén\, Jonatan Berggren\, Otto Stenberg\, Philip Broberg\, Ad
- am Edström\, Adam Wilsby\, Filip Forsberg\, Nils Höglander. https://patv
- .se/match/st-louis-blues-nashville-predators-6-dec/
+ kar: Jonatan Berggren\, Otto Stenberg\, Philip Broberg\, Adam Edström\, A
+ dam Wilsby\, Filip Forsberg\, Nils Höglander. https://patv.se/match/st-lo
+ uis-blues-nashville-predators-6-dec/
 URL:https://patv.se/match/st-louis-blues-nashville-predators-6-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020493@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T020000
+DTEND;TZID=Europe/Stockholm:20261209T050000
+SUMMARY:Calgary Flames – Nashville Predators (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Mikael Backlund\, Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils
+  Höglander. https://patv.se/match/calgary-flames-nashville-predators-8-de
+ c/
+URL:https://patv.se/match/calgary-flames-nashville-predators-8-dec/
 END:VEVENT
 END:VCALENDAR

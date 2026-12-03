@@ -125,4 +125,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ://patv.se/match/anaheim-ducks-winnipeg-jets-6-dec/
 URL:https://patv.se/match/anaheim-ducks-winnipeg-jets-6-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020492@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T010000
+DTEND;TZID=Europe/Stockholm:20261209T040000
+SUMMARY:Winnipeg Jets – Philadelphia Flyers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Salomonsson\, Isak Rosén\, Viggo Björck. https://patv.se/matc
+ h/winnipeg-jets-philadelphia-flyers-8-dec/
+URL:https://patv.se/match/winnipeg-jets-philadelphia-flyers-8-dec/
+END:VEVENT
 END:VCALENDAR

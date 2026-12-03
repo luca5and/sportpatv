@@ -35,4 +35,14 @@ DESCRIPTION:Champions League. Slutresultat 1–0. Svenskar: Deniz Gul\, Vic
  v/
 URL:https://patv.se/match/galatasaray-aston-villa-24-nov/
 END:VEVENT
+BEGIN:VEVENT
+UID:575421@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261208T210000
+DTEND;TZID=Europe/Stockholm:20261208T230000
+SUMMARY:PAE AEK – Galatasaray (Viaplay)
+DESCRIPTION:Champions League. TV i Sverige: Viaplay. Svenskar: Deniz Gül. 
+ https://patv.se/match/pae-aek-galatasaray-8-dec/
+URL:https://patv.se/match/pae-aek-galatasaray-8-dec/
+END:VEVENT
 END:VCALENDAR

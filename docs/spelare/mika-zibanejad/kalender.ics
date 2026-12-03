@@ -110,4 +110,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ttps://patv.se/match/new-york-rangers-new-jersey-devils-7-dec/
 URL:https://patv.se/match/new-york-rangers-new-jersey-devils-7-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020490@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T010000
+DTEND;TZID=Europe/Stockholm:20261209T040000
+SUMMARY:Carolina Hurricanes – New York Rangers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Marcus Pettersson\, Mika Zibanejad. https://patv.se/match/carolina-hu
+ rricanes-new-york-rangers-8-dec/
+URL:https://patv.se/match/carolina-hurricanes-new-york-rangers-8-dec/
+END:VEVENT
 END:VCALENDAR

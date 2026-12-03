@@ -24,4 +24,14 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:561998@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T204500
+DTEND;TZID=Europe/Stockholm:20261209T224500
+SUMMARY:Preston NE – Portsmouth (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jusef Erabi. htt
+ ps://patv.se/match/preston-ne-portsmouth-9-dec/
+URL:https://patv.se/match/preston-ne-portsmouth-9-dec/
+END:VEVENT
 END:VCALENDAR

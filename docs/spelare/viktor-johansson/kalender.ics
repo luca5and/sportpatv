@@ -64,4 +64,14 @@ DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Svante Ingelsson
  \, Viktor Johansson. https://patv.se/match/stoke-qpr-5-dec/
 URL:https://patv.se/match/stoke-qpr-5-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:561999@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T204500
+DTEND;TZID=Europe/Stockholm:20261209T224500
+SUMMARY:Lincoln City – Stoke (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Svante Ingelsson
+ \, Viktor Johansson. https://patv.se/match/lincoln-city-stoke-9-dec/
+URL:https://patv.se/match/lincoln-city-stoke-9-dec/
+END:VEVENT
 END:VCALENDAR

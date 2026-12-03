@@ -87,14 +87,14 @@ URL:https://patv.se/match/detroit-red-wings-nashville-predators-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020436@patv.se
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T010000
 DTEND;TZID=Europe/Stockholm:20261202T040000
-SUMMARY:Detroit Red Wings – Calgary Flames (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Albert Johansson\, Andreas Englund\, Anton Johansson\, Lucas Raymond\
- , Viktor Arvidsson\, William Wallinder\, Mikael Backlund. https://patv.se/
- match/detroit-red-wings-calgary-flames-1-dec/
+SUMMARY:Detroit Red Wings – Calgary Flames 1–3
+DESCRIPTION:NHL. Slutresultat 1–3. Svenskar: Albert Johansson\, Andreas E
+ nglund\, Anton Johansson\, Lucas Raymond\, Viktor Arvidsson\, William Wall
+ inder\, Mikael Backlund. https://patv.se/match/detroit-red-wings-calgary-f
+ lames-1-dec/
 URL:https://patv.se/match/detroit-red-wings-calgary-flames-1-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -120,5 +120,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  \, Anton Johansson\, Lucas Raymond\, Viktor Arvidsson\, William Wallinder.
   https://patv.se/match/boston-bruins-detroit-red-wings-5-dec/
 URL:https://patv.se/match/boston-bruins-detroit-red-wings-5-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020496@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261210T010000
+DTEND;TZID=Europe/Stockholm:20261210T040000
+SUMMARY:New Jersey Devils – Detroit Red Wings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Jesper Boqvist\, Jesper Bratt\, Albert Johansson\, Andreas Englund\, 
+ Anton Johansson\, Lucas Raymond\, Viktor Arvidsson\, William Wallinder. ht
+ tps://patv.se/match/new-jersey-devils-detroit-red-wings-9-dec/
+URL:https://patv.se/match/new-jersey-devils-detroit-red-wings-9-dec/
 END:VEVENT
 END:VCALENDAR

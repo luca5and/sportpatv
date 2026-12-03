@@ -79,13 +79,13 @@ URL:https://patv.se/match/colorado-avalanche-san-jose-sharks-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020440@patv.se
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T020000
 DTEND;TZID=Europe/Stockholm:20261202T050000
-SUMMARY:Boston Bruins – Colorado Avalanche (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Elias Lindholm\, Hampus Lindholm\, Gabriel Landeskog. https://patv.se
- /match/boston-bruins-colorado-avalanche-1-dec/
+SUMMARY:Boston Bruins – Colorado Avalanche 3–6
+DESCRIPTION:NHL. Slutresultat 3–6. Svenskar: Elias Lindholm\, Hampus Lind
+ holm\, Gabriel Landeskog. https://patv.se/match/boston-bruins-colorado-ava
+ lanche-1-dec/
 URL:https://patv.se/match/boston-bruins-colorado-avalanche-1-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -122,5 +122,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  abriel Landeskog. https://patv.se/match/new-york-islanders-colorado-avalan
  che-7-dec/
 URL:https://patv.se/match/new-york-islanders-colorado-avalanche-7-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020491@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T020000
+DTEND;TZID=Europe/Stockholm:20261209T050000
+SUMMARY:St. Louis Blues – Colorado Avalanche (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Jonatan Berggren\, Otto Stenberg\, Philip Broberg\, Gabriel Landeskog
+ . https://patv.se/match/st-louis-blues-colorado-avalanche-8-dec/
+URL:https://patv.se/match/st-louis-blues-colorado-avalanche-8-dec/
 END:VEVENT
 END:VCALENDAR

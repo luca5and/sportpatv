@@ -91,13 +91,12 @@ URL:https://patv.se/match/seattle-kraken-edmonton-oilers-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020442@patv.se
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T034000
 DTEND;TZID=Europe/Stockholm:20261202T064000
-SUMMARY:Seattle Kraken – Dallas Stars (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adam Larsson\, Nils Lundkvist\, Oskar Bäck. https://patv.se/match/se
- attle-kraken-dallas-stars-1-dec/
+SUMMARY:Seattle Kraken – Dallas Stars 2–4
+DESCRIPTION:NHL. Slutresultat 2–4. Svenskar: Adam Larsson\, Nils Lundkvis
+ t\, Oskar Bäck. https://patv.se/match/seattle-kraken-dallas-stars-1-dec/
 URL:https://patv.se/match/seattle-kraken-dallas-stars-1-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -132,5 +131,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Adam Larsson\, Noah Östlund\, Rasmus Dahlin. https://patv.se/match/s
  eattle-kraken-buffalo-sabres-6-dec/
 URL:https://patv.se/match/seattle-kraken-buffalo-sabres-6-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020495@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T040000
+DTEND;TZID=Europe/Stockholm:20261209T070000
+SUMMARY:San Jose Sharks – Seattle Kraken (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Alexander Wennberg\, Ivar Stenberg\, Adam Larsson. https://patv.se/ma
+ tch/san-jose-sharks-seattle-kraken-8-dec/
+URL:https://patv.se/match/san-jose-sharks-seattle-kraken-8-dec/
 END:VEVENT
 END:VCALENDAR

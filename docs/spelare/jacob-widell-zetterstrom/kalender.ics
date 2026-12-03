@@ -64,4 +64,15 @@ DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jacob Widell Zet
  terström. https://patv.se/match/middlesbrough-derby-county-5-dec/
 URL:https://patv.se/match/middlesbrough-derby-county-5-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:562000@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T204500
+DTEND;TZID=Europe/Stockholm:20261209T224500
+SUMMARY:Derby County – Bristol City (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jacob Widell Zet
+ terström\, Noah Eile. https://patv.se/match/derby-county-bristol-city-9-d
+ ec/
+URL:https://patv.se/match/derby-county-bristol-city-9-dec/
+END:VEVENT
 END:VCALENDAR

@@ -92,14 +92,14 @@ URL:https://patv.se/match/new-york-rangers-calgary-flames-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020436@patv.se
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T010000
 DTEND;TZID=Europe/Stockholm:20261202T040000
-SUMMARY:Detroit Red Wings – Calgary Flames (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Albert Johansson\, Andreas Englund\, Anton Johansson\, Lucas Raymond\
- , Viktor Arvidsson\, William Wallinder\, Mikael Backlund. https://patv.se/
- match/detroit-red-wings-calgary-flames-1-dec/
+SUMMARY:Detroit Red Wings – Calgary Flames 1–3
+DESCRIPTION:NHL. Slutresultat 1–3. Svenskar: Albert Johansson\, Andreas E
+ nglund\, Anton Johansson\, Lucas Raymond\, Viktor Arvidsson\, William Wall
+ inder\, Mikael Backlund. https://patv.se/match/detroit-red-wings-calgary-f
+ lames-1-dec/
 URL:https://patv.se/match/detroit-red-wings-calgary-flames-1-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -123,5 +123,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Mikael Backlund\, Rasmus Sandin\, Timothy Liljegren. https://patv.se/
  match/calgary-flames-washington-capitals-5-dec/
 URL:https://patv.se/match/calgary-flames-washington-capitals-5-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020493@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T020000
+DTEND;TZID=Europe/Stockholm:20261209T050000
+SUMMARY:Calgary Flames – Nashville Predators (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Mikael Backlund\, Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils
+  Höglander. https://patv.se/match/calgary-flames-nashville-predators-8-de
+ c/
+URL:https://patv.se/match/calgary-flames-nashville-predators-8-dec/
 END:VEVENT
 END:VCALENDAR

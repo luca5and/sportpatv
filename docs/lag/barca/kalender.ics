@@ -56,12 +56,12 @@ URL:https://patv.se/match/deportivo-barca-29-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:564857@patv.se
-DTSTAMP:20261126T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T213000
 DTEND;TZID=Europe/Stockholm:20261202T233000
-SUMMARY:Barça – Atleti (Disney+)
-DESCRIPTION:La Liga. TV i Sverige: Disney+. Svenskar: Roony Bardghji. https
- ://patv.se/match/barca-atleti-2-dec/
+SUMMARY:Barça – Atleti 2–1
+DESCRIPTION:La Liga. Slutresultat 2–1. Svenskar: Roony Bardghji. https://
+ patv.se/match/barca-atleti-2-dec/
 URL:https://patv.se/match/barca-atleti-2-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -73,5 +73,15 @@ SUMMARY:Barça – Celta (Disney+)
 DESCRIPTION:La Liga. TV i Sverige: Disney+. Svenskar: Roony Bardghji\, Carl
   Starfelt\, Williot Swedberg. https://patv.se/match/barca-celta-5-dec/
 URL:https://patv.se/match/barca-celta-5-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:575415@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261208T210000
+DTEND;TZID=Europe/Stockholm:20261208T230000
+SUMMARY:Barça – Man City (Viaplay)
+DESCRIPTION:Champions League. TV i Sverige: Viaplay. Svenskar: Roony Bardgh
+ ji. https://patv.se/match/barca-man-city-8-dec/
+URL:https://patv.se/match/barca-man-city-8-dec/
 END:VEVENT
 END:VCALENDAR

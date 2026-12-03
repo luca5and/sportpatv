@@ -137,4 +137,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  /montreal-canadiens-ottawa-senators-6-dec/
 URL:https://patv.se/match/montreal-canadiens-ottawa-senators-6-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020486@patv.se
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T010000
+DTEND;TZID=Europe/Stockholm:20261209T040000
+SUMMARY:Montréal Canadiens – Vegas Golden Knights (Viaplay eller Disney+
+ ?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Engström\, Oliver Kapanen\, Rasmus Andersson\, Victor Olofsson\
+ , William Karlsson. https://patv.se/match/montreal-canadiens-vegas-golden-
+ knights-8-dec/
+URL:https://patv.se/match/montreal-canadiens-vegas-golden-knights-8-dec/
+END:VEVENT
 END:VCALENDAR
