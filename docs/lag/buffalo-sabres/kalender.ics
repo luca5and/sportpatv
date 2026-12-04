@@ -92,13 +92,13 @@ URL:https://patv.se/match/edmonton-oilers-buffalo-sabres-1-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020455@patv.se
-DTSTAMP:20261127T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T020000
 DTEND;TZID=Europe/Stockholm:20261204T050000
-SUMMARY:Calgary Flames – Buffalo Sabres (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Mikael Backlund\, Noah Östlund\, Rasmus Dahlin. https://patv.se/matc
- h/calgary-flames-buffalo-sabres-3-dec/
+SUMMARY:Calgary Flames – Buffalo Sabres 0–4
+DESCRIPTION:NHL. Slutresultat 0–4. Svenskar: Mikael Backlund\, Noah Ostlu
+ nd\, Rasmus Dahlin. https://patv.se/match/calgary-flames-buffalo-sabres-3-
+ dec/
 URL:https://patv.se/match/calgary-flames-buffalo-sabres-3-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -123,5 +123,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Adam Larsson\, Noah Östlund\, Rasmus Dahlin. https://patv.se/match/s
  eattle-kraken-buffalo-sabres-6-dec/
 URL:https://patv.se/match/seattle-kraken-buffalo-sabres-6-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020499@patv.se
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Stockholm:20261211T010000
+DTEND;TZID=Europe/Stockholm:20261211T040000
+SUMMARY:Buffalo Sabres – Edmonton Oilers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Noah Östlund\, Rasmus Dahlin\, Filip Hållander\, Mattias Ekholm\, M
+ attias Janmark. https://patv.se/match/buffalo-sabres-edmonton-oilers-10-de
+ c/
+URL:https://patv.se/match/buffalo-sabres-edmonton-oilers-10-dec/
 END:VEVENT
 END:VCALENDAR

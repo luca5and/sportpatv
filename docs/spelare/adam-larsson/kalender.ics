@@ -143,4 +143,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  tch/san-jose-sharks-seattle-kraken-8-dec/
 URL:https://patv.se/match/san-jose-sharks-seattle-kraken-8-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020509@patv.se
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Stockholm:20261211T033000
+DTEND;TZID=Europe/Stockholm:20261211T063000
+SUMMARY:Seattle Kraken – Washington Capitals (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Larsson\, Rasmus Sandin\, Timothy Liljegren. https://patv.se/mat
+ ch/seattle-kraken-washington-capitals-10-dec/
+URL:https://patv.se/match/seattle-kraken-washington-capitals-10-dec/
+END:VEVENT
 END:VCALENDAR

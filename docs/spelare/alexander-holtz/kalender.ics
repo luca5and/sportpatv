@@ -24,4 +24,42 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:nhl-2026020472@patv.se
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Stockholm:20261206T010000
+DTEND;TZID=Europe/Stockholm:20261206T040000
+SUMMARY:Vegas Golden Knights – Winnipeg Jets (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Alexander Holtz\, Rasmus Andersson\, Victor Olofsson\, William Karlss
+ on\, Elias Salomonsson\, Isak Rosén\, Viggo Björck. https://patv.se/matc
+ h/vegas-golden-knights-winnipeg-jets-5-dec/
+URL:https://patv.se/match/vegas-golden-knights-winnipeg-jets-5-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020486@patv.se
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T010000
+DTEND;TZID=Europe/Stockholm:20261209T040000
+SUMMARY:Montréal Canadiens – Vegas Golden Knights (Viaplay eller Disney+
+ ?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Engström\, Oliver Kapanen\, Alexander Holtz\, Rasmus Andersson\
+ , Victor Olofsson\, William Karlsson. https://patv.se/match/montreal-canad
+ iens-vegas-golden-knights-8-dec/
+URL:https://patv.se/match/montreal-canadiens-vegas-golden-knights-8-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020501@patv.se
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Stockholm:20261211T010000
+DTEND;TZID=Europe/Stockholm:20261211T040000
+SUMMARY:Ottawa Senators – Vegas Golden Knights (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: André Burakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel Ersson
+ \, William Eklund\, Alexander Holtz\, Rasmus Andersson\, Victor Olofsson\,
+  William Karlsson. https://patv.se/match/ottawa-senators-vegas-golden-knig
+ hts-10-dec/
+URL:https://patv.se/match/ottawa-senators-vegas-golden-knights-10-dec/
+END:VEVENT
 END:VCALENDAR

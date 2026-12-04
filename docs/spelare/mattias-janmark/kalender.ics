@@ -104,14 +104,13 @@ URL:https://patv.se/match/edmonton-oilers-buffalo-sabres-1-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020456@patv.se
-DTSTAMP:20261127T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T020000
 DTEND;TZID=Europe/Stockholm:20261204T050000
-SUMMARY:Edmonton Oilers – Washington Capitals (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Filip Hållander\, Mattias Ekholm\, Mattias Janmark\, Rasmus Sandin\,
-  Timothy Liljegren. https://patv.se/match/edmonton-oilers-washington-capit
- als-3-dec/
+SUMMARY:Edmonton Oilers – Washington Capitals 4–2
+DESCRIPTION:NHL. Slutresultat 4–2. Svenskar: Filip Hallander\, Mattias Ek
+ holm\, Mattias Janmark\, Rasmus Sandin\, Timothy Liljegren. https://patv.s
+ e/match/edmonton-oilers-washington-capitals-3-dec/
 URL:https://patv.se/match/edmonton-oilers-washington-capitals-3-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -136,5 +135,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  \, Filip Hållander\, Mattias Ekholm\, Mattias Janmark. https://patv.se/ma
  tch/minnesota-wild-edmonton-oilers-8-dec/
 URL:https://patv.se/match/minnesota-wild-edmonton-oilers-8-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020499@patv.se
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Stockholm:20261211T010000
+DTEND;TZID=Europe/Stockholm:20261211T040000
+SUMMARY:Buffalo Sabres – Edmonton Oilers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Noah Östlund\, Rasmus Dahlin\, Filip Hållander\, Mattias Ekholm\, M
+ attias Janmark. https://patv.se/match/buffalo-sabres-edmonton-oilers-10-de
+ c/
+URL:https://patv.se/match/buffalo-sabres-edmonton-oilers-10-dec/
 END:VEVENT
 END:VCALENDAR

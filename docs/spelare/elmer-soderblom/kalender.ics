@@ -150,4 +150,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ttps://patv.se/match/pittsburgh-penguins-chicago-blackhawks-8-dec/
 URL:https://patv.se/match/pittsburgh-penguins-chicago-blackhawks-8-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020503@patv.se
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Stockholm:20261211T010000
+DTEND;TZID=Europe/Stockholm:20261211T040000
+SUMMARY:Florida Panthers – Pittsburgh Penguins (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Gustav Forsling\, Jacob Markström\, Elmer Söderblom\, Erik Karlsson
+ \, Rickard Rakell. https://patv.se/match/florida-panthers-pittsburgh-pengu
+ ins-10-dec/
+URL:https://patv.se/match/florida-panthers-pittsburgh-penguins-10-dec/
+END:VEVENT
 END:VCALENDAR

@@ -115,4 +115,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  https://patv.se/match/tampa-bay-lightning-columbus-blue-jackets-7-dec/
 URL:https://patv.se/match/tampa-bay-lightning-columbus-blue-jackets-7-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020502@patv.se
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Stockholm:20261211T010000
+DTEND;TZID=Europe/Stockholm:20261211T040000
+SUMMARY:Tampa Bay Lightning – Boston Bruins (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Dennis Hildeby\, Pontus Holmberg\, Victor Hedman\, Elias Lindholm\, H
+ ampus Lindholm. https://patv.se/match/tampa-bay-lightning-boston-bruins-10
+ -dec/
+URL:https://patv.se/match/tampa-bay-lightning-boston-bruins-10-dec/
+END:VEVENT
 END:VCALENDAR

@@ -104,13 +104,13 @@ URL:https://patv.se/match/detroit-red-wings-calgary-flames-1-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020455@patv.se
-DTSTAMP:20261127T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T020000
 DTEND;TZID=Europe/Stockholm:20261204T050000
-SUMMARY:Calgary Flames – Buffalo Sabres (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Mikael Backlund\, Noah Östlund\, Rasmus Dahlin. https://patv.se/matc
- h/calgary-flames-buffalo-sabres-3-dec/
+SUMMARY:Calgary Flames – Buffalo Sabres 0–4
+DESCRIPTION:NHL. Slutresultat 0–4. Svenskar: Mikael Backlund\, Noah Ostlu
+ nd\, Rasmus Dahlin. https://patv.se/match/calgary-flames-buffalo-sabres-3-
+ dec/
 URL:https://patv.se/match/calgary-flames-buffalo-sabres-3-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -135,5 +135,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
   Höglander. https://patv.se/match/calgary-flames-nashville-predators-8-de
  c/
 URL:https://patv.se/match/calgary-flames-nashville-predators-8-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020504@patv.se
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Stockholm:20261211T010000
+DTEND;TZID=Europe/Stockholm:20261211T040000
+SUMMARY:New York Islanders – Calgary Flames (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund\, M
+ ikael Backlund. https://patv.se/match/new-york-islanders-calgary-flames-10
+ -dec/
+URL:https://patv.se/match/new-york-islanders-calgary-flames-10-dec/
 END:VEVENT
 END:VCALENDAR

@@ -93,14 +93,13 @@ URL:https://patv.se/match/washington-capitals-vancouver-canucks-1-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020456@patv.se
-DTSTAMP:20261127T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T020000
 DTEND;TZID=Europe/Stockholm:20261204T050000
-SUMMARY:Edmonton Oilers – Washington Capitals (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Filip Hållander\, Mattias Ekholm\, Mattias Janmark\, Rasmus Sandin\,
-  Timothy Liljegren. https://patv.se/match/edmonton-oilers-washington-capit
- als-3-dec/
+SUMMARY:Edmonton Oilers – Washington Capitals 4–2
+DESCRIPTION:NHL. Slutresultat 4–2. Svenskar: Filip Hallander\, Mattias Ek
+ holm\, Mattias Janmark\, Rasmus Sandin\, Timothy Liljegren. https://patv.s
+ e/match/edmonton-oilers-washington-capitals-3-dec/
 URL:https://patv.se/match/edmonton-oilers-washington-capitals-3-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -126,5 +125,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  iljegren. https://patv.se/match/vancouver-canucks-washington-capitals-7-de
  c/
 URL:https://patv.se/match/vancouver-canucks-washington-capitals-7-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020509@patv.se
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Stockholm:20261211T033000
+DTEND;TZID=Europe/Stockholm:20261211T063000
+SUMMARY:Seattle Kraken – Washington Capitals (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Larsson\, Rasmus Sandin\, Timothy Liljegren. https://patv.se/mat
+ ch/seattle-kraken-washington-capitals-10-dec/
+URL:https://patv.se/match/seattle-kraken-washington-capitals-10-dec/
 END:VEVENT
 END:VCALENDAR

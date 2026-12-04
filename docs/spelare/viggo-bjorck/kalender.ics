@@ -115,14 +115,14 @@ URL:https://patv.se/match/utah-mammoth-winnipeg-jets-2-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020472@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T010000
 DTEND;TZID=Europe/Stockholm:20261206T040000
 SUMMARY:Vegas Golden Knights – Winnipeg Jets (Viaplay eller Disney+?)
 DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Rasmus Andersson\, Victor Olofsson\, William Karlsson\, Elias Salomon
- sson\, Isak Rosén\, Viggo Björck. https://patv.se/match/vegas-golden-kni
- ghts-winnipeg-jets-5-dec/
+ kar: Alexander Holtz\, Rasmus Andersson\, Victor Olofsson\, William Karlss
+ on\, Elias Salomonsson\, Isak Rosén\, Viggo Björck. https://patv.se/matc
+ h/vegas-golden-knights-winnipeg-jets-5-dec/
 URL:https://patv.se/match/vegas-golden-knights-winnipeg-jets-5-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -146,5 +146,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Elias Salomonsson\, Isak Rosén\, Viggo Björck. https://patv.se/matc
  h/winnipeg-jets-philadelphia-flyers-8-dec/
 URL:https://patv.se/match/winnipeg-jets-philadelphia-flyers-8-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020506@patv.se
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Stockholm:20261211T010000
+DTEND;TZID=Europe/Stockholm:20261211T040000
+SUMMARY:Winnipeg Jets – Chicago Blackhawks (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Salomonsson\, Isak Rosén\, Viggo Björck\, Anton Frondell. htt
+ ps://patv.se/match/winnipeg-jets-chicago-blackhawks-10-dec/
+URL:https://patv.se/match/winnipeg-jets-chicago-blackhawks-10-dec/
 END:VEVENT
 END:VCALENDAR

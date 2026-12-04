@@ -147,4 +147,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  c/
 URL:https://patv.se/match/vancouver-canucks-washington-capitals-7-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020508@patv.se
+DTSTAMP:20261204T000000Z
+DTSTART;TZID=Europe/Stockholm:20261211T030000
+DTEND;TZID=Europe/Stockholm:20261211T060000
+SUMMARY:Vancouver Canucks – Nashville Predators (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Pettersson #25\, Elias Pettersson #40\, Jonathan Lekkerimäki\,
+  Liam Öhgren\, Linus Karlsson\, Tom Willander\, Adam Edström\, Adam Wils
+ by\, Filip Forsberg\, Nils Höglander. https://patv.se/match/vancouver-can
+ ucks-nashville-predators-10-dec/
+URL:https://patv.se/match/vancouver-canucks-nashville-predators-10-dec/
+END:VEVENT
 END:VCALENDAR
