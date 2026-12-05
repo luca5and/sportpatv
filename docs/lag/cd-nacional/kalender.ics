@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:567369@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T163000
 DTEND;TZID=Europe/Stockholm:20261205T183000
-SUMMARY:CD Nacional – SL Benfica (kanal ej klar)
-DESCRIPTION:Primeira Liga. TV i Sverige: Ej bekräftat. Svenskar: Samuel Da
- hl. https://patv.se/match/cd-nacional-sl-benfica-5-dec/
+SUMMARY:CD Nacional – SL Benfica (TV4 Play)
+DESCRIPTION:Primeira Liga. TV i Sverige: TV4 Play. Svenskar: Samuel Dahl. h
+ ttps://patv.se/match/cd-nacional-sl-benfica-5-dec/
 URL:https://patv.se/match/cd-nacional-sl-benfica-5-dec/
 END:VEVENT
 END:VCALENDAR
