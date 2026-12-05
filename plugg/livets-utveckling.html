@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Livets utveckling – plugga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly, encouraging study buddy for a 12-year-old; short Swedish sentences.
+   IDEA: a cliff of rock layers – dig down through time, oldest layer at the bottom.
+   PICTURE: the clickable strata column, each layer a period with its fact beside it.
+   COLOUR and TYPE: deep sea blue, living green, sandstone; Fredoka titles, Nunito text.
+   LAYOUT: header band, strata + fact card, scientists row, then game tabs. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1821);--ink:light-dark(#10202b,#e6eef3);--mute:light-dark(#4b5d69,#9fb3c0);--sea:#0e4a6e;--leaf:#1f8a5b;--sand:#e8b04b;--card:light-dark(#f2f6f8,#13242f);--line:light-dark(#d6e0e6,#24394a);--ok:#1f8a5b;--bad:#d1453b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.1;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,52px)}h2{font-size:clamp(26px,4vw,34px)}h3{font-size:21px}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+header{background:var(--sea);color:#fff}
+header .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+header p{margin:0;color:#cfe3ef}
+.stars{font:600 20px Fredoka,sans-serif;background:#ffffff1f;border-radius:99px;padding:8px 18px;white-space:nowrap}
+.stars b{color:var(--sand)}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+.strata{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;box-shadow:0 10px 30px #0e4a6e33}
+.layer{all:unset;cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 18px;min-height:52px;color:#fff;font-weight:700;position:relative;background-image:radial-gradient(circle at 20% 60%,#ffffff22 2px,transparent 3px),radial-gradient(circle at 70% 30%,#00000022 2px,transparent 3px);background-size:38px 22px,52px 28px;transition:filter .2s}
+.layer:hover{filter:brightness(1.1)}.layer:focus-visible{outline:3px solid var(--sand);outline-offset:-3px}
+.layer.on{box-shadow:inset 6px 0 0 #fff}
+.layer small{font-weight:400;opacity:.9;white-space:nowrap;font-size:14px}
+.fact{background:var(--card);border-radius:18px;padding:22px 24px;border:1px solid var(--line);position:sticky;top:16px}
+.fact .when{display:inline-block;background:var(--sand);color:#2b1d00;border-radius:99px;padding:2px 12px;font-weight:700;font-size:14px;margin-bottom:10px}
+.fact ul{padding-left:20px;margin:.4em 0}.hint{color:var(--mute);font-size:14px;margin-top:10px}
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.person{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.person .tag{color:var(--leaf);font-weight:700}
+nav.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+nav.tabs button{font:600 17px Fredoka,sans-serif}
+button,.btn{font:inherit;font-weight:700;min-height:44px;padding:8px 18px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:focus-visible{outline:3px solid var(--sand);outline-offset:2px}
+button.pri,nav.tabs button[aria-selected=true]{background:var(--sea);border-color:var(--sea);color:#fff}
+.panel{background:var(--card);border-radius:18px;padding:clamp(18px,3vw,32px);border:1px solid var(--line)}
+.opts{display:grid;gap:10px;margin:16px 0}
+.opts button{text-align:left;padding:12px 16px}
+.right{background:var(--ok)!important;border-color:var(--ok)!important;color:#fff!important}
+.wrong{background:var(--bad)!important;border-color:var(--bad)!important;color:#fff!important}
+.bar{height:10px;border-radius:9px;background:var(--line);overflow:hidden;margin-bottom:14px}.bar i{display:block;height:100%;background:var(--leaf);transition:width .3s}
+.expl{background:var(--bg);border-left:5px solid var(--sand);padding:10px 14px;border-radius:8px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.flash{min-height:200px;display:grid;place-items:center;text-align:center;padding:24px;border-radius:18px;background:var(--sea);color:#fff;cursor:pointer;font:600 clamp(24px,4vw,34px) Fredoka,sans-serif;margin:14px 0;user-select:none}
+.flash.back{background:var(--leaf);font:700 21px Nunito,sans-serif}
+.pairs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:10px}
+.pairs .col{display:grid;gap:10px;align-content:start}
+.pairs button{text-align:left;font-size:15px}.pairs button.sel{border-color:var(--sea);box-shadow:0 0 0 3px var(--sand)}
+.pairs button.done{background:var(--ok);border-color:var(--ok);color:#fff;opacity:.7;cursor:default}
+.pool{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+.placed{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.placed li{background:var(--bg);border-left:5px solid var(--leaf);border-radius:8px;padding:8px 12px}
+.placed b{white-space:nowrap}
+.shake{animation:sh .35s}@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@media(prefers-reduced-motion:reduce){.shake{animation:none}.bar i{transition:none}}
+details{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:700;min-height:28px}
+details p{margin:.5em 0 0;color:var(--ink)}
+.lvl{margin-top:22px;color:var(--leaf)}
+.big{font:600 44px Fredoka,sans-serif;color:var(--leaf)}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.fact{position:static}.pairs{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <div><h1>Livets utveckling</h1><p>Plugga inför provet i åk 6 – läs, spela och testa dig själv.</p></div>
+  <div class="stars" aria-live="polite">Stjärnor: <b id="stars">0</b></div>
+</div></header>
+
+<section class="band"><div class="wrap">
+  <h2>Gräv genom tiden</h2>
+  <p style="margin-top:0;color:var(--mute)">Som lager i en klippa: längst ner är det äldsta, högst upp det nyaste. Tryck på ett lager.</p>
+  <div class="hero">
+    <div class="strata" id="strata"></div>
+    <div class="fact" id="fact" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Två forskare och ett viktigt ord</h2>
+  <div class="people">
+    <div class="person"><h3>Carl von Linné</h3><div class="tag">Sorterade och namngav</div><p>En svensk forskare som sorterade och namngav växter och djur. Han gav varje art två namn på latin: släktnamn och artnamn. Människan heter till exempel <i>Homo sapiens</i>.</p></div>
+    <div class="person"><h3>Charles Darwin</h3><div class="tag">Evolution och naturligt urval</div><p>Utvecklade teorin om evolution. De som är bäst anpassade till sin miljö har större chans att överleva och få ungar. Det kallas naturligt urval.</p></div>
+    <div class="person"><h3>Evolution</h3><div class="tag">Livet förändras</div><p>Livet förändras och utvecklas över lång tid. Det kan leda till nya arter eller att arter dör ut. Exempel: giraffer med längre hals når mer mat och överlever bättre.</p></div>
+  </div>
+</div></section>
+
+<section class="band" style="background:var(--card);border-top:1px solid var(--line)"><div class="wrap">
+  <h2>Spela och öva</h2>
+  <nav class="tabs" role="tablist" id="tabs"></nav>
+  <div id="game"></div>
+</div></section>
+
+<footer class="band"><div class="wrap">Byggt efter pluggunderlaget ”Livets utveckling – åk 6”. Stjärnorna sparas bara i den här webbläsaren.</div></footer>
+
+<script>
+{
+const L=[
+ {t:'Idag',n:'Homo sapiens finns överallt',c:'#d9a441',d:'<p>Det är vi! <b>Homo sapiens</b> betyder ungefär ”den visa människan” och är den moderna människan.</p>'},
+ {t:'30 000–40 000 år sedan',n:'Neandertalarna försvinner',c:'#c98a3a',d:'<p>Neandertalarna dog ut. Kvar blev bara vi, Homo sapiens.</p>'},
+ {t:'200 000 år sedan',n:'Homo sapiens finns i Afrika',c:'#b8743a',d:'<p>Den moderna människan, <b>Homo sapiens</b>, fanns i Afrika.</p>'},
+ {t:'250 000 år sedan',n:'Neandertalare lever',c:'#a3633a',d:'<p>Neandertalarna levde i <b>Europa och Asien</b>. De var släkt med oss men en annan sorts människa.</p>'},
+ {t:'65 miljoner år sedan',n:'Däggdjuren blir vanligare',c:'#5b8f3c',d:'<p>Dinosaurierna dog ut. Då blev däggdjuren vanligare.</p><p>Däggdjur har <b>päls (hår)</b> och <b>ger sina ungar mjölk</b>. Exempel: känguru, hund, människa.</p>'},
+ {t:'150 miljoner år sedan',n:'Dinosauriernas tid',c:'#3f7f4a',d:'<p>Dinosaurierna dominerade jorden.</p><ul><li><b>Brachiosaurus</b> – växtätare (åt växter)</li><li><b>Tyrannosaurus rex</b> – köttätare (åt andra djur)</li></ul>'},
+ {t:'Efter fiskarnas tid',n:'Livet kommer upp på land',c:'#2e7064',d:'<p>Först kom <b>växterna</b> upp på land, sedan djuren.</p><p><b>Groddjur</b> (t.ex. grodor) behövde fortfarande vatten för sina ägg.</p><p><b>Kräldjur</b> (ödlor, ormar, sköldpaddor) kunde leva helt på land. Deras ägg har <b>skal</b> som skyddar mot uttorkning.</p>'},
+ {t:'400 miljoner år sedan',n:'Fiskarnas tid',c:'#1e5f78',d:'<p>Många olika fiskar utvecklades.</p><p>Vissa fiskar hade <b>lungor</b> och <b>fenor som liknade ben</b> – början på djur som kunde gå upp på land.</p>'},
+ {t:'600 miljoner år sedan',n:'Många organismer lever i havet',c:'#16496b',d:'<p>De första djuren levde i havet. Exempel:</p><ul><li>toffeldjur</li><li>svampdjur</li><li>nässeldjur (har nässelceller, som maneter)</li></ul>'},
+ {t:'3,5 miljarder år sedan',n:'Livet börjar på jorden',c:'#0d3550',d:'<p>De första organismerna var mycket enkla och bestod av <b>en cell</b>. De levde i havet, och <b>bakterier</b> var bland de första.</p><p>En <b>cell</b> är livets minsta byggsten. En <b>organism</b> är något som lever.</p>'}
+];
+const st=document.getElementById('strata'),fa=document.getElementById('fact');
+st.innerHTML=L.map((l,i)=>`<button class="layer" data-i="${i}" style="background-color:${l.c}"><span>${l.n}</span><small>${l.t}</small></button>`).join('');
+const showL=i=>{const l=L[i];st.querySelectorAll('.layer').forEach(b=>b.classList.toggle('on',+b.dataset.i===i));
+ fa.innerHTML=`<span class="when">${l.t}</span><h3>${l.n}</h3>${l.d}<p class="hint">Fossil hjälper forskarna att veta detta: rester eller spår av något som levde för länge sedan, t.ex. ben, skal, växtdelar och fotspår.</p>`};
+st.addEventListener('click',e=>{const b=e.target.closest('.layer');if(b)showL(+b.dataset.i)});
+showL(L.length-1);
+
+let stars=0;try{stars=+localStorage.getItem('lu-stars')||0}catch(e){}
+const sEl=document.getElementById('stars');sEl.textContent=stars;
+const addStars=n=>{stars+=n;sEl.textContent=stars;try{localStorage.setItem('lu-stars',stars)}catch(e){}};
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+const Q=[
+ ['När började livet på jorden?',['För ungefär 3,5 miljarder år sedan','För ungefär 65 miljoner år sedan','För ungefär 400 miljoner år sedan','För ungefär 200 000 år sedan'],'Livet började för ungefär 3,5 miljarder år sedan, i havet.'],
+ ['Vad är ett fossil?',['Rester eller spår av något som levde för länge sedan','En sorts sten från en vulkan','Ett djur som lever i havet','Ett annat ord för cell'],'Exempel på fossil: ben, skal, växtdelar och fotspår.'],
+ ['Vilket är INTE ett fossil?',['En plastflaska','Ett ben','Ett skal','Ett fotspår'],'Fossil är rester eller spår av något som har levt.'],
+ ['Vad bestod de första organismerna av?',['En enda cell','Många celler','Ben och skal','Fjäll och fenor'],'De första organismerna var mycket enkla och bestod av en cell, t.ex. bakterier.'],
+ ['Var levde de första djuren?',['I havet','På land','I luften','I träden'],'Toffeldjur, svampdjur och nässeldjur levde i havet.'],
+ ['Vad har nässeldjur?',['Nässelceller','Lungor','Päls','Ägg med skal'],'Maneter är nässeldjur – de bränns med sina nässelceller.'],
+ ['Ungefär när var fiskarnas tid?',['400 miljoner år sedan','3,5 miljarder år sedan','65 miljoner år sedan','250 000 år sedan'],'För ungefär 400 miljoner år sedan utvecklades många olika fiskar.'],
+ ['Vad hade vissa fiskar som hjälpte djuren upp på land?',['Lungor och fenor som liknade ben','Vingar','Päls','Ägg med skal'],'Med lungor kan man andas luft och med benliknande fenor kan man ta sig fram.'],
+ ['Vad kom först upp på land?',['Växterna','Grodorna','Dinosaurierna','Människorna'],'Först kom växterna, sedan kunde djuren flytta upp.'],
+ ['Varför behöver groddjur vatten?',['Deras ägg måste läggas i vatten','De kan inte gå','De äter bara fisk','De har inga ben'],'Groddjurens ägg har inget skal och torkar ut på land.'],
+ ['Vad är speciellt med kräldjurens ägg?',['De har skal','De läggs alltid i vatten','De är blå','De kläcks direkt'],'Skalet skyddar ägget från att torka ut, så kräldjuren kan lägga ägg på land.'],
+ ['Vilket djur är ett kräldjur?',['Ödla','Groda','Känguru','Manet'],'Ödlor, ormar och sköldpaddor är kräldjur.'],
+ ['Brachiosaurus var en …',['växtätare','köttätare','fisk','däggdjur'],'Brachiosaurus åt växter. Tyrannosaurus rex var köttätare.'],
+ ['Vad är skillnaden mellan växtätare och köttätare?',['Växtätare äter växter, köttätare äter andra djur','Växtätare är alltid större','Köttätare lever i vatten','Det finns ingen skillnad'],'T. rex var köttätare, Brachiosaurus växtätare.'],
+ ['När dog dinosaurierna ut?',['För ungefär 65 miljoner år sedan','För ungefär 150 miljoner år sedan','För 3,5 miljarder år sedan','För 30 000 år sedan'],'Efter det blev däggdjuren vanligare.'],
+ ['Vad kännetecknar ett däggdjur?',['Har päls och ger sina ungar mjölk','Har fjäll och ägg med skal','Andas med gälar','Har nässelceller'],'Exempel på däggdjur: känguru, hund, ko, människa.'],
+ ['Vad heter den moderna människan?',['Homo sapiens','Neandertalare','Tyrannosaurus rex','Carl von Linné'],'Homo sapiens fanns i Afrika för ungefär 200 000 år sedan.'],
+ ['Var fanns Homo sapiens för 200 000 år sedan?',['I Afrika','I Europa','I Australien','I Sydamerika'],'Den moderna människan kommer från Afrika.'],
+ ['Var levde neandertalarna?',['I Europa och Asien','I Afrika och Amerika','I havet','I Australien'],'De levde för ungefär 250 000 år sedan och försvann för 30 000–40 000 år sedan.'],
+ ['Vem sorterade och namngav växter och djur?',['Carl von Linné','Charles Darwin','Alfred Nobel','Isaac Newton'],'Linné var en svensk forskare.'],
+ ['Hur många namn gav Linné varje art?',['Två: släktnamn och artnamn','Ett','Tre','Fyra'],'Namnen är på latin, t.ex. Homo sapiens.'],
+ ['Vem utvecklade teorin om evolution?',['Charles Darwin','Carl von Linné','Alfred Nobel','Albert Einstein'],'Darwin beskrev också naturligt urval.'],
+ ['Vad är naturligt urval?',['De som passar bäst i miljön överlever och får ungar','Människor väljer vilka djur som får leva','Djur väljer sin egen mat','Alla djur överlever lika bra'],'De bäst anpassade har större chans att överleva.'],
+ ['Vad betyder evolution?',['Att livet förändras och utvecklas över lång tid','Att djur flyttar till varmare länder','Att en cell delar sig','Att växter blommar'],'Evolution kan leda till nya arter eller att arter dör ut.'],
+ ['Varför kan en giraff med lång hals ha större chans att överleva?',['Den når mat högt upp som andra inte når','Den springer fortare','Den syns sämre','Den behöver inte dricka'],'Mer mat → överlever och får ungar, som också kan få lång hals.'],
+ ['Vad är en organism?',['Något som lever','En sorts sten','Ett fossil','En planet'],'Bakterier, växter, djur och människor är organismer.'],
+ ['Vad är en cell?',['Livets minsta byggsten','En sorts fossil','Ett däggdjur','Ett ägg med skal'],'Alla levande organismer är byggda av celler.']
+];
+
+const B=[['Fossil','Rester eller spår av liv från förr.'],['Evolution','Att livet förändras över lång tid.'],['Naturligt urval','De som passar bäst i miljön överlever och får ungar.'],['Linné','Sorterade och namngav växter och djur.'],['Darwin','Evolution och naturligt urval.'],['Homo sapiens','Den moderna människan.'],['Groddjur','Djur som behöver vatten för sina ägg.'],['Kräldjur','Djur som kan lägga ägg med skal på land.'],['Däggdjur','Djur med hår/päls som ger ungarna mjölk.'],['Organism','Något som lever.'],['Cell','Livets minsta byggsten.'],['Nässeldjur','Havsdjur med nässelceller, t.ex. maneter.']];
+
+const TL=L.filter(l=>/sedan/.test(l.t)).reverse();
+
+const P=[
+ [1,'Kom ihåg',[['När började livet på jorden?','För ungefär 3,5 miljarder år sedan, i havet.'],['Vad är ett fossil?','Rester eller spår av något som levde för länge sedan, t.ex. ben, skal, växtdelar eller fotspår.'],['Vad heter den moderna människan?','Homo sapiens.'],['Vad är en cell?','Livets minsta byggsten. De första organismerna bestod av bara en cell.'],['Ge två exempel på däggdjur.','T.ex. känguru och människa (också hund, katt, ko …). Däggdjur har päls och ger ungarna mjölk.'],['Vad heter forskaren som sorterade växter och djur?','Carl von Linné.']]],
+ [2,'Förklara',[['Varför behöver groddjur vatten?','Deras ägg har inget skal. På land skulle äggen torka ut, så de måste läggas i vatten.'],['Varför kan kräldjur lägga ägg på land?','Kräldjurens ägg har skal som skyddar mot uttorkning.'],['Vad är skillnaden mellan en växtätare och en köttätare?','En växtätare äter växter (t.ex. Brachiosaurus). En köttätare äter andra djur (t.ex. Tyrannosaurus rex).'],['Vad betyder evolution?','Att livet förändras och utvecklas över lång tid. Det kan leda till nya arter eller att arter dör ut.'],['Vad menas med naturligt urval?','Att de djur som är bäst anpassade till sin miljö har större chans att överleva och få ungar. Darwin kom på det.']]],
+ [3,'Förstå och resonera',[['Varför kan en giraff med lång hals ha större chans att överleva?','Den når löv högt upp i träden som andra inte når. Då får den mer mat, överlever lättare och får fler ungar. Ungarna kan ärva den långa halsen.'],['Hur kan en miljöförändring påverka vilka djur som överlever?','Om miljön ändras (t.ex. klimat eller mat) klarar sig de djur som passar den nya miljön bäst. Andra kan dö ut. Ex: dinosaurierna dog ut för 65 miljoner år sedan, och då kunde däggdjuren bli vanligare.'],['Varför är fossiler viktiga för forskare?','De visar vilka djur och växter som levde förr, när de levde och hur de såg ut. Då kan man se hur livet har förändrats över tid.'],['Hur kan naturligt urval leda till att en art förändras över tid?','De som är bäst anpassade överlever och får ungar som ärver deras egenskaper. När det upprepas i väldigt många generationer blir de bra egenskaperna vanligare, och hela arten förändras.']]]
+];
+
+const G=document.getElementById('game'),tabs=document.getElementById('tabs');
+const M={quiz:['Quiz',quiz],tid:['Ordna tiden',order],para:['Para ihop',pairs],kort:['Ordkort',cards],prov:['Provfrågor',prov]};
+tabs.innerHTML=Object.entries(M).map(([k,[n]])=>`<button role="tab" data-k="${k}">${n}</button>`).join('');
+const go=k=>{if(!M[k])k='quiz';tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));M[k][1]()};
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b){history.replaceState(null,'','#'+b.dataset.k);go(b.dataset.k)}});
+window.addEventListener('hashchange',()=>go(location.hash.slice(1)));
+
+function quiz(){
+ const qs=shuf(Q).slice(0,10);let i=0,pts=0;
+ const draw=()=>{
+  if(i===qs.length){const s=pts>=9?3:pts>=7?2:pts>=5?1:0;if(s)addStars(s);
+   G.innerHTML=`<div class="panel"><div class="big">${pts} / ${qs.length}</div><p>${pts>=9?'Superbra! Du kan det här.':pts>=7?'Bra jobbat! Lite till så sitter det.':'Fortsätt öva – titta på lagren ovan och försök igen.'} ${s?`Du fick ${s} stjärn${s>1?'or':'a'}.`:''}</p><button class="pri" id="again">Ny omgång</button></div>`;
+   G.querySelector('#again').onclick=quiz;return}
+  const [q,o,ex]=qs[i],opts=shuf(o);
+  G.innerHTML=`<div class="panel"><div class="bar"><i style="width:${i/qs.length*100}%"></i></div><p style="margin:0;color:var(--mute)">Fråga ${i+1} av ${qs.length} · Rätt: ${pts}</p><h3>${q}</h3><div class="opts">${opts.map(x=>`<button>${x}</button>`).join('')}</div><div id="fb"></div></div>`;
+  G.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{
+   const ok=b.textContent===o[0];if(ok)pts++;
+   G.querySelectorAll('.opts button').forEach(x=>{x.disabled=true;if(x.textContent===o[0])x.classList.add('right')});
+   if(!ok)b.classList.add('wrong');
+   G.querySelector('#fb').innerHTML=`<p class="expl"><b>${ok?'Rätt!':'Inte riktigt.'}</b> ${ex}</p><button class="pri" id="nx">${i+1<qs.length?'Nästa':'Se resultat'}</button>`;
+   const nx=G.querySelector('#nx');nx.onclick=()=>{i++;draw()};nx.focus()})};
+ draw()}
+
+function order(){
+ let pool=shuf(TL),next=0,miss=0;
+ const draw=()=>{
+  const done=next===TL.length;
+  G.innerHTML=`<div class="panel"><h3>${done?'Klart!':'Tryck på händelserna i rätt ordning – äldst först'}</h3><p style="margin:0;color:var(--mute)">${done?`Du gjorde ${miss} fel. ${miss===0?'Perfekt – 3 stjärnor!':miss<=2?'Bra – 2 stjärnor!':'1 stjärna. Försök igen för fler!'}`:`Misstag: ${miss}`}</p>
+  <div class="pool">${pool.map(l=>`<button data-n="${l.n}">${l.n}</button>`).join('')}</div>
+  <ol class="placed">${TL.slice(0,next).map(l=>`<li><b>${l.t}</b> – ${l.n}</li>`).join('')}</ol>
+  ${done?'<p><button class="pri" id="again">Spela igen</button></p>':''}</div>`;
+  if(done){addStars(miss===0?3:miss<=2?2:1);G.querySelector('#again').onclick=order;return}
+  G.querySelectorAll('.pool button').forEach(b=>b.onclick=()=>{
+   if(b.dataset.n===TL[next].n){next++;pool=pool.filter(l=>l.n!==b.dataset.n);draw()}
+   else{miss++;b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake','wrong');setTimeout(()=>b.classList.remove('wrong'),500);G.querySelector('p').textContent='Misstag: '+miss}})};
+ draw()}
+
+function pairs(){
+ const set=shuf(B).slice(0,6),left=shuf(set),right=shuf(set);let sel=null,miss=0,got=0;
+ G.innerHTML=`<div class="panel"><h3>Para ihop ordet med vad det betyder</h3><p style="margin:0 0 14px;color:var(--mute)" id="pm">Tryck på ett ord, sedan på rätt förklaring.</p>
+ <div class="pairs"><div class="col">${left.map(([w])=>`<button data-w="${w}" data-s="l">${w}</button>`).join('')}</div><div class="col">${right.map(([w,d])=>`<button data-w="${w}" data-s="r">${d}</button>`).join('')}</div></div><p><button id="again">Nya ord</button></p></div>`;
+ G.querySelector('#again').onclick=pairs;
+ const pm=G.querySelector('#pm');
+ G.querySelector('.pairs').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b||b.classList.contains('done'))return;
+  if(b.dataset.s==='l'){G.querySelectorAll('[data-s=l]').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');sel=b;return}
+  if(!sel){pm.textContent='Välj ett ord i vänstra kolumnen först.';return}
+  if(sel.dataset.w===b.dataset.w){[sel,b].forEach(x=>{x.classList.remove('sel');x.classList.add('done');x.disabled=true});sel=null;got++;
+   if(got===6){const s=miss===0?3:miss<=2?2:1;addStars(s);pm.textContent=`Alla rätt! ${miss} fel på vägen – du fick ${s} stjärn${s>1?'or':'a'}.`}else pm.textContent='Rätt! Fortsätt.'}
+  else{miss++;b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake','wrong');setTimeout(()=>b.classList.remove('wrong'),500);pm.textContent='Inte rätt – försök igen. Fel: '+miss}})}
+
+function cards(){
+ let deck=shuf(B),back=false,known=0;
+ const draw=()=>{
+  if(!deck.length){addStars(2);G.innerHTML=`<div class="panel"><div class="big">Alla ${B.length} ord klara!</div><p>Du fick 2 stjärnor.</p><button class="pri" id="again">Börja om</button></div>`;G.querySelector('#again').onclick=cards;return}
+  const [w,d]=deck[0];
+  G.innerHTML=`<div class="panel"><p style="margin:0;color:var(--mute)">Kvar att lära: ${deck.length} · Kan: ${known}</p>
+  <div class="flash${back?' back':''}" id="fl" role="button" tabindex="0">${back?d:w}</div>
+  <div class="row">${back?'<button class="pri" id="yes">Jag kunde det</button><button id="no">Öva mer</button>':'<button class="pri" id="flip">Vänd kortet</button>'}</div>
+  <p class="hint">Säg svaret högt innan du vänder kortet.</p></div>`;
+  const flip=()=>{back=!back;draw()};
+  G.querySelector('#fl').onclick=flip;G.querySelector('#fl').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}};
+  if(back){G.querySelector('#yes').onclick=()=>{deck.shift();known++;back=false;draw()};
+   G.querySelector('#no').onclick=()=>{deck.push(deck.shift());back=false;draw()}}
+  else G.querySelector('#flip').onclick=flip};
+ draw()}
+
+function prov(){
+ let n=0;
+ G.innerHTML=`<div class="panel"><h3>Träna inför provet</h3><p style="margin:0;color:var(--mute)">Samma frågor som på pappret. Svara först själv – högt eller på ett papper – och öppna sedan svaret.</p>
+ ${P.map(([lv,name,qs])=>`<h3 class="lvl">Nivå ${lv} – ${name}</h3>${qs.map(([q,a])=>`<details><summary>${++n}. ${q}</summary><p>${a}</p></details>`).join('')}`).join('')}</div>`}
+
+go(location.hash.slice(1));
+}
+</script>
+</body>
+</html>
