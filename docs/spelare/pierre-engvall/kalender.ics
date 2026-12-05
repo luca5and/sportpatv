@@ -48,14 +48,13 @@ URL:https://patv.se/match/philadelphia-flyers-new-york-islanders-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020460@patv.se
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T010000
 DTEND;TZID=Europe/Stockholm:20261205T040000
-SUMMARY:New York Islanders – San Jose Sharks (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund\, A
- lexander Wennberg\, Ivar Stenberg. https://patv.se/match/new-york-islander
- s-san-jose-sharks-4-dec/
+SUMMARY:New York Islanders – San Jose Sharks 2–3
+DESCRIPTION:NHL. Slutresultat 2–3. Svenskar: Emil Heineman\, Pierre Engva
+ ll\, Simon Holmstrom\, Victor Eklund\, Alexander Wennberg\, Ivar Stenberg.
+  https://patv.se/match/new-york-islanders-san-jose-sharks-4-dec/
 URL:https://patv.se/match/new-york-islanders-san-jose-sharks-4-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -81,5 +80,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ikael Backlund. https://patv.se/match/new-york-islanders-calgary-flames-10
  -dec/
 URL:https://patv.se/match/new-york-islanders-calgary-flames-10-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020512@patv.se
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T010000
+DTEND;TZID=Europe/Stockholm:20261212T040000
+SUMMARY:Carolina Hurricanes – New York Islanders (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund. ht
+ tps://patv.se/match/carolina-hurricanes-new-york-islanders-11-dec/
+URL:https://patv.se/match/carolina-hurricanes-new-york-islanders-11-dec/
 END:VEVENT
 END:VCALENDAR

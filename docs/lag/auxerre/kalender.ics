@@ -24,4 +24,14 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:559602@patv.se
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Stockholm:20261211T204500
+DTEND;TZID=Europe/Stockholm:20261211T224500
+SUMMARY:Auxerre – Toulouse (Viaplay)
+DESCRIPTION:Ligue 1. TV i Sverige: Viaplay. Svenskar: Sion Oppong. https://
+ patv.se/match/auxerre-toulouse-11-dec/
+URL:https://patv.se/match/auxerre-toulouse-11-dec/
+END:VEVENT
 END:VCALENDAR

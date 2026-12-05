@@ -25,6 +25,17 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:nhl-2026020458@patv.se
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Stockholm:20261204T040000
+DTEND;TZID=Europe/Stockholm:20261204T070000
+SUMMARY:Vegas Golden Knights – Utah Mammoth 6–1
+DESCRIPTION:NHL. Slutresultat 6–1. Svenskar: Alexander Holtz\, Rasmus And
+ ersson\, Victor Olofsson\, William Karlsson\, Kevin Stenlund. https://patv
+ .se/match/vegas-golden-knights-utah-mammoth-3-dec/
+URL:https://patv.se/match/vegas-golden-knights-utah-mammoth-3-dec/
+END:VEVENT
+BEGIN:VEVENT
 UID:nhl-2026020472@patv.se
 DTSTAMP:20261204T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T010000

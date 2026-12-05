@@ -54,4 +54,14 @@ DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Jesper Karlström. h
  ttps://patv.se/match/juventus-udinese-6-dec/
 URL:https://patv.se/match/juventus-udinese-6-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558491@patv.se
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Stockholm:20261211T204500
+DTEND;TZID=Europe/Stockholm:20261211T224500
+SUMMARY:Udinese – Frosinone (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Jesper Karlström. h
+ ttps://patv.se/match/udinese-frosinone-11-dec/
+URL:https://patv.se/match/udinese-frosinone-11-dec/
+END:VEVENT
 END:VCALENDAR

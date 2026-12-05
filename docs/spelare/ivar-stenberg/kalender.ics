@@ -103,14 +103,13 @@ URL:https://patv.se/match/new-york-rangers-san-jose-sharks-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020460@patv.se
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261205T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T010000
 DTEND;TZID=Europe/Stockholm:20261205T040000
-SUMMARY:New York Islanders – San Jose Sharks (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund\, A
- lexander Wennberg\, Ivar Stenberg. https://patv.se/match/new-york-islander
- s-san-jose-sharks-4-dec/
+SUMMARY:New York Islanders – San Jose Sharks 2–3
+DESCRIPTION:NHL. Slutresultat 2–3. Svenskar: Emil Heineman\, Pierre Engva
+ ll\, Simon Holmstrom\, Victor Eklund\, Alexander Wennberg\, Ivar Stenberg.
+  https://patv.se/match/new-york-islanders-san-jose-sharks-4-dec/
 URL:https://patv.se/match/new-york-islanders-san-jose-sharks-4-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -147,5 +146,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  er Wennberg\, Ivar Stenberg. https://patv.se/match/los-angeles-kings-san-j
  ose-sharks-9-dec/
 URL:https://patv.se/match/los-angeles-kings-san-jose-sharks-9-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020513@patv.se
+DTSTAMP:20261205T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T040000
+DTEND;TZID=Europe/Stockholm:20261212T070000
+SUMMARY:San Jose Sharks – Los Angeles Kings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Alexander Wennberg\, Ivar Stenberg\, Adrian Kempe\, Andre Lee\, Anton
+  Forsberg\, Erik Gustafsson. https://patv.se/match/san-jose-sharks-los-ang
+ eles-kings-11-dec/
+URL:https://patv.se/match/san-jose-sharks-los-angeles-kings-11-dec/
 END:VEVENT
 END:VCALENDAR
