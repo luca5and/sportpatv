@@ -104,13 +104,13 @@ URL:https://patv.se/match/edmonton-oilers-washington-capitals-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020468@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T213000
 DTEND;TZID=Europe/Stockholm:20261206T003000
-SUMMARY:Calgary Flames – Washington Capitals (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Mikael Backlund\, Rasmus Sandin\, Timothy Liljegren. https://patv.se/
- match/calgary-flames-washington-capitals-5-dec/
+SUMMARY:Calgary Flames – Washington Capitals 3–10
+DESCRIPTION:NHL. Slutresultat 3–10. Svenskar: Mikael Backlund\, Rasmus Sa
+ ndin\, Timothy Liljegren. https://patv.se/match/calgary-flames-washington-
+ capitals-5-dec/
 URL:https://patv.se/match/calgary-flames-washington-capitals-5-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -136,5 +136,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Adam Larsson\, Rasmus Sandin\, Timothy Liljegren. https://patv.se/mat
  ch/seattle-kraken-washington-capitals-10-dec/
 URL:https://patv.se/match/seattle-kraken-washington-capitals-10-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020524@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261213T030000
+DTEND;TZID=Europe/Stockholm:20261213T060000
+SUMMARY:Colorado Avalanche – Washington Capitals (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Gabriel Landeskog\, Rasmus Sandin\, Timothy Liljegren. https://patv.s
+ e/match/colorado-avalanche-washington-capitals-12-dec/
+URL:https://patv.se/match/colorado-avalanche-washington-capitals-12-dec/
 END:VEVENT
 END:VCALENDAR

@@ -46,12 +46,22 @@ URL:https://patv.se/match/levante-santander-27-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:564772@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T140000
 DTEND;TZID=Europe/Stockholm:20261205T160000
-SUMMARY:Santander – Deportivo (Disney+)
-DESCRIPTION:La Liga. TV i Sverige: Disney+. Svenskar: Simon Eriksson. https
- ://patv.se/match/santander-deportivo-5-dec/
+SUMMARY:Santander – Deportivo 1–2
+DESCRIPTION:La Liga. Slutresultat 1–2. Svenskar: Simon Eriksson. https://
+ patv.se/match/santander-deportivo-5-dec/
 URL:https://patv.se/match/santander-deportivo-5-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:564785@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T210000
+DTEND;TZID=Europe/Stockholm:20261212T230000
+SUMMARY:Real Betis – Santander (Disney+)
+DESCRIPTION:La Liga. TV i Sverige: Disney+. Svenskar: Simon Eriksson. https
+ ://patv.se/match/real-betis-santander-12-dec/
+URL:https://patv.se/match/real-betis-santander-12-dec/
 END:VEVENT
 END:VCALENDAR

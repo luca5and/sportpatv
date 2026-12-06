@@ -74,4 +74,14 @@ DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Hjalmar Ekdal. h
  ttps://patv.se/match/southampton-burnley-9-dec/
 URL:https://patv.se/match/southampton-burnley-9-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:562010@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T160000
+DTEND;TZID=Europe/Stockholm:20261212T180000
+SUMMARY:Sheffield Utd – Burnley (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Hjalmar Ekdal. h
+ ttps://patv.se/match/sheffield-utd-burnley-12-dec/
+URL:https://patv.se/match/sheffield-utd-burnley-12-dec/
+END:VEVENT
 END:VCALENDAR

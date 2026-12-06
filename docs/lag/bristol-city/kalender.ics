@@ -56,12 +56,12 @@ URL:https://patv.se/match/west-brom-bristol-city-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:561977@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T133000
 DTEND;TZID=Europe/Stockholm:20261205T153000
-SUMMARY:Bristol City – Swansea (Viaplay)
-DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Noah Eile\, Melk
- er Widell. https://patv.se/match/bristol-city-swansea-5-dec/
+SUMMARY:Bristol City – Swansea 2–4
+DESCRIPTION:Championship. Slutresultat 2–4. Svenskar: Noah Eile\, Melker 
+ Widell. https://patv.se/match/bristol-city-swansea-5-dec/
 URL:https://patv.se/match/bristol-city-swansea-5-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -74,5 +74,15 @@ DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jacob Widell Zet
  terström\, Noah Eile. https://patv.se/match/derby-county-bristol-city-9-d
  ec/
 URL:https://patv.se/match/derby-county-bristol-city-9-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:562002@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T160000
+DTEND;TZID=Europe/Stockholm:20261212T180000
+SUMMARY:West Ham – Bristol City (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Noah Eile. https
+ ://patv.se/match/west-ham-bristol-city-12-dec/
+URL:https://patv.se/match/west-ham-bristol-city-12-dec/
 END:VEVENT
 END:VCALENDAR

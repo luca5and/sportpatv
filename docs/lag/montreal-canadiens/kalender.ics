@@ -114,13 +114,13 @@ URL:https://patv.se/match/montreal-canadiens-tampa-bay-lightning-2-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020465@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T190000
 DTEND;TZID=Europe/Stockholm:20261205T220000
-SUMMARY:Montréal Canadiens – Florida Panthers (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adam Engström\, Oliver Kapanen\, Gustav Forsling\, Jacob Markström.
-  https://patv.se/match/montreal-canadiens-florida-panthers-5-dec/
+SUMMARY:Montréal Canadiens – Florida Panthers 4–2
+DESCRIPTION:NHL. Slutresultat 4–2. Svenskar: Adam Engstrom\, Oliver Kapan
+ en\, Gustav Forsling\, Jacob Markstrom. https://patv.se/match/montreal-can
+ adiens-florida-panthers-5-dec/
 URL:https://patv.se/match/montreal-canadiens-florida-panthers-5-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -158,5 +158,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Adam Engström\, Oliver Kapanen\, Leo Carlsson. https://patv.se/match
  /montreal-canadiens-anaheim-ducks-10-dec/
 URL:https://patv.se/match/montreal-canadiens-anaheim-ducks-10-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020515@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T190000
+DTEND;TZID=Europe/Stockholm:20261212T220000
+SUMMARY:Columbus Blue Jackets – Montréal Canadiens (Viaplay eller Disney
+ +?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Isac Lundeström\, Adam Engström\, Oliver Kapanen. https://patv.se/m
+ atch/columbus-blue-jackets-montreal-canadiens-12-dec/
+URL:https://patv.se/match/columbus-blue-jackets-montreal-canadiens-12-dec/
 END:VEVENT
 END:VCALENDAR

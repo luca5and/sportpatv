@@ -103,15 +103,13 @@ URL:https://patv.se/match/carolina-hurricanes-columbus-blue-jackets-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020466@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T200000
 DTEND;TZID=Europe/Stockholm:20261205T230000
-SUMMARY:Nashville Predators – Columbus Blue Jackets (Viaplay eller Disney
- +?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils Höglander\, Isac
-  Lundeström. https://patv.se/match/nashville-predators-columbus-blue-jack
- ets-5-dec/
+SUMMARY:Nashville Predators – Columbus Blue Jackets 1–2
+DESCRIPTION:NHL. Slutresultat 1–2. Svenskar: Adam Edstrom\, Adam Wilsby\,
+  Filip Forsberg\, Nils Hoglander\, Isac Lundeström. https://patv.se/match
+ /nashville-predators-columbus-blue-jackets-5-dec/
 URL:https://patv.se/match/nashville-predators-columbus-blue-jackets-5-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -137,5 +135,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  n Ek\, Jonas Brodin. https://patv.se/match/columbus-blue-jackets-minnesota
  -wild-10-dec/
 URL:https://patv.se/match/columbus-blue-jackets-minnesota-wild-10-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020515@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T190000
+DTEND;TZID=Europe/Stockholm:20261212T220000
+SUMMARY:Columbus Blue Jackets – Montréal Canadiens (Viaplay eller Disney
+ +?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Isac Lundeström\, Adam Engström\, Oliver Kapanen. https://patv.se/m
+ atch/columbus-blue-jackets-montreal-canadiens-12-dec/
+URL:https://patv.se/match/columbus-blue-jackets-montreal-canadiens-12-dec/
 END:VEVENT
 END:VCALENDAR

@@ -24,4 +24,14 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:559597@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T204500
+DTEND;TZID=Europe/Stockholm:20261212T224500
+SUMMARY:Angers SCO – Strasbourg (Viaplay)
+DESCRIPTION:Ligue 1. TV i Sverige: Viaplay. Svenskar: Benjamin Brantlind\, 
+ Sebastian Nanasi. https://patv.se/match/angers-sco-strasbourg-12-dec/
+URL:https://patv.se/match/angers-sco-strasbourg-12-dec/
+END:VEVENT
 END:VCALENDAR

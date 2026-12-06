@@ -66,12 +66,12 @@ URL:https://patv.se/match/liverpool-sunderland-2-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:560676@patv.se
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T133000
 DTEND;TZID=Europe/Stockholm:20261205T153000
-SUMMARY:Chelsea – Liverpool (Prime Video)
-DESCRIPTION:Premier League. TV i Sverige: Prime Video. Svenskar: Alexander 
- Isak. https://patv.se/match/chelsea-liverpool-5-dec/
+SUMMARY:Chelsea – Liverpool 3–0
+DESCRIPTION:Premier League. Slutresultat 3–0. Svenskar: Alexander Isak. h
+ ttps://patv.se/match/chelsea-liverpool-5-dec/
 URL:https://patv.se/match/chelsea-liverpool-5-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -83,5 +83,16 @@ SUMMARY:Liverpool – Porto (Viaplay)
 DESCRIPTION:Champions League. TV i Sverige: Viaplay. Svenskar: Alexander Is
  ak. https://patv.se/match/liverpool-porto-9-dec/
 URL:https://patv.se/match/liverpool-porto-9-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:560690@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T160000
+DTEND;TZID=Europe/Stockholm:20261212T180000
+SUMMARY:Liverpool – Leeds United (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Alexander Isak\, Gabriel Gudmundsson. https://patv.se/
+ match/liverpool-leeds-united-12-dec/
+URL:https://patv.se/match/liverpool-leeds-united-12-dec/
 END:VEVENT
 END:VCALENDAR

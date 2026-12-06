@@ -56,12 +56,12 @@ URL:https://patv.se/match/como-1907-juventus-29-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:558507@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T150000
 DTEND;TZID=Europe/Stockholm:20261205T170000
-SUMMARY:Monza – Como 1907 (TV4 Play)
-DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Noel Törnqvist\, Ad
- rian Lahdo. https://patv.se/match/monza-como-1907-5-dec/
+SUMMARY:Monza – Como 1907 2–0
+DESCRIPTION:Serie A. Slutresultat 2–0. Svenskar: Noel Törnqvist\, Adrian
+  Lahdo. https://patv.se/match/monza-como-1907-5-dec/
 URL:https://patv.se/match/monza-como-1907-5-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -73,5 +73,15 @@ SUMMARY:Real Betis – Como 1907 (Viaplay)
 DESCRIPTION:Champions League. TV i Sverige: Viaplay. Svenskar: Adrian Lahdo
  . https://patv.se/match/real-betis-como-1907-9-dec/
 URL:https://patv.se/match/real-betis-como-1907-9-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:558490@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T204500
+DTEND;TZID=Europe/Stockholm:20261212T224500
+SUMMARY:Como 1907 – Bologna (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Adrian Lahdo\, Emil 
+ Holm\, Jesper Karlsson. https://patv.se/match/como-1907-bologna-12-dec/
+URL:https://patv.se/match/como-1907-bologna-12-dec/
 END:VEVENT
 END:VCALENDAR

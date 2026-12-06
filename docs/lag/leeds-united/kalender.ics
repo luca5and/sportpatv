@@ -56,13 +56,23 @@ URL:https://patv.se/match/man-city-leeds-united-2-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:560674@patv.se
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T160000
 DTEND;TZID=Europe/Stockholm:20261205T180000
-SUMMARY:Leeds United – Ipswich Town (Viaplay)
-DESCRIPTION:Premier League. TV i Sverige: Viaplay (bör sändas). Svenskar:
-  Gabriel Gudmundsson. https://patv.se/match/leeds-united-ipswich-town-5-de
- c/
+SUMMARY:Leeds United – Ipswich Town 2–1
+DESCRIPTION:Premier League. Slutresultat 2–1. Svenskar: Gabriel Gudmundss
+ on. https://patv.se/match/leeds-united-ipswich-town-5-dec/
 URL:https://patv.se/match/leeds-united-ipswich-town-5-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:560690@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T160000
+DTEND;TZID=Europe/Stockholm:20261212T180000
+SUMMARY:Liverpool – Leeds United (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Alexander Isak\, Gabriel Gudmundsson. https://patv.se/
+ match/liverpool-leeds-united-12-dec/
+URL:https://patv.se/match/liverpool-leeds-united-12-dec/
 END:VEVENT
 END:VCALENDAR

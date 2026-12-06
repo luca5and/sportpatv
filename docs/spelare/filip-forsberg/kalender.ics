@@ -95,15 +95,13 @@ URL:https://patv.se/match/nashville-predators-chicago-blackhawks-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020466@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T200000
 DTEND;TZID=Europe/Stockholm:20261205T230000
-SUMMARY:Nashville Predators – Columbus Blue Jackets (Viaplay eller Disney
- +?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils Höglander\, Isac
-  Lundeström. https://patv.se/match/nashville-predators-columbus-blue-jack
- ets-5-dec/
+SUMMARY:Nashville Predators – Columbus Blue Jackets 1–2
+DESCRIPTION:NHL. Slutresultat 1–2. Svenskar: Adam Edstrom\, Adam Wilsby\,
+  Filip Forsberg\, Nils Hoglander\, Isac Lundeström. https://patv.se/match
+ /nashville-predators-columbus-blue-jackets-5-dec/
 URL:https://patv.se/match/nashville-predators-columbus-blue-jackets-5-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -142,5 +140,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  by\, Filip Forsberg\, Nils Höglander. https://patv.se/match/vancouver-can
  ucks-nashville-predators-10-dec/
 URL:https://patv.se/match/vancouver-canucks-nashville-predators-10-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020526@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261213T040000
+DTEND;TZID=Europe/Stockholm:20261213T070000
+SUMMARY:Seattle Kraken – Nashville Predators (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Larsson\, Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils H
+ öglander. https://patv.se/match/seattle-kraken-nashville-predators-12-dec
+ /
+URL:https://patv.se/match/seattle-kraken-nashville-predators-12-dec/
 END:VEVENT
 END:VCALENDAR

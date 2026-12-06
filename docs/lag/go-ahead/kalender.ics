@@ -54,4 +54,14 @@ DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Victor Edvardsen.
  https://patv.se/match/go-ahead-twente-6-dec/
 URL:https://patv.se/match/go-ahead-twente-6-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558809@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T184500
+DTEND;TZID=Europe/Stockholm:20261212T204500
+SUMMARY:Heerenveen – Go Ahead (Viaplay)
+DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Marcus Linday\, Vi
+ ctor Edvardsen. https://patv.se/match/heerenveen-go-ahead-12-dec/
+URL:https://patv.se/match/heerenveen-go-ahead-12-dec/
+END:VEVENT
 END:VCALENDAR

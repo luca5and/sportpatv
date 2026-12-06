@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:567372@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T213000
 DTEND;TZID=Europe/Stockholm:20261205T233000
-SUMMARY:Braga – Arouca (kanal ej klar)
-DESCRIPTION:Primeira Liga. TV i Sverige: Ej bekräftat. Svenskar: Gustaf La
- gerbielke. https://patv.se/match/braga-arouca-5-dec/
+SUMMARY:Braga – Arouca 3–2
+DESCRIPTION:Primeira Liga. Slutresultat 3–2. Svenskar: Gustaf Lagerbielke
+ . https://patv.se/match/braga-arouca-5-dec/
 URL:https://patv.se/match/braga-arouca-5-dec/
 END:VEVENT
 END:VCALENDAR

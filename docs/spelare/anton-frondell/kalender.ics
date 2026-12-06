@@ -156,4 +156,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ps://patv.se/match/winnipeg-jets-chicago-blackhawks-10-dec/
 URL:https://patv.se/match/winnipeg-jets-chicago-blackhawks-10-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020522@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261213T010000
+DTEND;TZID=Europe/Stockholm:20261213T040000
+SUMMARY:Chicago Blackhawks – Utah Mammoth (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Frondell\, Kevin Stenlund. https://patv.se/match/chicago-blackh
+ awks-utah-mammoth-12-dec/
+URL:https://patv.se/match/chicago-blackhawks-utah-mammoth-12-dec/
+END:VEVENT
 END:VCALENDAR

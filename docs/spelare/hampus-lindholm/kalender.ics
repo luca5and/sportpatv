@@ -94,14 +94,14 @@ URL:https://patv.se/match/boston-bruins-colorado-avalanche-1-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020464@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T190000
 DTEND;TZID=Europe/Stockholm:20261205T220000
-SUMMARY:Boston Bruins – Detroit Red Wings (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Elias Lindholm\, Hampus Lindholm\, Albert Johansson\, Andreas Englund
- \, Anton Johansson\, Lucas Raymond\, Viktor Arvidsson\, William Wallinder.
-  https://patv.se/match/boston-bruins-detroit-red-wings-5-dec/
+SUMMARY:Boston Bruins – Detroit Red Wings 6–3
+DESCRIPTION:NHL. Slutresultat 6–3. Svenskar: Elias Lindholm\, Hampus Lind
+ holm\, Albert Johansson\, Andreas Englund\, Anton Johansson\, Lucas Raymon
+ d\, Viktor Arvidsson\, William Wallinder. https://patv.se/match/boston-bru
+ ins-detroit-red-wings-5-dec/
 URL:https://patv.se/match/boston-bruins-detroit-red-wings-5-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -126,5 +126,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ampus Lindholm. https://patv.se/match/tampa-bay-lightning-boston-bruins-10
  -dec/
 URL:https://patv.se/match/tampa-bay-lightning-boston-bruins-10-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020514@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T190000
+DTEND;TZID=Europe/Stockholm:20261212T220000
+SUMMARY:Boston Bruins – New Jersey Devils (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Lindholm\, Hampus Lindholm\, Jesper Boqvist\, Jesper Bratt. htt
+ ps://patv.se/match/boston-bruins-new-jersey-devils-12-dec/
+URL:https://patv.se/match/boston-bruins-new-jersey-devils-12-dec/
 END:VEVENT
 END:VCALENDAR

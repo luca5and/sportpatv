@@ -148,4 +148,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  c/
 URL:https://patv.se/match/buffalo-sabres-edmonton-oilers-10-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020520@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261213T010000
+DTEND;TZID=Europe/Stockholm:20261213T040000
+SUMMARY:Ottawa Senators – Edmonton Oilers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: André Burakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel Ersson
+ \, William Eklund\, Filip Hållander\, Mattias Ekholm\, Mattias Janmark. h
+ ttps://patv.se/match/ottawa-senators-edmonton-oilers-12-dec/
+URL:https://patv.se/match/ottawa-senators-edmonton-oilers-12-dec/
+END:VEVENT
 END:VCALENDAR

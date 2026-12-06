@@ -54,4 +54,14 @@ DESCRIPTION:Ligue 1. TV i Sverige: Viaplay. Svenskar: Isak Jansson. https:/
  /patv.se/match/marseille-nice-6-dec/
 URL:https://patv.se/match/marseille-nice-6-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:559595@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T204500
+DTEND;TZID=Europe/Stockholm:20261212T224500
+SUMMARY:Nice – RC Lens (Viaplay)
+DESCRIPTION:Ligue 1. TV i Sverige: Viaplay. Svenskar: Isak Jansson. https:/
+ /patv.se/match/nice-rc-lens-12-dec/
+URL:https://patv.se/match/nice-rc-lens-12-dec/
+END:VEVENT
 END:VCALENDAR

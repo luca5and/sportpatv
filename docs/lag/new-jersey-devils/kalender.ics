@@ -115,26 +115,24 @@ URL:https://patv.se/match/ottawa-senators-new-jersey-devils-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020467@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T210000
 DTEND;TZID=Europe/Stockholm:20261206T000000
-SUMMARY:Pittsburgh Penguins – New Jersey Devils (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Elmer Söderblom\, Erik Karlsson\, Rickard Rakell\, Jesper Boqvist\, 
- Jesper Bratt. https://patv.se/match/pittsburgh-penguins-new-jersey-devils-
- 5-dec/
+SUMMARY:Pittsburgh Penguins – New Jersey Devils 4–7
+DESCRIPTION:NHL. Slutresultat 4–7. Svenskar: Elmer Soderblom\, Erik Karls
+ son\, Rickard Rakell\, Jesper Boqvist\, Jesper Bratt. https://patv.se/matc
+ h/pittsburgh-penguins-new-jersey-devils-5-dec/
 URL:https://patv.se/match/pittsburgh-penguins-new-jersey-devils-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020484@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261208T010000
 DTEND;TZID=Europe/Stockholm:20261208T040000
 SUMMARY:New York Rangers – New Jersey Devils (Viaplay eller Disney+?)
 DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Anton Blidh\, Marcus Pettersson\, Mika Zibanejad\, Jesper Boqvist\, J
- esper Bratt. https://patv.se/match/new-york-rangers-new-jersey-devils-7-de
- c/
+ kar: Marcus Pettersson\, Mika Zibanejad\, Jesper Boqvist\, Jesper Bratt. h
+ ttps://patv.se/match/new-york-rangers-new-jersey-devils-7-dec/
 URL:https://patv.se/match/new-york-rangers-new-jersey-devils-7-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -148,5 +146,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  Anton Johansson\, Lucas Raymond\, Viktor Arvidsson\, William Wallinder. ht
  tps://patv.se/match/new-jersey-devils-detroit-red-wings-9-dec/
 URL:https://patv.se/match/new-jersey-devils-detroit-red-wings-9-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020514@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T190000
+DTEND;TZID=Europe/Stockholm:20261212T220000
+SUMMARY:Boston Bruins – New Jersey Devils (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Lindholm\, Hampus Lindholm\, Jesper Boqvist\, Jesper Bratt. htt
+ ps://patv.se/match/boston-bruins-new-jersey-devils-12-dec/
+URL:https://patv.se/match/boston-bruins-new-jersey-devils-12-dec/
 END:VEVENT
 END:VCALENDAR

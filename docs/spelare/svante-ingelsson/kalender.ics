@@ -56,12 +56,12 @@ URL:https://patv.se/match/west-ham-stoke-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:561986@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T160000
 DTEND;TZID=Europe/Stockholm:20261205T180000
-SUMMARY:Stoke – QPR (Viaplay)
-DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Svante Ingelsson
- \, Viktor Johansson. https://patv.se/match/stoke-qpr-5-dec/
+SUMMARY:Stoke – QPR 1–0
+DESCRIPTION:Championship. Slutresultat 1–0. Svenskar: Svante Ingelsson\, 
+ Viktor Johansson. https://patv.se/match/stoke-qpr-5-dec/
 URL:https://patv.se/match/stoke-qpr-5-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -73,5 +73,15 @@ SUMMARY:Lincoln City – Stoke (Viaplay)
 DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Svante Ingelsson
  \, Viktor Johansson. https://patv.se/match/lincoln-city-stoke-9-dec/
 URL:https://patv.se/match/lincoln-city-stoke-9-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:562005@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T133000
+DTEND;TZID=Europe/Stockholm:20261212T153000
+SUMMARY:Stoke – West Brom (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Svante Ingelsson
+ \, Viktor Johansson. https://patv.se/match/stoke-west-brom-12-dec/
+URL:https://patv.se/match/stoke-west-brom-12-dec/
 END:VEVENT
 END:VCALENDAR

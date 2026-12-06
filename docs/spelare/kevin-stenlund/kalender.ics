@@ -122,13 +122,13 @@ URL:https://patv.se/match/vegas-golden-knights-utah-mammoth-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020474@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T040000
 DTEND;TZID=Europe/Stockholm:20261206T070000
-SUMMARY:Los Angeles Kings – Utah Mammoth (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adrian Kempe\, Andre Lee\, Anton Forsberg\, Erik Gustafsson\, Kevin S
- tenlund. https://patv.se/match/los-angeles-kings-utah-mammoth-5-dec/
+SUMMARY:Los Angeles Kings – Utah Mammoth 4–1
+DESCRIPTION:NHL. Slutresultat 4–1. Svenskar: Adrian Kempe\, Andre Lee\, A
+ nton Forsberg\, Erik Gustafsson\, Kevin Stenlund. https://patv.se/match/lo
+ s-angeles-kings-utah-mammoth-5-dec/
 URL:https://patv.se/match/los-angeles-kings-utah-mammoth-5-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -141,5 +141,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Kevin Stenlund\, Jonatan Berggren\, Otto Stenberg\, Philip Broberg. h
  ttps://patv.se/match/utah-mammoth-st-louis-blues-10-dec/
 URL:https://patv.se/match/utah-mammoth-st-louis-blues-10-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020522@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261213T010000
+DTEND;TZID=Europe/Stockholm:20261213T040000
+SUMMARY:Chicago Blackhawks – Utah Mammoth (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Frondell\, Kevin Stenlund. https://patv.se/match/chicago-blackh
+ awks-utah-mammoth-12-dec/
+URL:https://patv.se/match/chicago-blackhawks-utah-mammoth-12-dec/
 END:VEVENT
 END:VCALENDAR

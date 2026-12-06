@@ -44,4 +44,14 @@ DESCRIPTION:Championship. Slutresultat 1–0. Svenskar: Noah Eile. https://
  patv.se/match/west-brom-bristol-city-28-nov/
 URL:https://patv.se/match/west-brom-bristol-city-28-nov/
 END:VEVENT
+BEGIN:VEVENT
+UID:562005@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T133000
+DTEND;TZID=Europe/Stockholm:20261212T153000
+SUMMARY:Stoke – West Brom (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Svante Ingelsson
+ \, Viktor Johansson. https://patv.se/match/stoke-west-brom-12-dec/
+URL:https://patv.se/match/stoke-west-brom-12-dec/
+END:VEVENT
 END:VCALENDAR

@@ -46,12 +46,22 @@ URL:https://patv.se/match/le-havre-strasbourg-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:559610@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T204500
 DTEND;TZID=Europe/Stockholm:20261205T224500
-SUMMARY:Strasbourg – Lorient (Viaplay)
-DESCRIPTION:Ligue 1. TV i Sverige: Viaplay. Svenskar: Benjamin Brantlind\, 
- Sebastian Nanasi. https://patv.se/match/strasbourg-lorient-5-dec/
+SUMMARY:Strasbourg – Lorient 0–2
+DESCRIPTION:Ligue 1. Slutresultat 0–2. Svenskar: Benjamin Brantlind\, Seb
+ astian Nanasi. https://patv.se/match/strasbourg-lorient-5-dec/
 URL:https://patv.se/match/strasbourg-lorient-5-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:559597@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T204500
+DTEND;TZID=Europe/Stockholm:20261212T224500
+SUMMARY:Angers SCO – Strasbourg (Viaplay)
+DESCRIPTION:Ligue 1. TV i Sverige: Viaplay. Svenskar: Benjamin Brantlind\, 
+ Sebastian Nanasi. https://patv.se/match/angers-sco-strasbourg-12-dec/
+URL:https://patv.se/match/angers-sco-strasbourg-12-dec/
 END:VEVENT
 END:VCALENDAR

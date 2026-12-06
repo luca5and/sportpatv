@@ -56,12 +56,12 @@ URL:https://patv.se/match/derby-county-watford-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:561988@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T133000
 DTEND;TZID=Europe/Stockholm:20261205T153000
-SUMMARY:Middlesbrough – Derby County (Viaplay)
-DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jacob Widell Zet
- terström. https://patv.se/match/middlesbrough-derby-county-5-dec/
+SUMMARY:Middlesbrough – Derby County 1–1
+DESCRIPTION:Championship. Slutresultat 1–1. Svenskar: Jacob Widell Zetter
+ ström. https://patv.se/match/middlesbrough-derby-county-5-dec/
 URL:https://patv.se/match/middlesbrough-derby-county-5-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -74,5 +74,15 @@ DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jacob Widell Zet
  terström\, Noah Eile. https://patv.se/match/derby-county-bristol-city-9-d
  ec/
 URL:https://patv.se/match/derby-county-bristol-city-9-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:562008@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T160000
+DTEND;TZID=Europe/Stockholm:20261212T180000
+SUMMARY:Blackburn – Derby County (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jacob Widell Zet
+ terström. https://patv.se/match/blackburn-derby-county-12-dec/
+URL:https://patv.se/match/blackburn-derby-county-12-dec/
 END:VEVENT
 END:VCALENDAR

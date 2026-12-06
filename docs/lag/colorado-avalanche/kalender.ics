@@ -102,13 +102,13 @@ URL:https://patv.se/match/detroit-red-wings-colorado-avalanche-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020470@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T010000
 DTEND;TZID=Europe/Stockholm:20261206T040000
-SUMMARY:New York Rangers – Colorado Avalanche (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Anton Blidh\, Marcus Pettersson\, Mika Zibanejad\, Gabriel Landeskog.
-  https://patv.se/match/new-york-rangers-colorado-avalanche-5-dec/
+SUMMARY:New York Rangers – Colorado Avalanche 3–4 efter förlängning
+DESCRIPTION:NHL. Slutresultat 3–4 efter förlängning. Svenskar: Marcus P
+ ettersson\, Mika Zibanejad\, Gabriel Landeskog. https://patv.se/match/new-
+ york-rangers-colorado-avalanche-5-dec/
 URL:https://patv.se/match/new-york-rangers-colorado-avalanche-5-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -133,5 +133,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Jonatan Berggren\, Otto Stenberg\, Philip Broberg\, Gabriel Landeskog
  . https://patv.se/match/st-louis-blues-colorado-avalanche-8-dec/
 URL:https://patv.se/match/st-louis-blues-colorado-avalanche-8-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020524@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261213T030000
+DTEND;TZID=Europe/Stockholm:20261213T060000
+SUMMARY:Colorado Avalanche – Washington Capitals (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Gabriel Landeskog\, Rasmus Sandin\, Timothy Liljegren. https://patv.s
+ e/match/colorado-avalanche-washington-capitals-12-dec/
+URL:https://patv.se/match/colorado-avalanche-washington-capitals-12-dec/
 END:VEVENT
 END:VCALENDAR

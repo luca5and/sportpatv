@@ -105,14 +105,14 @@ URL:https://patv.se/match/vegas-golden-knights-utah-mammoth-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020472@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T010000
 DTEND;TZID=Europe/Stockholm:20261206T040000
-SUMMARY:Vegas Golden Knights – Winnipeg Jets (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Alexander Holtz\, Rasmus Andersson\, Victor Olofsson\, William Karlss
- on\, Elias Salomonsson\, Isak Rosén\, Viggo Björck. https://patv.se/matc
- h/vegas-golden-knights-winnipeg-jets-5-dec/
+SUMMARY:Vegas Golden Knights – Winnipeg Jets 3–2
+DESCRIPTION:NHL. Slutresultat 3–2. Svenskar: Alexander Holtz\, Rasmus And
+ ersson\, Victor Olofsson\, William Karlsson\, Elias Salomonsson\, Isak Ros
+ en\, Viggo Björck. https://patv.se/match/vegas-golden-knights-winnipeg-je
+ ts-5-dec/
 URL:https://patv.se/match/vegas-golden-knights-winnipeg-jets-5-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -140,5 +140,18 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
   William Karlsson. https://patv.se/match/ottawa-senators-vegas-golden-knig
  hts-10-dec/
 URL:https://patv.se/match/ottawa-senators-vegas-golden-knights-10-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020519@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261213T010000
+DTEND;TZID=Europe/Stockholm:20261213T040000
+SUMMARY:Toronto Maple Leafs – Vegas Golden Knights (Viaplay eller Disney+
+ ?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Oliver Ekman Larsson\, William Nylander\, Alexander Holtz\, Rasmus An
+ dersson\, Victor Olofsson\, William Karlsson. https://patv.se/match/toront
+ o-maple-leafs-vegas-golden-knights-12-dec/
+URL:https://patv.se/match/toronto-maple-leafs-vegas-golden-knights-12-dec/
 END:VEVENT
 END:VCALENDAR

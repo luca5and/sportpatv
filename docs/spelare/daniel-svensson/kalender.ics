@@ -74,4 +74,14 @@ DESCRIPTION:Champions League. TV i Sverige: Viaplay. Svenskar: Daniel Svens
  son. https://patv.se/match/dortmund-inter-9-dec/
 URL:https://patv.se/match/dortmund-inter-9-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:565887@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T153000
+DTEND;TZID=Europe/Stockholm:20261212T173000
+SUMMARY:Dortmund – Augsburg (Viaplay)
+DESCRIPTION:Bundesliga. TV i Sverige: Viaplay. Svenskar: Daniel Svensson. h
+ ttps://patv.se/match/dortmund-augsburg-12-dec/
+URL:https://patv.se/match/dortmund-augsburg-12-dec/
+END:VEVENT
 END:VCALENDAR

@@ -26,12 +26,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:558813@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T210000
 DTEND;TZID=Europe/Stockholm:20261205T230000
-SUMMARY:Sittard – Zwolle (Viaplay)
-DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Kristoffer Peterso
- n. https://patv.se/match/sittard-zwolle-5-dec/
+SUMMARY:Sittard – Zwolle 0–0
+DESCRIPTION:Eredivisie. Slutresultat 0–0. Svenskar: Kristoffer Peterson. 
+ https://patv.se/match/sittard-zwolle-5-dec/
 URL:https://patv.se/match/sittard-zwolle-5-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:558802@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T210000
+DTEND;TZID=Europe/Stockholm:20261212T230000
+SUMMARY:Zwolle – Excelsior (Viaplay)
+DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Casper Widell\, Ya
+ cqub Finey. https://patv.se/match/zwolle-excelsior-12-dec/
+URL:https://patv.se/match/zwolle-excelsior-12-dec/
 END:VEVENT
 END:VCALENDAR

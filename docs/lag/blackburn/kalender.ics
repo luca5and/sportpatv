@@ -34,4 +34,14 @@ DESCRIPTION:Championship. Slutresultat 2–2. Svenskar: Hjalmar Ekdal. http
  s://patv.se/match/burnley-blackburn-22-nov/
 URL:https://patv.se/match/burnley-blackburn-22-nov/
 END:VEVENT
+BEGIN:VEVENT
+UID:562008@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T160000
+DTEND;TZID=Europe/Stockholm:20261212T180000
+SUMMARY:Blackburn – Derby County (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jacob Widell Zet
+ terström. https://patv.se/match/blackburn-derby-county-12-dec/
+URL:https://patv.se/match/blackburn-derby-county-12-dec/
+END:VEVENT
 END:VCALENDAR

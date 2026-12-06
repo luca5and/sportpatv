@@ -44,4 +44,14 @@ DESCRIPTION:Championship. Slutresultat 1–0. Svenskar: Svante Ingelsson\,
  Viktor Johansson. https://patv.se/match/west-ham-stoke-28-nov/
 URL:https://patv.se/match/west-ham-stoke-28-nov/
 END:VEVENT
+BEGIN:VEVENT
+UID:562002@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T160000
+DTEND;TZID=Europe/Stockholm:20261212T180000
+SUMMARY:West Ham – Bristol City (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Noah Eile. https
+ ://patv.se/match/west-ham-bristol-city-12-dec/
+URL:https://patv.se/match/west-ham-bristol-city-12-dec/
+END:VEVENT
 END:VCALENDAR

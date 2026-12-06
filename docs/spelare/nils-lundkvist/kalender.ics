@@ -100,14 +100,14 @@ URL:https://patv.se/match/seattle-kraken-dallas-stars-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020475@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261206T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T040000
 DTEND;TZID=Europe/Stockholm:20261206T070000
-SUMMARY:Vancouver Canucks – Dallas Stars (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Elias Pettersson #25\, Elias Pettersson #40\, Jonathan Lekkerimäki\,
-  Liam Öhgren\, Linus Karlsson\, Tom Willander\, Nils Lundkvist\, Oskar B
- äck. https://patv.se/match/vancouver-canucks-dallas-stars-5-dec/
+SUMMARY:Vancouver Canucks – Dallas Stars 2–5
+DESCRIPTION:NHL. Slutresultat 2–5. Svenskar: Elias Pettersson #25\, Elias
+  Pettersson #40\, Jonathan Lekkerimäki\, Liam Ohgren\, Linus Karlsson\, T
+ om Willander\, Nils Lundkvist\, Oskar Bäck. https://patv.se/match/vancouv
+ er-canucks-dallas-stars-5-dec/
 URL:https://patv.se/match/vancouver-canucks-dallas-stars-5-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -120,5 +120,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Nils Lundkvist\, Oskar Bäck\, Oliver Ekman Larsson\, William Nylande
  r. https://patv.se/match/dallas-stars-toronto-maple-leafs-9-dec/
 URL:https://patv.se/match/dallas-stars-toronto-maple-leafs-9-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020523@patv.se
+DTSTAMP:20261206T000000Z
+DTSTART;TZID=Europe/Stockholm:20261213T020000
+DTEND;TZID=Europe/Stockholm:20261213T050000
+SUMMARY:Dallas Stars – St. Louis Blues (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Nils Lundkvist\, Oskar Bäck\, Jonatan Berggren\, Otto Stenberg\, Phi
+ lip Broberg. https://patv.se/match/dallas-stars-st-louis-blues-12-dec/
+URL:https://patv.se/match/dallas-stars-st-louis-blues-12-dec/
 END:VEVENT
 END:VCALENDAR
