@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hinduism och buddhism – plugga</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: friendly study buddy for a 12-year-old; short, clear Swedish.
+   IDEA: two religions side by side, like two temple doors – saffron for hinduism, monk-robe maroon for buddhism.
+   PICTURE: the topic explorer, and the eight-spoked wheel you can turn spoke by spoke.
+   COLOUR and TYPE: maroon band, saffron and gold accents on white; Fredoka titles, Nunito text.
+   LAYOUT: header, explorer, wheel, compare table, game tabs. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1a1012);--ink:light-dark(#22161a,#f1e8ea);--mute:light-dark(#5f4b52,#bfaab0);--h:#e0701b;--b:#7a1f33;--gold:#e6b422;--card:light-dark(#fbf4ef,#2a1a1e);--line:light-dark(#ecdcd2,#45292f);--ok:#2f8a4f;--bad:#cc3b33}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.1;margin:0 0 .4em;text-wrap:balance}
+h1{font-size:clamp(32px,6vw,50px)}h2{font-size:clamp(26px,4vw,34px)}h3{font-size:21px}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+header{background:linear-gradient(100deg,var(--h) 0 50%,var(--b) 50%);color:#fff}
+header .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between}
+header p{margin:0;color:#fff3e6}
+.stars{font:600 20px Fredoka,sans-serif;background:#0000002e;border-radius:99px;padding:8px 18px;white-space:nowrap}.stars b{color:var(--gold)}
+.lead{margin-top:0;color:var(--mute)}
+.switch{display:flex;gap:8px;margin-bottom:16px}
+.switch button[aria-pressed=true].h{background:var(--h);border-color:var(--h);color:#fff}
+.switch button[aria-pressed=true].bu{background:var(--b);border-color:var(--b);color:#fff}
+.explore{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font-size:15px;min-height:40px;padding:6px 14px}
+.chips button.on{border-color:var(--c);background:var(--c);color:#fff}
+.fact{background:var(--card);border-radius:18px;padding:22px 24px;border:1px solid var(--line);border-top:8px solid var(--c);position:sticky;top:16px}
+.fact ul{padding-left:20px;margin:.4em 0}
+.wheelbox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.fig{position:relative;aspect-ratio:1;max-width:440px;width:100%;margin:0 auto}.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.spoke{cursor:pointer}.spoke circle{fill:var(--bg);stroke:var(--b);stroke-width:3}.spoke text{font:600 20px Fredoka,sans-serif;fill:var(--b);text-anchor:middle;dominant-baseline:central;pointer-events:none}
+.spoke.on circle{fill:var(--b)}.spoke.on text{fill:#fff}.spoke:focus-visible circle{stroke:var(--gold);stroke-width:5}
+#wheel{transition:transform .5s}
+@media(prefers-reduced-motion:reduce){#wheel{transition:none}}
+.rule{background:var(--card);border-radius:18px;padding:22px;border:1px solid var(--line);border-left:8px solid var(--gold)}
+.rule .n{font:600 44px Fredoka,sans-serif;color:var(--b);line-height:1}
+table{border-collapse:collapse;width:100%;background:var(--bg);border-radius:14px;overflow:hidden}
+th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{color:#fff}thead th:nth-child(2){background:var(--h)}thead th:nth-child(3){background:var(--b)}thead th:first-child{background:var(--ink);color:var(--bg)}
+tbody th{font-weight:700;width:22%}
+nav.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}nav.tabs button{font:600 17px Fredoka,sans-serif}
+button{font:inherit;font-weight:700;min-height:44px;padding:8px 18px;border-radius:12px;border:2px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+button.pri,nav.tabs button[aria-selected=true]{background:var(--b);border-color:var(--b);color:#fff}
+.panel{background:var(--card);border-radius:18px;padding:clamp(18px,3vw,32px);border:1px solid var(--line)}
+.opts{display:grid;gap:10px;margin:16px 0}.opts button{text-align:left;padding:12px 16px}
+.right{background:var(--ok)!important;border-color:var(--ok)!important;color:#fff!important}
+.wrong{background:var(--bad)!important;border-color:var(--bad)!important;color:#fff!important}
+.bar{height:10px;border-radius:9px;background:var(--line);overflow:hidden;margin-bottom:14px}.bar i{display:block;height:100%;background:var(--h);transition:width .3s}
+.expl{background:var(--bg);border-left:5px solid var(--gold);padding:10px 14px;border-radius:8px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.flash{min-height:200px;display:grid;place-items:center;text-align:center;padding:24px;border-radius:18px;background:var(--b);color:#fff;cursor:pointer;font:600 clamp(24px,4vw,34px) Fredoka,sans-serif;margin:14px 0;user-select:none}
+.flash.back{background:var(--h);font:700 21px Nunito,sans-serif}
+.pairs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:10px}.pairs .col{display:grid;gap:10px;align-content:start}
+.pairs button{text-align:left;font-size:15px}.pairs button.sel{border-color:var(--b);box-shadow:0 0 0 3px var(--gold)}
+.pairs button.done{background:var(--ok);border-color:var(--ok);color:#fff;opacity:.7;cursor:default}
+.stmt{font:600 clamp(22px,3.5vw,30px) Fredoka,sans-serif;text-align:center;padding:30px 16px;background:var(--bg);border-radius:16px;margin:14px 0}
+.sort{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.sort button{min-height:60px}
+.sort .h{border-color:var(--h)}.sort .bu{border-color:var(--b)}
+.shake{animation:sh .35s}@keyframes sh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@media(prefers-reduced-motion:reduce){.shake{animation:none}.bar i{transition:none}}
+details{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:8px 0}
+summary{cursor:pointer;font-weight:700;min-height:28px}details p{margin:.5em 0 0}
+.lvl{margin-top:22px;color:var(--b)}
+.big{font:600 44px Fredoka,sans-serif;color:var(--h)}
+.hint{color:var(--mute);font-size:14px}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:760px){.explore,.wheelbox{grid-template-columns:minmax(0,1fr)}.fact{position:static}.pairs{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}.sort{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack th,.stack td{display:flow-root;border:0;padding:3px 10px;width:auto}.stack tbody th{font-size:17px;color:var(--b)}.stack td{padding-inline-start:7.5em}.stack td::before{content:attr(data-l);float:inline-start;width:7em;margin-inline-start:-7em;font-weight:700}}
+</style>
+</head>
+<body>
+<header class="band"><div class="wrap">
+  <div><h1>Hinduism och buddhism</h1><p>Plugga inför provet i SO, åk 6 – läs, jämför och spela.</p></div>
+  <div class="stars" aria-live="polite">Stjärnor: <b id="stars">0</b></div>
+</div></header>
+
+<section class="band"><div class="wrap">
+  <h2>Utforska</h2>
+  <p class="lead">Välj religion och tryck på ett ämne.</p>
+  <div class="switch"><button class="h" id="swH" aria-pressed="true">Hinduism</button><button class="bu" id="swB" aria-pressed="false">Buddhism</button></div>
+  <div class="explore"><div class="chips" id="chips"></div><div class="fact" id="fact" aria-live="polite"></div></div>
+</div></section>
+
+<section class="band" style="background:var(--card);border-block:1px solid var(--line)"><div class="wrap">
+  <h2>Den åttafaldiga vägen</h2>
+  <p class="lead">Buddhismens hjul har åtta ekrar – en för varje levnadsregel. Saknas en eker rullar hjulet sämre, och då uppstår lidande. Tryck på en siffra.</p>
+  <div class="wheelbox">
+    <div class="fig"><svg viewBox="-220 -220 440 440" id="wsvg" role="group" aria-label="Hjulet med åtta ekrar"></svg></div>
+    <div class="rule" id="rule" aria-live="polite"></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Jämför</h2>
+  <table class="stack"><thead><tr><th></th><th>Hinduism</th><th>Buddhism</th></tr></thead><tbody id="cmp"></tbody></table>
+</div></section>
+
+<section class="band" style="background:var(--card);border-top:1px solid var(--line)"><div class="wrap">
+  <h2>Spela och öva</h2>
+  <nav class="tabs" role="tablist" id="tabs"></nav>
+  <div id="game"></div>
+</div></section>
+
+<footer class="band"><div class="wrap">Byggt efter Puls SO åk 6, s. 122–133 (Hinduism och Buddhism). Instuderingsfrågorna under ”Provfrågor” är egna övningsfrågor, inte bokens. Stjärnorna sparas bara i den här webbläsaren.</div></footer>
+
+<script>
+{
+const T={
+h:{c:'#e0701b',t:[
+ ['Dharma','<p>Enligt hinduismen följer hela universum en särskild ordning: <b>dharma</b>. När allt följer dharma råder balans. Naturen klarar det själv, men människor behöver religionens riter och regler för att leva i balans.</p>'],
+ ['Brahman och atman','<p><b>Brahman</b> är världssjälen – en osynlig, helig kraft som finns i hela universum.</p><p><b>Atman</b> är den individuella själen som finns i alla levande varelser. Atman vill bli fri och förenas med brahman.</p><p>Det heliga tecknet <b>aum</b> (om) symboliserar både brahman och atman.</p>'],
+ ['Samsara och karma','<p>Tiden och universum har ingen början och inget slut. Allt går runt i ett evigt kretslopp: <b>samsara</b>.</p><p>När någon dör återföds atman i en ny kropp – djur eller människa.</p><p><b>Karma</b> är summan av allt man gjort i livet. Den avgör vad man återföds till. Lever man rätt får man god karma.</p><p>Målet: att komma <b>ur</b> kretsloppet och förenas med brahman.</p>'],
+ ['Tre vägar till befrielse','<ul><li><b>Kärlekens väg</b> – visa kärlek till det gudomliga och allt levande, t.ex. be och offra till gudar.</li><li><b>Handlingens väg</b> – göra ritualer och goda handlingar. Befriar inte atman, men ökar chansen att återfödas till någon som klarar en annan väg.</li><li><b>Vishetens väg</b> – studera texterna och meditera. Det är få som klarar den.</li></ul>'],
+ ['Gudar och gudinnor','<ul><li><b>Vishnu</b> skyddar och bevarar ordningen. Rider på en örn. Kallas ibland Rama eller Krishna. Hustru: <b>Lakshmi</b> – till henne ber man om rikedom och lycka.</li><li><b>Shiva</b> är kraftens gud som kan både bygga upp och förstöra. Hustrun kallas Durga, Kali (krigisk) eller Parvati (lugn och vänlig).</li><li><b>Ganesha</b>, son till Shiva och Parvati, har elefanthuvud. Han hjälper alla som studerar!</li><li><b>Durga</b> är en beskyddande gudinna, ”världens moder”. Har många vapen och rider på en tiger.</li></ul>'],
+ ['En gud eller många?','<p><b>Polyteism</b> = tro på flera gudar. <b>Monoteism</b> = tro på en gud. <b>Panteism</b> = Gud finns i allt – det är vanligt inom hinduismen.</p><p>I princip alla hinduer säger att de tror på Gud och att denna gud kan visa sig i flera former.</p>'],
+ ['Vem är hindu?','<ul><li>Ingen känd grundare och ingen ledare som bestämmer.</li><li>”Hindu” betyder egentligen person från området runt floden <b>Indus</b>.</li><li>Ungefär <b>1,1 miljard</b> hinduer. De flesta i Indien och Nepal (ca 80 % av befolkningen).</li><li>Även en tredjedel i Guyana och Surinam i Sydamerika.</li><li><b>Inte missionerande</b> – man försöker inte omvända andra.</li><li>Den <b>tredje största</b> världsreligionen.</li></ul>'],
+ ['Kastsystemet','<p>I Indien har människor i tusentals år delats in i grupper: <b>kaster</b>. Olika kaster har olika rättigheter och regler. Man föds i sin kast och kan inte byta förrän i nästa liv.</p><p>Kastväsendet är förbjudet men lever kvar i praktiken.</p>'],
+ ['Regler och mat','<p>De fem levnadsreglerna:</p><ul><li>tala alltid sanning</li><li>utför religiösa riter</li><li>visa tålamod</li><li>stjäl inte</li><li>döda inte</li></ul><p>Därför är många hinduer <b>vegetarianer</b>. Få äter nötkött – <b>kor är heliga</b>. Många avstår alkohol och droger.</p>'],
+ ['Bön och platser','<p>Det finns tempel och altare åt olika gudar. Man ber och offrar till den gud man själv eller familjen valt.</p><p>De flesta hem har ett <b>familjealtare</b> – där ber man morgon och kväll, tänder rökelse och lägger fram blommor, frukt eller mat.</p><p>Många vallfärdar till <b>Varanasi</b> för att bada i den heliga floden <b>Ganges</b>.</p><p><b>Meditation</b> är en form av bön. En lärare, <b>guru</b>, ger ett <b>mantra</b> – ord som upprepas. Övningarna för att kontrollera kroppen kallas <b>yoga</b>.</p>'],
+ ['Riter','<ul><li><b>När ett barn föds</b>: brahminen (prästen) ber om skydd, hälsa och kunskap. Efter <b>tolv dagar</b> får barnet sitt namn.</li><li><b>Upanayana</b>: pojkar i de högsta kasterna, 8–12 år, får en <b>helig tråd</b> runt överkroppen. Nu kan de lära sig de heliga skrifterna på <b>sanskrit</b> med en guru.</li><li><b>Vigsel</b>: stor färgsprakande fest i flera dagar. Brudparet går <b>sju varv runt en eld</b>.</li><li><b>Begravning</b>: kroppen <b>kremeras</b> (bränns) så att atman blir fri. Den äldste manlige släktingen tänder bålet. Askan sprids i rinnande vatten.</li></ul>'],
+ ['Högtider','<p><b>Diwali – ljusfest</b>: ljus- och nyårsfest i oktober eller november, i fyra dagar. Man städar, målar mönster och tänder små oljelampor för att välkomna gudinnan <b>Lakshmi</b>.</p><p><b>Holi – färgfest</b>: glad färg- och vårfest om att det goda ska segra. Två dagar i februari eller mars. Först en stor eld, sedan stänker alla färgat vatten och färgpulver på varandra.</p>']]},
+b:{c:'#7a1f33',t:[
+ ['Början','<p>Buddhismen växte fram i <b>norra Indien under 500-talet f.Kr.</b> och spreds till flera delar av Asien. Den ser olika ut på olika platser, men vissa idéer är lika för nästan alla buddhister.</p>'],
+ ['Berättelsen om Buddha','<p>Grundaren hette <b>Siddhartha Gautama</b>. Han föddes som <b>hindu</b> vid gränsen mellan Nepal och Indien.</p><ul><li>Han föddes som <b>prins</b> och levde i lyx, men var inte lycklig.</li><li>När han såg sjuka, åldrande och döda människor undrade han vad meningen med livet var.</li><li>Han levde som fattig munk – blev inte heller lycklig.</li><li>Till sist valde han en <b>medelväg</b> och mediterade. Då nådde han <b>upplysning</b>.</li></ul><p><b>Buddha</b> betyder <b>den upplyste</b>. Buddha skrev aldrig ner sin lära – hans följare gjorde det.</p>'],
+ ['Lidande och nirvana','<p>Buddha menade att den ständiga jakten på lycka, och att aldrig vara nöjd, skapar <b>lidande</b>.</p><p>Man kan slippa lidandet, lämna kretsloppet <b>samsara</b> och nå <b>nirvana</b> – slutmålet för alla buddhister. Den som är upplyst behöver inte återfödas.</p><p>De <b>fyra sanningarna</b>:</p><ol><li>sanningen om lidandet</li><li>sanningen om lidandets uppkomst</li><li>sanningen om befrielsen från lidandet</li><li>den åttafaldiga vägen</li></ol>'],
+ ['Synen på gudar','<p>Buddha talade inte om några gudar, men sa aldrig att gudar inte finns. Därför fortsatte människor i vissa länder att be till sina gamla gudar.</p><p>En <b>bodhisattva</b> är någon som blivit upplyst men av medkänsla valt att stanna kvar i världen. Man ber och offrar till Buddha och bodhisattvor.</p><p>Många tror också på andar, t.ex. andar efter döda släktingar.</p>'],
+ ['Vem är buddhist?','<ul><li>Efter Buddhas död spreds läran till Indien, sedan <b>Sri Lanka och Sydostasien</b>.</li><li>På <b>900-talet</b> trängde hinduerna nästan bort buddhismen från Indien. Då spreds den vidare i Asien och blandades med andra traditioner.</li><li>Buddhismen är <b>missionerande</b> – man har arbetat för att sprida tron.</li><li>Den <b>fjärde största</b> världsreligionen. Största religionen i Sydostasien.</li><li>Det krävs <b>ingen ceremoni</b> för att bli buddhist – man väljer själv.</li></ul>'],
+ ['Goda handlingar och mat','<p>Att leva som buddhist är att följa den åttafaldiga vägen. <b>Karma</b> handlar inte bara om vad du gör, utan också om <b>tanken</b> med det. Det är viktigt att vara osjälvisk.</p><p>Inga bestämda matregler, men många är <b>vegetarianer</b> på grund av regeln att inte döda. I <b>Tibet</b> äter många kött eftersom det är svårt att odla i bergen.</p>'],
+ ['Bön, meditation och munkar','<p>Många ber och mediterar varje dag – för att stänga ute intryck och komma till ro. I templet finns ett altare med Buddha eller en bodhisattva. Hemma finns ofta ett litet altare med rökelse och blommor.</p><p><b>Munkar och nunnor</b> studerar skrifterna, mediterar och undervisar. De får mat av människor i närheten och <b>rakar huvudet</b> för att visa att de är avskilda från världen.</p>'],
+ ['Riter','<ul><li>Inga bestämda regler för tempelbesök – många går vid <b>fullmåne</b> och högtider.</li><li><b>När ett barn föds</b>: en munk läser heliga texter och stänker vatten på barnet.</li><li><b>Munk eller nunna på prov</b>: barn bor en tid i kloster, några veckor till flera år.</li><li><b>Vigsel</b> är inte en religiös handling, men paret kan få äktenskapet välsignat i templet.</li><li><b>Begravning</b>: döden är en övergång till nästa liv. En munk läser texter, man har buddhastaty, blommor och rökelse. Ett <b>kolumbarium</b> är en gravkammare för aska.</li></ul>'],
+ ['Högtider','<p>Man besöker ofta tempel och kloster och ger gåvor till munkar och nunnor.</p><p><b>Vesak – Buddhas födelsedag</b>: den viktigaste högtiden. Första fullmånen i <b>maj</b>. Man minns dagen då Buddha föddes, blev upplyst och dog. I Thailand släpper man burfåglar fria, i Singapore lägger man bladguld på en buddhastaty.</p><p><b>Dharmadagen</b>: fullmåne i <b>juli</b>, minns när Buddha började undervisa.</p><p><b>Yi peng</b>: ljusfest i Thailand i november med tusentals svävande papperslyktor.</p>']]}
+};
+let rel='h';
+const chips=document.getElementById('chips'),fact=document.getElementById('fact');
+const showT=i=>{const r=T[rel];chips.querySelectorAll('button').forEach((b,j)=>b.classList.toggle('on',j===i));fact.style.setProperty('--c',r.c);fact.innerHTML=`<h3>${r.t[i][0]}</h3>${r.t[i][1]}`};
+const setRel=r=>{rel=r;document.getElementById('swH').setAttribute('aria-pressed',r==='h');document.getElementById('swB').setAttribute('aria-pressed',r==='b');
+ chips.style.setProperty('--c',T[r].c);chips.innerHTML=T[r].t.map((x,i)=>`<button data-i="${i}">${x[0]}</button>`).join('');showT(0)};
+chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)showT(+b.dataset.i)});
+document.getElementById('swH').onclick=()=>setRel('h');document.getElementById('swB').onclick=()=>setRel('b');
+setRel('h');
+
+const W=[['Rätt kunskap','Förstå Buddhas lära om de fyra sanningarna.'],['Rätt sinne','Besluta sig för att göra sig fri från lidandet.'],['Rätt tal','Inte ljuga, säga elaka saker eller prata strunt.'],['Rätt handlande','Inte döda, ljuga, stjäla eller missbruka sex eller droger.'],['Rätt yrke','Inte arbeta med något som skadar andra.'],['Rätt strävan','Alltid försöka göra det som är rätt och bekämpa det onda.'],['Rätt medvetenhet','Vara fokuserad och medveten om sina känslor och tankar.'],['Rätt koncentration','Meditera på ett riktigt sätt enligt Buddhas instruktioner.']];
+const ws=document.getElementById('wsvg'),ru=document.getElementById('rule');
+const ang=i=>(-90+45*(i+1))*Math.PI/180;
+ws.innerHTML=`<g id="wheel"><circle r="150" fill="none" stroke="var(--gold)" stroke-width="18"/><circle r="150" fill="none" stroke="var(--b)" stroke-width="2" opacity=".4"/>
+${W.map((_,i)=>{const a=ang(i);return `<line x1="${Math.cos(a)*30}" y1="${Math.sin(a)*30}" x2="${Math.cos(a)*190}" y2="${Math.sin(a)*190}" stroke="var(--gold)" stroke-width="12" stroke-linecap="round"/>`}).join('')}
+<circle r="38" fill="var(--gold)"/><circle r="20" fill="var(--b)"/>
+${W.map((_,i)=>{const a=ang(i);return `<g class="spoke" data-i="${i}" tabindex="0" role="button" aria-label="${i+1}. ${W[i][0]}" transform="translate(${Math.cos(a)*190} ${Math.sin(a)*190})"><circle r="24"/><text data-i="${i}">${i+1}</text></g>`}).join('')}</g>`;
+const wheel=document.getElementById('wheel');
+const showW=i=>{ws.querySelectorAll('.spoke').forEach(g=>g.classList.toggle('on',+g.dataset.i===i));
+ ru.innerHTML=`<div class="n">${i+1}</div><h3>${W[i][0]}</h3><p>${W[i][1]}</p><div class="row"><button id="wp">Föregående</button><button class="pri" id="wn">Nästa</button></div>`;
+ document.getElementById('wp').onclick=()=>showW((i+7)%8);document.getElementById('wn').onclick=()=>showW((i+1)%8)};
+ws.addEventListener('click',e=>{const g=e.target.closest('.spoke');if(g)showW(+g.dataset.i)});
+ws.addEventListener('keydown',e=>{const g=e.target.closest('.spoke');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();showW(+g.dataset.i)}});
+showW(0);
+
+const C=[['Grundare','Ingen känd grundare','Siddhartha Gautama – Buddha'],['Uppstod','Indien, mycket länge sedan','Norra Indien, 500-talet f.Kr.'],['Gud eller gudar','Många gudar, t.ex. Vishnu, Shiva, Durga – ofta sedda som former av en gud','Buddha talade inte om gudar, men sa aldrig att de inte finns'],['Målet','Att atman blir fri från samsara och förenas med brahman','Att slippa lidandet och samsara och nå nirvana'],['Vägen dit','Tre vägar: kärlekens, handlingens, vishetens','Den åttafaldiga vägen'],['Symbol','Tecknet aum (om)','Hjulet med åtta ekrar'],['Storlek','Tredje största, ca 1,1 miljard','Fjärde största'],['Missionerande?','Nej','Ja'],['Präst / lärare','Brahmin, guru','Munkar och nunnor'],['Begravning','Kremering, askan i rinnande vatten','Munk läser texter, döden är en övergång'],['Högtider','Diwali, Holi','Vesak, Dharmadagen, Yi peng'],['Gemensamt','Samsara, karma, meditation, altare med rökelse och blommor, många vegetarianer','Samma']];
+document.getElementById('cmp').innerHTML=C.map(([a,h,b])=>`<tr><th>${a}</th><td data-l="Hinduism">${h}</td><td data-l="Buddhism">${b}</td></tr>`).join('');
+
+let stars=0;try{stars=+localStorage.getItem('hb-stars')||0}catch(e){}
+const sEl=document.getElementById('stars');sEl.textContent=stars;
+const addStars=n=>{stars+=n;sEl.textContent=stars;try{localStorage.setItem('hb-stars',stars)}catch(e){}};
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+const Q=[
+ ['h','Vad kallas ordningen som hela universum följer enligt hinduismen?',['Dharma','Karma','Nirvana','Samsara'],'När allt följer dharma råder balans.'],
+ ['h','Vad är brahman?',['Världssjälen – en helig kraft i hela universum','Den individuella själen','En hinduisk präst','Ett heligt språk'],'Atman är den individuella själen.'],
+ ['h','Vad är atman?',['Den individuella själen i alla levande varelser','Världssjälen','En gudinna','En högtid'],'Atman vill bli fri och förenas med brahman.'],
+ ['h','Vad symboliserar tecknet aum?',['Både brahman och atman','Den åttafaldiga vägen','Diwali','Kastsystemet'],'Aum (om) är ett heligt tecken.'],
+ ['x','Vad kallas det eviga kretsloppet av födelse, död och återfödelse?',['Samsara','Dharma','Mantra','Vesak'],'Både hinduer och buddhister vill komma ur samsara.'],
+ ['h','Vad är karma i hinduismen?',['Summan av ens handlingar, som avgör vad man återföds till','En sorts yoga','Ett tempel','En gud'],'Lever man rätt får man god karma.'],
+ ['h','Vad är målet för atman enligt hinduismen?',['Att komma ur kretsloppet och förenas med brahman','Att återfödas så många gånger som möjligt','Att bli rik','Att bli präst'],'Först när man slipper återfödas kan atman förenas med brahman.'],
+ ['h','Vilken av de tre vägarna klarar få att följa?',['Vishetens väg','Kärlekens väg','Handlingens väg','Medelvägen'],'Man studerar texterna och mediterar för att nå vishet.'],
+ ['h','Hur följer man kärlekens väg?',['Genom att be och offra till gudar och visa kärlek till allt levande','Genom att studera och meditera','Genom att bli munk','Genom att resa till Ganges'],'Det är den vanligaste vägen.'],
+ ['h','Vilken gud skyddar och bevarar ordningen i världen?',['Vishnu','Shiva','Ganesha','Buddha'],'Vishnu rider på en örn och kallas ibland Rama eller Krishna.'],
+ ['h','Vilken gud kan både bygga upp och förstöra?',['Shiva','Vishnu','Lakshmi','Durga'],'Shiva är kraftens gud.'],
+ ['h','Vilken gud har ett huvud som en elefant?',['Ganesha','Vishnu','Shiva','Krishna'],'Ganesha är son till Shiva och Parvati.'],
+ ['h','Varför är Ganesha viktig för elever?',['Han beskyddar och ger framgång till alla som studerar','Han är sportens gud','Han uppfann skolan','Han firas på skolavslutningen'],'Bra att veta inför provet!'],
+ ['h','Vilken gudinna rider på en tiger och har många vapen?',['Durga','Lakshmi','Parvati','Kali'],'Durga kallas ibland världens moder och kämpar mot demoner.'],
+ ['h','Till vilken gudinna ber man om rikedom och lycka?',['Lakshmi','Durga','Kali','Parvati'],'Lakshmi är Vishnus hustru. Henne välkomnar man under diwali.'],
+ ['x','Vad betyder polyteism?',['Att tro på flera gudar','Att tro på en gud','Att Gud finns i allt','Att inte tro på någon gud'],'Poly = många.'],
+ ['x','Vad betyder monoteism?',['Att tro på en gud','Att tro på flera gudar','Att Gud finns i allt','Att meditera'],'Mono = en.'],
+ ['h','Vad betyder panteism – som är vanligt inom hinduismen?',['Att Gud finns i allt','Att tro på flera gudar','Att tro på en gud','Att be i tempel'],'De flesta hinduer säger att Gud kan visa sig i flera former.'],
+ ['h','Vem grundade hinduismen?',['Ingen känd grundare','Siddhartha Gautama','Vishnu','En brahmin'],'Hinduismen har heller ingen ledare.'],
+ ['h','Vad betyder ordet hindu egentligen?',['Person från området runt floden Indus','En som ber','En präst','En som mediterar'],'Indus är en flod i södra Asien.'],
+ ['h','Ungefär hur många hinduer finns det?',['1,1 miljard','11 miljoner','110 miljoner','5 miljarder'],'De flesta bor i Indien och Nepal.'],
+ ['h','Vilken plats har hinduismen bland världsreligionerna?',['Tredje största','Största','Fjärde största','Femte största'],'Buddhismen är fjärde största.'],
+ ['h','Vad kallas grupperna i Indiens gamla samhällssystem?',['Kaster','Kloster','Kretslopp','Klaner'],'Man föds i sin kast. Kastväsendet är förbjudet men lever kvar.'],
+ ['h','Vilken är INTE en av hinduismens fem levnadsregler?',['Fasta en månad varje år','Tala alltid sanning','Visa tålamod','Döda inte'],'De fem: tala sanning, utför riter, visa tålamod, stjäl inte, döda inte.'],
+ ['h','Varför äter få hinduer nötkött?',['Kor räknas som heliga djur','Nötkött är för dyrt','Kor finns inte i Indien','Det är för svårt att laga'],'Många hinduer är vegetarianer.'],
+ ['h','Vilken flod är helig för hinduer?',['Ganges','Nilen','Donau','Amazonfloden'],'Många badar i Ganges i staden Varanasi.'],
+ ['h','Vad kallas en hinduisk präst?',['Brahmin','Bodhisattva','Munk','Mantra'],'Brahminen leder riterna.'],
+ ['h','Vad händer under upanayana?',['Pojken får en helig tråd runt överkroppen','Barnet får sitt namn','Brudparet går runt elden','Kroppen kremeras'],'Pojken kan nu lära sig skrifterna på sanskrit med en guru.'],
+ ['h','På vilket språk är de heliga hinduiska skrifterna?',['Sanskrit','Latin','Thai','Engelska'],'Man lär sig dem med hjälp av en guru.'],
+ ['h','När får ett hinduiskt barn sitt namn?',['Efter tolv dagar','Direkt','Efter ett år','När det är 8–12 år'],'Brahminen ber först om skydd för barnet.'],
+ ['h','Vad gör brudparet på ett hinduiskt bröllop?',['Går sju varv runt en eld','Släpper fåglar fria','Rakar huvudet','Badar i Ganges'],'De uttalar också löften till varandra.'],
+ ['h','Vad gör man med kroppen när en hindu dör?',['Kremerar den och sprider askan i rinnande vatten','Begraver den i en kista','Lägger den i ett kolumbarium','Låter den vara i templet'],'Då blir atman fri och kan gå vidare till nästa liv.'],
+ ['h','Vad är ett mantra?',['Ord som upprepas under bön','En övning för kroppen','Ett tempel','En högtid'],'Gurun ger personen ett mantra.'],
+ ['h','Vad kallas övningarna för att kontrollera kroppen vid meditation?',['Yoga','Karma','Dharma','Holi'],'Kontroll över kroppen gör meditationen effektiv.'],
+ ['h','Vad är diwali?',['En ljus- och nyårsfest','En färg- och vårfest','Buddhas födelsedag','En begravning'],'Man tänder oljelampor för gudinnan Lakshmi.'],
+ ['h','Vad är holi?',['En färg- och vårfest','En ljusfest','En vigsel','En fasta'],'Man stänker färgat vatten och färgpulver på varandra.'],
+ ['b','Var och när växte buddhismen fram?',['I norra Indien på 500-talet f.Kr.','I Thailand på 900-talet','I Kina år 1000','I Tibet på 1500-talet'],'Sedan spreds den till flera delar av Asien.'],
+ ['b','Vad hette Buddha innan han blev Buddha?',['Siddhartha Gautama','Krishna','Rama','Ganesha'],'Han föddes som hindu.'],
+ ['b','Vad betyder Buddha?',['Den upplyste','Den starke','Kungen','Den heliga'],'Upplyst = ha rätt kunskaper och förstå vad som håller människor fångade.'],
+ ['b','Vad var Siddhartha när han föddes?',['En prins','En fattig bonde','En munk','En präst'],'En spåman sa att han skulle bli en stor ledare.'],
+ ['b','Vad fick Siddhartha att fundera på meningen med livet?',['Han såg sjuka, åldrande och döda människor','Han blev fattig','Han läste en bok','Han träffade Vishnu'],'Han levde i lyx men var inte lycklig.'],
+ ['b','Vilken väg valde Siddhartha till slut?',['En medelväg och att meditera','Ett liv i lyx','Att leva som fattig munk','Att bli kung'],'Då nådde han upplysning.'],
+ ['b','Vad är nirvana?',['Slutmålet för buddhister – fri från lidande och kretsloppet','Ett buddhistiskt tempel','En högtid','En bodhisattva'],'Den som är upplyst behöver inte återfödas.'],
+ ['b','Vad skapar lidande enligt Buddha?',['Den ständiga jakten på lycka och att aldrig vara nöjd','Att meditera för mycket','Att äta kött','Att be till gudar'],'Det är sanningen om lidandets uppkomst.'],
+ ['b','Hur många sanningar lärde Buddha ut?',['Fyra','Tre','Fem','Åtta'],'Lidandet, lidandets uppkomst, befrielsen och den åttafaldiga vägen.'],
+ ['b','Vilken symbol står för den åttafaldiga vägen?',['Ett hjul med åtta ekrar','Tecknet aum','En oljelampa','En elefant'],'Varje eker är en levnadsregel.'],
+ ['b','Vad händer om en eker saknas i hjulet?',['Hjulet rullar sämre – det uppstår lidande','Hjulet går fortare','Ingenting','Man blir upplyst'],'Alla åtta reglerna behövs.'],
+ ['b','Vad betyder ”rätt tal”?',['Inte ljuga, säga elaka saker eller prata strunt','Prata mycket i templet','Kunna sanskrit','Tala högt'],'Det är regel 3.'],
+ ['b','Vad betyder ”rätt yrke”?',['Inte arbeta med något som skadar andra','Bli munk','Tjäna mycket pengar','Ha samma yrke som föräldrarna'],'Det är regel 5.'],
+ ['b','Vad betyder ”rätt kunskap”?',['Förstå Buddhas lära om de fyra sanningarna','Gå ut skolan med bra betyg','Kunna alla gudars namn','Läsa sanskrit'],'Det är regel 1.'],
+ ['b','Vad betyder ”rätt koncentration”?',['Meditera på rätt sätt enligt Buddhas instruktioner','Inte titta på mobilen','Arbeta hårt','Be till Shiva'],'Det är regel 8.'],
+ ['b','Vad sa Buddha om gudar?',['Han talade inte om gudar men sa aldrig att de inte finns','Att det finns en enda gud','Att han själv var gud','Att man måste be till Vishnu'],'Därför fortsatte många att be till sina gamla gudar.'],
+ ['b','Vad är en bodhisattva?',['En upplyst person som av medkänsla stannar kvar i världen','En hinduisk präst','Ett tempel','En högtid'],'Man ber och offrar till bodhisattvor.'],
+ ['b','Är buddhismen missionerande?',['Ja, buddhister har arbetat för att sprida sin tro','Nej, aldrig','Bara i Indien','Bara under vesak'],'Hinduismen är däremot vanligtvis inte missionerande.'],
+ ['b','Vilken plats har buddhismen bland världsreligionerna?',['Fjärde största','Största','Tredje största','Andra största'],'Den är största religionen i Sydostasien.'],
+ ['b','Vad krävs för att bli buddhist?',['Ingen särskild ceremoni – man väljer själv','Ett dop','Man måste födas i Asien','Man måste raka huvudet'],'Den som vill följa Buddhas lära kan välja det.'],
+ ['b','Vad hände med buddhismen i Indien på 900-talet?',['Hinduerna trängde nästan bort den','Den blev största religionen','Den förbjöds i hela världen','Buddha föddes'],'Då spreds den vidare till andra länder i Asien.'],
+ ['b','Varför äter många buddhister i Tibet kött?',['Det är svårt att odla uppe i bergen','Kött är heligt där','Buddha sa åt dem','Det finns inga grönsaker i världen'],'Annars är många buddhister vegetarianer.'],
+ ['b','Vad handlar karma om enligt buddhismen?',['Både vad du gör och tanken med det','Bara vad du äter','Bara hur mycket du ber','Bara pengar'],'Det är viktigt att göra gott och vara osjälvisk.'],
+ ['b','Varför rakar munkar och nunnor huvudet?',['För att visa att de är avskilda från världen','För att det är varmt','För att bli upplysta','För vesak'],'De klär sig också i munk- och nunnedräkter.'],
+ ['b','Var får munkarna sin mat?',['Från människor som bor i närheten','De odlar allt själva','De köper den','De äter bara på högtider'],'Munkar och nunnor är viktiga i samhället.'],
+ ['b','Vad är vesak?',['Den viktigaste högtiden – Buddhas födelse, upplysning och död','En ljusfest i november','En vigsel','En färgfest'],'Den firas första fullmånen i maj.'],
+ ['b','Vad gör man i Thailand under vesak?',['Släpper burfåglar fria','Kastar färgpulver','Går runt en eld','Tänder oljelampor för Lakshmi'],'I Singapore lägger man bladguld på en buddhastaty.'],
+ ['b','Vad minns man på dharmadagen?',['När Buddha började undervisa','När Buddha föddes','När Buddha dog','När hinduismen startade'],'Den firas vid fullmåne i juli.'],
+ ['b','Vad är yi peng?',['En ljusfest i Thailand med svävande papperslyktor','En hinduisk färgfest','Ett kloster','En bön'],'Den firas när monsunregnen är slut i november.'],
+ ['b','Vad gör en munk när ett buddhistiskt barn föds?',['Läser heliga texter och stänker vatten på barnet','Ger barnet en helig tråd','Rakar barnets huvud','Ger barnet namn efter tolv dagar'],'Föräldrarna vill få barnet välsignat.'],
+ ['b','Räknas vigsel som en religiös handling i buddhismen?',['Nej, men paret kan få äktenskapet välsignat i templet','Ja, man går sju varv runt en eld','Ja, alla måste gifta sig i templet','Nej, buddhister får inte gifta sig'],'Det sju varven runt elden är hinduiskt.'],
+ ['b','Vad är ett kolumbarium?',['En gravkammare där askan efter döda förvaras','Ett kloster','En buddhastaty','En högtid'],'Bilden i boken är från Singapore.'],
+ ['b','När brukar många buddhister besöka templet?',['Vid fullmåne och högtider','Bara på söndagar','Bara vid födelse','Aldrig'],'Det finns inga bestämda regler för när man ska gå.'],
+ ['x','Vad tror både hinduer och buddhister på?',['Kretsloppet samsara och karma','Att man bara lever en gång','Att Buddha är den högste guden','Att kor är heliga'],'Båda religionerna kommer från Indien.'],
+ ['x','Vilken religion är äldst?',['Hinduismen – Buddha föddes som hindu','Buddhismen','De är exakt lika gamla','Ingen vet något om det'],'Buddhismen växte fram på 500-talet f.Kr.']
+];
+
+const S=[['Vishnu skyddar ordningen i världen','h'],['Har ingen känd grundare','h'],['Diwali – ljusfest','h'],['Holi – färgfest','h'],['Kastsystemet','h'],['Kor räknas som heliga','h'],['Upanayana – den heliga tråden','h'],['Brudparet går sju varv runt en eld','h'],['Askan sprids i rinnande vatten','h'],['Tredje största världsreligionen','h'],['Är vanligtvis inte missionerande','h'],['Atman ska förenas med brahman','h'],['Tecknet aum','h'],['Floden Ganges är helig','h'],['Ganesha med elefanthuvud','h'],['Tre vägar till befrielse','h'],
+ ['Grundades av Siddhartha Gautama','b'],['Den åttafaldiga vägen','b'],['Nirvana är slutmålet','b'],['Vesak','b'],['De fyra sanningarna','b'],['Bodhisattvor','b'],['Är missionerande','b'],['Fjärde största världsreligionen','b'],['Munkar och nunnor rakar huvudet','b'],['Yi peng med papperslyktor','b'],['Växte fram på 500-talet f.Kr.','b'],['Hjulet med åtta ekrar','b'],['Ingen ceremoni krävs för att gå med','b'],['Dharmadagen','b'],
+ ['Samsara – kretsloppet','x'],['Karma','x'],['Meditation','x'],['Många är vegetarianer för att inte döda','x'],['Altare hemma med rökelse och blommor','x'],['Kommer från Indien','x']];
+const SN={h:'Hinduism',b:'Buddhism',x:'Båda'};
+
+const B=[['Dharma','Universums ordning – när allt följer den råder balans.'],['Brahman','Världssjälen, en helig kraft i hela universum.'],['Atman','Den individuella själen i alla levande varelser.'],['Samsara','Det eviga kretsloppet av födelse, död och återfödelse.'],['Karma','Summan av ens handlingar – avgör vad man återföds till.'],['Kast','Grupp i Indiens gamla samhällssystem.'],['Brahmin','Hinduisk präst.'],['Guru','Lärare.'],['Mantra','Ord som upprepas under bön.'],['Yoga','Övningar för att kontrollera kroppen.'],['Polyteism','Tro på flera gudar.'],['Monoteism','Tro på en gud.'],['Panteism','Gud finns i allt.'],['Buddha','Den upplyste.'],['Nirvana','Buddhismens slutmål: fri från lidande och kretsloppet.'],['Bodhisattva','Upplyst person som av medkänsla stannar kvar i världen.'],['Missionerande','Vill sprida sin tro till andra.'],['Kolumbarium','Gravkammare där askan efter döda förvaras.'],['Sanskrit','Språket som de hinduiska heliga skrifterna är på.'],['Kremera','Bränna den döda kroppen.']];
+
+const P=[
+ [1,'Kom ihåg',[['Vad är skillnaden mellan brahman och atman?','Brahman är världssjälen, en helig kraft i hela universum. Atman är den egna själen som finns i alla levande varelser.'],['Vad kallas kretsloppet av återfödelse?','Samsara.'],['Nämn tre hinduiska gudar och vad de gör.','Vishnu skyddar ordningen, Shiva kan bygga upp och förstöra, Durga är en beskyddande gudinna. (Även Ganesha hjälper den som studerar, Lakshmi ger rikedom och lycka.)'],['Vem grundade buddhismen och vad betyder Buddha?','Siddhartha Gautama. Buddha betyder ”den upplyste”.'],['Vilken plats har hinduismen och buddhismen bland världsreligionerna?','Hinduismen är tredje största, buddhismen fjärde största.'],['Nämn två hinduiska och två buddhistiska högtider.','Hinduism: diwali (ljusfest) och holi (färgfest). Buddhism: vesak (Buddhas födelsedag) och dharmadagen (eller yi peng).']]],
+ [2,'Förklara',[['Förklara vad karma är.','Karma är summan av allt man gjort. I hinduismen avgör den vad man återföds till. I buddhismen räknas också tanken bakom det man gör.'],['Beskriv hinduismens tre vägar till befrielse.','Kärlekens väg (be, offra, visa kärlek), handlingens väg (ritualer och goda handlingar) och vishetens väg (studera och meditera – få klarar den).'],['Vilka är de fyra sanningarna?','Sanningen om lidandet, om lidandets uppkomst, om befrielsen från lidandet, och den åttafaldiga vägen.'],['Varför är många hinduer och buddhister vegetarianer?','Båda religionerna har en regel om att inte döda. Hos hinduer räknas dessutom kor som heliga.'],['Vad är skillnaden mellan polyteism, monoteism och panteism?','Polyteism: tro på flera gudar. Monoteism: tro på en gud. Panteism: Gud finns i allt. De flesta hinduer säger att de tror på en Gud som visar sig i flera former.'],['Varför kremerar hinduer sina döda?','De tror att bara kroppen dör och att atman är instängd i den. När kroppen bränns blir atman fri och kan gå vidare till nästa liv.']]],
+ [3,'Förstå och resonera',[['Jämför målet med livet i hinduismen och buddhismen.','Båda vill komma ur kretsloppet samsara. I hinduismen ska atman förenas med brahman. I buddhismen är målet nirvana – att bli fri från lidandet.'],['Varför valde Siddhartha medelvägen?','Han hade provat ett liv i lyx och ett liv som fattig munk, men blev inte lycklig av något av dem. Inget av ytterligheterna gav svar, så han valde en väg mittemellan och mediterade.'],['Hur hänger hjulet med åtta ekrar ihop med lidande?','Varje eker är en levnadsregel. Om en eker saknas eller är kortare rullar hjulet sämre. På samma sätt uppstår lidande om man inte följer alla delar av den åttafaldiga vägen.'],['Varför ser buddhismen olika ut i olika länder?','När den spreds i Asien blandades Buddhas lära med de religioner och traditioner som redan fanns. Därför ser tempel, bön och högtider olika ut.'],['Vad betyder det att buddhismen är missionerande men inte hinduismen?','Buddhister har arbetat för att sprida sin tro. Hinduer försöker oftast inte omvända andra – de flesta föds in i religionen.']]]
+];
+
+const G=document.getElementById('game'),tabs=document.getElementById('tabs');
+let tick=null;
+const M={quiz:['Quiz',quiz],snabb:['Mot klockan',timed],sortera:['Hindu eller buddhist?',sorter],para:['Para ihop',pairs],kort:['Ordkort',cards],prov:['Provfrågor',prov]};
+tabs.innerHTML=Object.entries(M).map(([k,[n]])=>`<button role="tab" data-k="${k}">${n}</button>`).join('');
+const go=k=>{clearInterval(tick);if(!M[k])k='quiz';tabs.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));M[k][1]()};
+tabs.addEventListener('click',e=>{const b=e.target.closest('button');if(b){history.replaceState(null,'','#'+b.dataset.k);go(b.dataset.k)}});
+window.addEventListener('hashchange',()=>go(location.hash.slice(1)));
+const starTxt=s=>s?`Du fick ${s} stjärn${s>1?'or':'a'}.`:'';
+const wobble=b=>{b.classList.remove('shake');void b.offsetWidth;b.classList.add('shake','wrong');setTimeout(()=>b.classList.remove('wrong'),500)};
+
+function quiz(f){
+ if(!f){G.innerHTML=`<div class="panel"><h3>Vad vill du öva på?</h3><p class="hint">Det finns ${Q.length} frågor. Varje omgång tar 10 slumpade.</p><div class="row"><button class="pri" data-f="all">Båda</button><button data-f="h">Bara hinduism</button><button data-f="b">Bara buddhism</button></div></div>`;
+  G.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>quiz(b.dataset.f));return}
+ const qs=shuf(Q.filter(q=>f==='all'||q[0]===f||q[0]==='x')).slice(0,10);let i=0,pts=0;
+ const draw=()=>{
+  if(i===qs.length){const s=pts>=9?3:pts>=7?2:pts>=5?1:0;if(s)addStars(s);
+   G.innerHTML=`<div class="panel"><div class="big">${pts} / ${qs.length}</div><p>${pts>=9?'Superbra!':pts>=7?'Bra jobbat!':'Fortsätt öva – läs ämnena ovan och försök igen.'} ${starTxt(s)}</p><div class="row"><button class="pri" id="again">Ny omgång</button><button id="ch">Byt religion</button></div></div>`;
+   G.querySelector('#again').onclick=()=>quiz(f);G.querySelector('#ch').onclick=()=>quiz();return}
+  const [,q,o,ex]=qs[i],opts=shuf(o);
+  G.innerHTML=`<div class="panel"><div class="bar"><i style="width:${i/qs.length*100}%"></i></div><p class="hint" style="margin:0">Fråga ${i+1} av ${qs.length} · Rätt: ${pts}</p><h3>${q}</h3><div class="opts">${opts.map(x=>`<button>${x}</button>`).join('')}</div><div id="fb"></div></div>`;
+  G.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{
+   const ok=b.textContent===o[0];if(ok)pts++;
+   G.querySelectorAll('.opts button').forEach(x=>{x.disabled=true;if(x.textContent===o[0])x.classList.add('right')});
+   if(!ok)b.classList.add('wrong');
+   G.querySelector('#fb').innerHTML=`<p class="expl"><b>${ok?'Rätt!':'Inte riktigt.'}</b> ${ex}</p><button class="pri" id="nx">${i+1<qs.length?'Nästa':'Se resultat'}</button>`;
+   const nx=G.querySelector('#nx');nx.onclick=()=>{i++;draw()};nx.focus()})};
+ draw()}
+
+function timed(){
+ let best=0;try{best=+localStorage.getItem('hb-best')||0}catch(e){}
+ G.innerHTML=`<div class="panel"><h3>Mot klockan</h3><p>Svara rätt på så många frågor du kan på <b>60 sekunder</b>. Rätt svar ger +1 poäng. Fel svar kostar 3 sekunder!</p><p>Ditt rekord: <b>${best}</b></p><button class="pri" id="start">Starta!</button></div>`;
+ G.querySelector('#start').onclick=run;
+ function run(){
+  let left=60,pts=0,wrong=0,qs=shuf(Q),i=0,lock=false;
+  const end=()=>{clearInterval(tick);const rec=pts>best;if(rec){best=pts;try{localStorage.setItem('hb-best',pts)}catch(e){}}
+   const s=pts>=15?3:pts>=10?2:pts>=5?1:0;if(s)addStars(s);
+   G.innerHTML=`<div class="panel"><div class="big">${pts} poäng</div><p>${rec?'Nytt rekord! ':''}Rätt: ${pts} · Fel: ${wrong}. ${starTxt(s)||'Försök nå 5 poäng för en stjärna!'}</p><p>Rekord: <b>${best}</b></p><button class="pri" id="again">Försök igen</button></div>`;
+   G.querySelector('#again').onclick=run};
+  const draw=()=>{
+   if(i>=qs.length){qs=shuf(Q);i=0}
+   const [,q,o]=qs[i],opts=shuf(o);lock=false;
+   G.innerHTML=`<div class="panel"><div class="row" style="justify-content:space-between"><span class="big" id="clk" style="font-size:36px">${left}</span><span style="font:600 22px Fredoka,sans-serif">Poäng: ${pts}</span></div><div class="bar"><i id="tb" style="width:${left/60*100}%;background:${left<=10?'var(--bad)':'var(--h)'}"></i></div><h3>${q}</h3><div class="opts">${opts.map(x=>`<button>${x}</button>`).join('')}</div></div>`;
+   G.querySelectorAll('.opts button').forEach(b=>b.onclick=()=>{
+    if(lock)return;lock=true;const ok=b.textContent===o[0];
+    if(ok){pts++;b.classList.add('right')}
+    else{wrong++;left=Math.max(0,left-3);b.classList.add('wrong');G.querySelectorAll('.opts button').forEach(x=>{if(x.textContent===o[0])x.classList.add('right')})}
+    i++;setTimeout(()=>{if(left>0)draw()},ok?350:900)})};
+  clearInterval(tick);
+  tick=setInterval(()=>{left--;const c=G.querySelector('#clk'),t=G.querySelector('#tb');
+   if(c)c.textContent=Math.max(0,left);if(t){t.style.width=Math.max(0,left)/60*100+'%';if(left<=10)t.style.background='var(--bad)'}
+   if(left<=0)end()},1000);
+  draw()}
+}
+
+function sorter(){
+ const qs=shuf(S).slice(0,12);let i=0,pts=0;
+ const draw=()=>{
+  if(i===qs.length){const s=pts>=11?3:pts>=9?2:pts>=6?1:0;if(s)addStars(s);
+   G.innerHTML=`<div class="panel"><div class="big">${pts} / ${qs.length}</div><p>${starTxt(s)}</p><button class="pri" id="again">Spela igen</button></div>`;G.querySelector('#again').onclick=sorter;return}
+  const [txt,a]=qs[i];
+  G.innerHTML=`<div class="panel"><div class="bar"><i style="width:${i/qs.length*100}%"></i></div><p class="hint" style="margin:0">Hör det till hinduism, buddhism eller båda? · ${i+1} av ${qs.length} · Rätt: ${pts}</p><div class="stmt">${txt}</div>
+  <div class="sort"><button class="h" data-a="h">Hinduism</button><button data-a="x">Båda</button><button class="bu" data-a="b">Buddhism</button></div><div id="fb" style="margin-top:12px"></div></div>`;
+  G.querySelectorAll('.sort button').forEach(b=>b.onclick=()=>{
+   const ok=b.dataset.a===a;if(ok)pts++;
+   G.querySelectorAll('.sort button').forEach(x=>{x.disabled=true;if(x.dataset.a===a)x.classList.add('right')});if(!ok)b.classList.add('wrong');
+   G.querySelector('#fb').innerHTML=`<p class="expl"><b>${ok?'Rätt!':'Fel – rätt svar:'}</b> ${ok?'':SN[a]}</p><button class="pri" id="nx">${i+1<qs.length?'Nästa':'Se resultat'}</button>`;
+   const nx=G.querySelector('#nx');nx.onclick=()=>{i++;draw()};nx.focus()})};
+ draw()}
+
+function pairs(){
+ const set=shuf(B).slice(0,6),left=shuf(set),right=shuf(set);let sel=null,miss=0,got=0;
+ G.innerHTML=`<div class="panel"><h3>Para ihop ordet med vad det betyder</h3><p class="hint" style="margin:0 0 14px" id="pm">Tryck på ett ord, sedan på rätt förklaring.</p>
+ <div class="pairs"><div class="col">${left.map(([w])=>`<button data-w="${w}" data-s="l">${w}</button>`).join('')}</div><div class="col">${right.map(([w,d])=>`<button data-w="${w}" data-s="r">${d}</button>`).join('')}</div></div><p><button id="again">Nya ord</button></p></div>`;
+ G.querySelector('#again').onclick=pairs;const pm=G.querySelector('#pm');
+ G.querySelector('.pairs').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b||b.classList.contains('done'))return;
+  if(b.dataset.s==='l'){G.querySelectorAll('[data-s=l]').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');sel=b;return}
+  if(!sel){pm.textContent='Välj ett ord i vänstra kolumnen först.';return}
+  if(sel.dataset.w===b.dataset.w){[sel,b].forEach(x=>{x.classList.remove('sel');x.classList.add('done');x.disabled=true});sel=null;got++;
+   if(got===6){const s=miss===0?3:miss<=2?2:1;addStars(s);pm.textContent=`Alla rätt! ${miss} fel på vägen. ${starTxt(s)}`}else pm.textContent='Rätt! Fortsätt.'}
+  else{miss++;wobble(b);pm.textContent='Inte rätt – försök igen. Fel: '+miss}})}
+
+function cards(){
+ let deck=shuf(B),back=false,known=0;
+ const draw=()=>{
+  if(!deck.length){addStars(2);G.innerHTML=`<div class="panel"><div class="big">Alla ${B.length} ord klara!</div><p>Du fick 2 stjärnor.</p><button class="pri" id="again">Börja om</button></div>`;G.querySelector('#again').onclick=cards;return}
+  const [w,d]=deck[0];
+  G.innerHTML=`<div class="panel"><p class="hint" style="margin:0">Kvar att lära: ${deck.length} · Kan: ${known}</p>
+  <div class="flash${back?' back':''}" id="fl" role="button" tabindex="0">${back?d:w}</div>
+  <div class="row">${back?'<button class="pri" id="yes">Jag kunde det</button><button id="no">Öva mer</button>':'<button class="pri" id="flip">Vänd kortet</button>'}</div>
+  <p class="hint">Säg svaret högt innan du vänder kortet.</p></div>`;
+  const flip=()=>{back=!back;draw()};
+  G.querySelector('#fl').onclick=flip;G.querySelector('#fl').onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();flip()}};
+  if(back){G.querySelector('#yes').onclick=()=>{deck.shift();known++;back=false;draw()};G.querySelector('#no').onclick=()=>{deck.push(deck.shift());back=false;draw()}}
+  else G.querySelector('#flip').onclick=flip};
+ draw()}
+
+function prov(){
+ let n=0;
+ G.innerHTML=`<div class="panel"><h3>Provfrågor</h3><p class="hint" style="margin:0">Egna övningsfrågor utifrån bokens text. Svara först själv – högt eller på papper – och öppna sedan svaret.</p>
+ ${P.map(([lv,name,qs])=>`<h3 class="lvl">Nivå ${lv} – ${name}</h3>${qs.map(([q,a])=>`<details><summary>${++n}. ${q}</summary><p>${a}</p></details>`).join('')}`).join('')}</div>`}
+
+go(location.hash.slice(1));
+}
+</script>
+</body>
+</html>
