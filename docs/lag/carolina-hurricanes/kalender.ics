@@ -133,4 +133,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  tps://patv.se/match/carolina-hurricanes-new-york-islanders-11-dec/
 URL:https://patv.se/match/carolina-hurricanes-new-york-islanders-11-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020527@patv.se
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Stockholm:20261213T190000
+DTEND;TZID=Europe/Stockholm:20261213T220000
+SUMMARY:Carolina Hurricanes – Boston Bruins (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Lindholm\, Hampus Lindholm. https://patv.se/match/carolina-hurr
+ icanes-boston-bruins-13-dec/
+URL:https://patv.se/match/carolina-hurricanes-boston-bruins-13-dec/
+END:VEVENT
 END:VCALENDAR

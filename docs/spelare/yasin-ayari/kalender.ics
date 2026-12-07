@@ -64,4 +64,15 @@ DESCRIPTION:Premier League. Slutresultat 0–0. Svenskar: Yasin Ayari. http
  s://patv.se/match/nottingham-brighton-hove-5-dec/
 URL:https://patv.se/match/nottingham-brighton-hove-5-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:560685@patv.se
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Stockholm:20261213T150000
+DTEND;TZID=Europe/Stockholm:20261213T170000
+SUMMARY:Brighton Hove – Everton (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Yasin Ayari. https://patv.se/match/brighton-hove-evert
+ on-13-dec/
+URL:https://patv.se/match/brighton-hove-everton-13-dec/
+END:VEVENT
 END:VCALENDAR

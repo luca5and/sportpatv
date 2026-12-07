@@ -54,4 +54,14 @@ DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Alieu Njie. https://
  patv.se/match/fiorentina-cagliari-7-dec/
 URL:https://patv.se/match/fiorentina-cagliari-7-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558493@patv.se
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Stockholm:20261213T180000
+DTEND;TZID=Europe/Stockholm:20261213T200000
+SUMMARY:Parma – Fiorentina (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Pontus Almqvist\, Al
+ ieu Njie. https://patv.se/match/parma-fiorentina-13-dec/
+URL:https://patv.se/match/parma-fiorentina-13-dec/
+END:VEVENT
 END:VCALENDAR

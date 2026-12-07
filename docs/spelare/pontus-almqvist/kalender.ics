@@ -46,12 +46,22 @@ URL:https://patv.se/match/frosinone-parma-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:558505@patv.se
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T204500
 DTEND;TZID=Europe/Stockholm:20261206T224500
-SUMMARY:Milan – Parma (TV4 Play)
-DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Pontus Almqvist. htt
- ps://patv.se/match/milan-parma-6-dec/
+SUMMARY:Milan – Parma 1–0
+DESCRIPTION:Serie A. Slutresultat 1–0. Svenskar: Pontus Almqvist. https:/
+ /patv.se/match/milan-parma-6-dec/
 URL:https://patv.se/match/milan-parma-6-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:558493@patv.se
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Stockholm:20261213T180000
+DTEND;TZID=Europe/Stockholm:20261213T200000
+SUMMARY:Parma – Fiorentina (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Pontus Almqvist\, Al
+ ieu Njie. https://patv.se/match/parma-fiorentina-13-dec/
+URL:https://patv.se/match/parma-fiorentina-13-dec/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//patv.se//Svenskar på TV//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Simon Edvinsson på TV – påTV
+X-WR-TIMEZONE:Europe/Stockholm
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Stockholm
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:nhl-2026020464@patv.se
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Stockholm:20261205T190000
+DTEND;TZID=Europe/Stockholm:20261205T220000
+SUMMARY:Boston Bruins – Detroit Red Wings 6–3
+DESCRIPTION:NHL. Slutresultat 6–3. Svenskar: Elias Lindholm\, Hampus Lind
+ holm\, Albert Johansson\, Andreas Englund\, Anton Johansson\, Lucas Raymon
+ d\, Simon Edvinsson\, Viktor Arvidsson\, William Wallinder. https://patv.s
+ e/match/boston-bruins-detroit-red-wings-5-dec/
+URL:https://patv.se/match/boston-bruins-detroit-red-wings-5-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020496@patv.se
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Stockholm:20261210T010000
+DTEND;TZID=Europe/Stockholm:20261210T040000
+SUMMARY:New Jersey Devils – Detroit Red Wings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Jesper Boqvist\, Jesper Bratt\, Albert Johansson\, Andreas Englund\, 
+ Anton Johansson\, Lucas Raymond\, Simon Edvinsson\, Viktor Arvidsson\, Wil
+ liam Wallinder. https://patv.se/match/new-jersey-devils-detroit-red-wings-
+ 9-dec/
+URL:https://patv.se/match/new-jersey-devils-detroit-red-wings-9-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020510@patv.se
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T010000
+DTEND;TZID=Europe/Stockholm:20261212T040000
+SUMMARY:Detroit Red Wings – New York Rangers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Albert Johansson\, Andreas Englund\, Anton Johansson\, Lucas Raymond\
+ , Simon Edvinsson\, Viktor Arvidsson\, William Wallinder\, Marcus Petterss
+ on\, Mika Zibanejad. https://patv.se/match/detroit-red-wings-new-york-rang
+ ers-11-dec/
+URL:https://patv.se/match/detroit-red-wings-new-york-rangers-11-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020521@patv.se
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Stockholm:20261213T010000
+DTEND;TZID=Europe/Stockholm:20261213T040000
+SUMMARY:Detroit Red Wings – Florida Panthers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Albert Johansson\, Andreas Englund\, Anton Johansson\, Lucas Raymond\
+ , Simon Edvinsson\, Viktor Arvidsson\, William Wallinder\, Gustav Forsling
+ \, Jacob Markström. https://patv.se/match/detroit-red-wings-florida-panth
+ ers-12-dec/
+URL:https://patv.se/match/detroit-red-wings-florida-panthers-12-dec/
+END:VEVENT
+END:VCALENDAR

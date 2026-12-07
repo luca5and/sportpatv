@@ -24,4 +24,14 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:567378@patv.se
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Stockholm:20261213T190000
+DTEND;TZID=Europe/Stockholm:20261213T210000
+SUMMARY:Vitória SC – Alverca (kanal ej klar)
+DESCRIPTION:Primeira Liga. TV i Sverige: Ej bekräftat. Svenskar: Victor An
+ dersson. https://patv.se/match/vitoria-sc-alverca-13-dec/
+URL:https://patv.se/match/vitoria-sc-alverca-13-dec/
+END:VEVENT
 END:VCALENDAR

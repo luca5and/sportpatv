@@ -36,12 +36,22 @@ URL:https://patv.se/match/vitoria-sc-amadora-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:567370@patv.se
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T190000
 DTEND;TZID=Europe/Stockholm:20261206T210000
-SUMMARY:Estoril Praia – Vitória SC (kanal ej klar)
-DESCRIPTION:Primeira Liga. TV i Sverige: Ej bekräftat. Svenskar: Victor An
- dersson. https://patv.se/match/estoril-praia-vitoria-sc-6-dec/
+SUMMARY:Estoril Praia – Vitória SC 0–0
+DESCRIPTION:Primeira Liga. Slutresultat 0–0. Svenskar: Victor Andersson. 
+ https://patv.se/match/estoril-praia-vitoria-sc-6-dec/
 URL:https://patv.se/match/estoril-praia-vitoria-sc-6-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:567378@patv.se
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Stockholm:20261213T190000
+DTEND;TZID=Europe/Stockholm:20261213T210000
+SUMMARY:Vitória SC – Alverca (kanal ej klar)
+DESCRIPTION:Primeira Liga. TV i Sverige: Ej bekräftat. Svenskar: Victor An
+ dersson. https://patv.se/match/vitoria-sc-alverca-13-dec/
+URL:https://patv.se/match/vitoria-sc-alverca-13-dec/
 END:VEVENT
 END:VCALENDAR

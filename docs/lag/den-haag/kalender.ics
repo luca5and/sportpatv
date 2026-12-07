@@ -34,4 +34,14 @@ DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Casper Widell\, Ya
  cqub Finey. https://patv.se/match/den-haag-excelsior-6-dec/
 URL:https://patv.se/match/den-haag-excelsior-6-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558806@patv.se
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Stockholm:20261213T143000
+DTEND;TZID=Europe/Stockholm:20261213T163000
+SUMMARY:Willem II – Den Haag (Viaplay)
+DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Armin Ćulum. http
+ s://patv.se/match/willem-ii-den-haag-13-dec/
+URL:https://patv.se/match/willem-ii-den-haag-13-dec/
+END:VEVENT
 END:VCALENDAR

@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:565876@patv.se
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T153000
 DTEND;TZID=Europe/Stockholm:20261206T173000
-SUMMARY:Schalke – Dortmund (Viaplay)
-DESCRIPTION:Bundesliga. TV i Sverige: Viaplay. Svenskar: Daniel Svensson. h
- ttps://patv.se/match/schalke-dortmund-6-dec/
+SUMMARY:Schalke – Dortmund 0–1
+DESCRIPTION:Bundesliga. Slutresultat 0–1. Svenskar: Daniel Svensson. http
+ s://patv.se/match/schalke-dortmund-6-dec/
 URL:https://patv.se/match/schalke-dortmund-6-dec/
 END:VEVENT
 END:VCALENDAR

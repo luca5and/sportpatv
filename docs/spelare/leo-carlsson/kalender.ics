@@ -110,13 +110,13 @@ URL:https://patv.se/match/anaheim-ducks-seattle-kraken-4-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020480@patv.se
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261207T000000Z
 DTSTART;TZID=Europe/Stockholm:20261207T020000
 DTEND;TZID=Europe/Stockholm:20261207T050000
-SUMMARY:Anaheim Ducks – Winnipeg Jets (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Leo Carlsson\, Elias Salomonsson\, Isak Rosén\, Viggo Björck. https
- ://patv.se/match/anaheim-ducks-winnipeg-jets-6-dec/
+SUMMARY:Anaheim Ducks – Winnipeg Jets 4–3
+DESCRIPTION:NHL. Slutresultat 4–3. Svenskar: Leo Carlsson\, Elias Salomon
+ sson\, Isak Rosen\, Viggo Björck. https://patv.se/match/anaheim-ducks-win
+ nipeg-jets-6-dec/
 URL:https://patv.se/match/anaheim-ducks-winnipeg-jets-6-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -152,5 +152,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Noah Östlund\, Rasmus Dahlin\, Leo Carlsson. https://patv.se/match/b
  uffalo-sabres-anaheim-ducks-12-dec/
 URL:https://patv.se/match/buffalo-sabres-anaheim-ducks-12-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020529@patv.se
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=Europe/Stockholm:20261214T010000
+DTEND;TZID=Europe/Stockholm:20261214T040000
+SUMMARY:Toronto Maple Leafs – Anaheim Ducks (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Oliver Ekman Larsson\, William Nylander\, Leo Carlsson. https://patv.
+ se/match/toronto-maple-leafs-anaheim-ducks-13-dec/
+URL:https://patv.se/match/toronto-maple-leafs-anaheim-ducks-13-dec/
 END:VEVENT
 END:VCALENDAR
