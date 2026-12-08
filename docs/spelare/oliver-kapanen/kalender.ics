@@ -171,4 +171,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  atch/columbus-blue-jackets-montreal-canadiens-12-dec/
 URL:https://patv.se/match/columbus-blue-jackets-montreal-canadiens-12-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020533@patv.se
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Stockholm:20261215T013000
+DTEND;TZID=Europe/Stockholm:20261215T043000
+SUMMARY:Montréal Canadiens – Edmonton Oilers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Engström\, Oliver Kapanen\, Filip Hållander\, Mattias Ekholm\,
+  Mattias Janmark. https://patv.se/match/montreal-canadiens-edmonton-oilers
+ -14-dec/
+URL:https://patv.se/match/montreal-canadiens-edmonton-oilers-14-dec/
+END:VEVENT
 END:VCALENDAR

@@ -136,15 +136,14 @@ URL:https://patv.se/match/vancouver-canucks-dallas-stars-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020485@patv.se
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;TZID=Europe/Stockholm:20261208T030000
 DTEND;TZID=Europe/Stockholm:20261208T060000
-SUMMARY:Vancouver Canucks – Washington Capitals (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Elias Pettersson #25\, Elias Pettersson #40\, Jonathan Lekkerimäki\,
-  Liam Öhgren\, Linus Karlsson\, Tom Willander\, Rasmus Sandin\, Timothy L
- iljegren. https://patv.se/match/vancouver-canucks-washington-capitals-7-de
- c/
+SUMMARY:Vancouver Canucks – Washington Capitals 2–4
+DESCRIPTION:NHL. Slutresultat 2–4. Svenskar: Elias Pettersson #25\, Elias
+  Pettersson #40\, Jonathan Lekkerimäki\, Liam Ohgren\, Linus Karlsson\, T
+ om Willander\, Rasmus Sandin\, Timothy Liljegren. https://patv.se/match/va
+ ncouver-canucks-washington-capitals-7-dec/
 URL:https://patv.se/match/vancouver-canucks-washington-capitals-7-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -172,5 +171,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  n\, Linus Karlsson\, Tom Willander. https://patv.se/match/los-angeles-king
  s-vancouver-canucks-12-dec/
 URL:https://patv.se/match/los-angeles-kings-vancouver-canucks-12-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020535@patv.se
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Stockholm:20261215T040000
+DTEND;TZID=Europe/Stockholm:20261215T070000
+SUMMARY:San Jose Sharks – Vancouver Canucks (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Alexander Wennberg\, Ivar Stenberg\, Elias Pettersson #25\, Elias Pet
+ tersson #40\, Jonathan Lekkerimäki\, Liam Öhgren\, Linus Karlsson\, Tom 
+ Willander. https://patv.se/match/san-jose-sharks-vancouver-canucks-14-dec/
+URL:https://patv.se/match/san-jose-sharks-vancouver-canucks-14-dec/
 END:VEVENT
 END:VCALENDAR

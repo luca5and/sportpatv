@@ -133,13 +133,13 @@ URL:https://patv.se/match/los-angeles-kings-utah-mammoth-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020507@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T030000
 DTEND;TZID=Europe/Stockholm:20261211T060000
 SUMMARY:Utah Mammoth – St. Louis Blues (Viaplay eller Disney+?)
 DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Kevin Stenlund\, Jonatan Berggren\, Otto Stenberg\, Philip Broberg. h
- ttps://patv.se/match/utah-mammoth-st-louis-blues-10-dec/
+ kar: Kevin Stenlund\, Calle Rosén\, Jonatan Berggren\, Otto Stenberg\, Ph
+ ilip Broberg. https://patv.se/match/utah-mammoth-st-louis-blues-10-dec/
 URL:https://patv.se/match/utah-mammoth-st-louis-blues-10-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -152,5 +152,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Anton Frondell\, Kevin Stenlund. https://patv.se/match/chicago-blackh
  awks-utah-mammoth-12-dec/
 URL:https://patv.se/match/chicago-blackhawks-utah-mammoth-12-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020534@patv.se
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Stockholm:20261215T030000
+DTEND;TZID=Europe/Stockholm:20261215T060000
+SUMMARY:Colorado Avalanche – Utah Mammoth (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Gabriel Landeskog\, Kevin Stenlund. https://patv.se/match/colorado-av
+ alanche-utah-mammoth-14-dec/
+URL:https://patv.se/match/colorado-avalanche-utah-mammoth-14-dec/
 END:VEVENT
 END:VCALENDAR

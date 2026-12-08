@@ -177,4 +177,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ttps://patv.se/match/ottawa-senators-edmonton-oilers-12-dec/
 URL:https://patv.se/match/ottawa-senators-edmonton-oilers-12-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020531@patv.se
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Stockholm:20261214T200000
+DTEND;TZID=Europe/Stockholm:20261214T230000
+SUMMARY:Ottawa Senators – Buffalo Sabres (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: André Burakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel Ersson
+ \, William Eklund\, Noah Östlund\, Rasmus Dahlin. https://patv.se/match/o
+ ttawa-senators-buffalo-sabres-14-dec/
+URL:https://patv.se/match/ottawa-senators-buffalo-sabres-14-dec/
+END:VEVENT
 END:VCALENDAR

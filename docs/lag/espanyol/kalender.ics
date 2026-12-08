@@ -24,4 +24,14 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:564778@patv.se
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Stockholm:20261214T210000
+DTEND;TZID=Europe/Stockholm:20261214T230000
+SUMMARY:Espanyol – Celta (Disney+)
+DESCRIPTION:La Liga. TV i Sverige: Disney+. Svenskar: Carl Starfelt\, Willi
+ ot Swedberg. https://patv.se/match/espanyol-celta-14-dec/
+URL:https://patv.se/match/espanyol-celta-14-dec/
+END:VEVENT
 END:VCALENDAR

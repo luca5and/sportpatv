@@ -113,25 +113,25 @@ URL:https://patv.se/match/new-york-rangers-colorado-avalanche-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020482@patv.se
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;TZID=Europe/Stockholm:20261207T190000
 DTEND;TZID=Europe/Stockholm:20261207T220000
-SUMMARY:New York Islanders – Colorado Avalanche (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund\, G
- abriel Landeskog. https://patv.se/match/new-york-islanders-colorado-avalan
- che-7-dec/
+SUMMARY:New York Islanders – Colorado Avalanche 1–2 efter straffar
+DESCRIPTION:NHL. Slutresultat 1–2 efter straffar. Svenskar: Emil Heineman
+ \, Pierre Engvall\, Simon Holmstrom\, Victor Eklund\, Gabriel Landeskog. h
+ ttps://patv.se/match/new-york-islanders-colorado-avalanche-7-dec/
 URL:https://patv.se/match/new-york-islanders-colorado-avalanche-7-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020491@patv.se
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261208T000000Z
 DTSTART;TZID=Europe/Stockholm:20261209T020000
 DTEND;TZID=Europe/Stockholm:20261209T050000
 SUMMARY:St. Louis Blues – Colorado Avalanche (Viaplay eller Disney+?)
 DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Jonatan Berggren\, Otto Stenberg\, Philip Broberg\, Gabriel Landeskog
- . https://patv.se/match/st-louis-blues-colorado-avalanche-8-dec/
+ kar: Calle Rosén\, Jonatan Berggren\, Otto Stenberg\, Philip Broberg\, Ga
+ briel Landeskog. https://patv.se/match/st-louis-blues-colorado-avalanche-8
+ -dec/
 URL:https://patv.se/match/st-louis-blues-colorado-avalanche-8-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -144,5 +144,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Gabriel Landeskog\, Rasmus Sandin\, Timothy Liljegren. https://patv.s
  e/match/colorado-avalanche-washington-capitals-12-dec/
 URL:https://patv.se/match/colorado-avalanche-washington-capitals-12-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020534@patv.se
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Europe/Stockholm:20261215T030000
+DTEND;TZID=Europe/Stockholm:20261215T060000
+SUMMARY:Colorado Avalanche – Utah Mammoth (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Gabriel Landeskog\, Kevin Stenlund. https://patv.se/match/colorado-av
+ alanche-utah-mammoth-14-dec/
+URL:https://patv.se/match/colorado-avalanche-utah-mammoth-14-dec/
 END:VEVENT
 END:VCALENDAR
