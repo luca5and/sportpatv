@@ -153,4 +153,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  s-vancouver-canucks-12-dec/
 URL:https://patv.se/match/los-angeles-kings-vancouver-canucks-12-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020538@patv.se
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Stockholm:20261216T013000
+DTEND;TZID=Europe/Stockholm:20261216T043000
+SUMMARY:Detroit Red Wings – Los Angeles Kings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Albert Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\
+ , Viktor Arvidsson\, William Wallinder\, Adrian Kempe\, Andre Lee\, Anton 
+ Forsberg\, Erik Gustafsson. https://patv.se/match/detroit-red-wings-los-an
+ geles-kings-15-dec/
+URL:https://patv.se/match/detroit-red-wings-los-angeles-kings-15-dec/
+END:VEVENT
 END:VCALENDAR

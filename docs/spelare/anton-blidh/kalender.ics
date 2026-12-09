@@ -35,4 +35,62 @@ DESCRIPTION:NHL. Slutresultat 10–3. Svenskar: Anton Blidh\, Marcus Petter
  e/match/new-york-rangers-san-jose-sharks-3-dec/
 URL:https://patv.se/match/new-york-rangers-san-jose-sharks-3-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020484@patv.se
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Stockholm:20261208T010000
+DTEND;TZID=Europe/Stockholm:20261208T040000
+SUMMARY:New York Rangers – New Jersey Devils 2–9
+DESCRIPTION:NHL. Slutresultat 2–9. Svenskar: Anton Blidh\, Marcus Petters
+ son\, Mika Zibanejad\, Jesper Boqvist\, Jesper Bratt. https://patv.se/matc
+ h/new-york-rangers-new-jersey-devils-7-dec/
+URL:https://patv.se/match/new-york-rangers-new-jersey-devils-7-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020490@patv.se
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Stockholm:20261209T010000
+DTEND;TZID=Europe/Stockholm:20261209T040000
+SUMMARY:Carolina Hurricanes – New York Rangers 6–0
+DESCRIPTION:NHL. Slutresultat 6–0. Svenskar: Anton Blidh\, Marcus Petters
+ son\, Mika Zibanejad. https://patv.se/match/carolina-hurricanes-new-york-r
+ angers-8-dec/
+URL:https://patv.se/match/carolina-hurricanes-new-york-rangers-8-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020510@patv.se
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T010000
+DTEND;TZID=Europe/Stockholm:20261212T040000
+SUMMARY:Detroit Red Wings – New York Rangers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Albert Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\
+ , Viktor Arvidsson\, William Wallinder\, Anton Blidh\, Marcus Pettersson\,
+  Mika Zibanejad. https://patv.se/match/detroit-red-wings-new-york-rangers-
+ 11-dec/
+URL:https://patv.se/match/detroit-red-wings-new-york-rangers-11-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020528@patv.se
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Stockholm:20261214T000000
+DTEND;TZID=Europe/Stockholm:20261214T030000
+SUMMARY:New York Rangers – Columbus Blue Jackets (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Blidh\, Marcus Pettersson\, Mika Zibanejad\, Isac Lundeström. 
+ https://patv.se/match/new-york-rangers-columbus-blue-jackets-13-dec/
+URL:https://patv.se/match/new-york-rangers-columbus-blue-jackets-13-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020539@patv.se
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Stockholm:20261216T010000
+DTEND;TZID=Europe/Stockholm:20261216T040000
+SUMMARY:New Jersey Devils – New York Rangers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Jesper Boqvist\, Jesper Bratt\, Anton Blidh\, Marcus Pettersson\, Mik
+ a Zibanejad. https://patv.se/match/new-jersey-devils-new-york-rangers-15-d
+ ec/
+URL:https://patv.se/match/new-jersey-devils-new-york-rangers-15-dec/
+END:VEVENT
 END:VCALENDAR

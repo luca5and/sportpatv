@@ -151,4 +151,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ouis-blues-tampa-bay-lightning-13-dec/
 URL:https://patv.se/match/st-louis-blues-tampa-bay-lightning-13-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020540@patv.se
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Stockholm:20261216T010000
+DTEND;TZID=Europe/Stockholm:20261216T040000
+SUMMARY:Pittsburgh Penguins – Tampa Bay Lightning (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elmer Söderblom\, Erik Karlsson\, Rickard Rakell\, Dennis Hildeby\, 
+ Pontus Holmberg\, Victor Hedman. https://patv.se/match/pittsburgh-penguins
+ -tampa-bay-lightning-15-dec/
+URL:https://patv.se/match/pittsburgh-penguins-tampa-bay-lightning-15-dec/
+END:VEVENT
 END:VCALENDAR

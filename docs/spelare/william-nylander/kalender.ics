@@ -151,4 +151,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  se/match/toronto-maple-leafs-anaheim-ducks-13-dec/
 URL:https://patv.se/match/toronto-maple-leafs-anaheim-ducks-13-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020544@patv.se
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Stockholm:20261216T020000
+DTEND;TZID=Europe/Stockholm:20261216T050000
+SUMMARY:Minnesota Wild – Toronto Maple Leafs (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Filip Gustavsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin
+ \, Oliver Ekman Larsson\, William Nylander. https://patv.se/match/minnesot
+ a-wild-toronto-maple-leafs-15-dec/
+URL:https://patv.se/match/minnesota-wild-toronto-maple-leafs-15-dec/
+END:VEVENT
 END:VCALENDAR

@@ -133,4 +133,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ues-12-dec/
 URL:https://patv.se/match/dallas-stars-st-louis-blues-12-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020546@patv.se
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Stockholm:20261216T033000
+DTEND;TZID=Europe/Stockholm:20261216T063000
+SUMMARY:Dallas Stars – Washington Capitals (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Nils Lundkvist\, Oskar Bäck\, Rasmus Sandin\, Timothy Liljegren. htt
+ ps://patv.se/match/dallas-stars-washington-capitals-15-dec/
+URL:https://patv.se/match/dallas-stars-washington-capitals-15-dec/
+END:VEVENT
 END:VCALENDAR

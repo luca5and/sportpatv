@@ -128,14 +128,14 @@ URL:https://patv.se/match/minnesota-wild-philadelphia-flyers-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020494@patv.se
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Stockholm:20261209T020000
 DTEND;TZID=Europe/Stockholm:20261209T050000
-SUMMARY:Minnesota Wild – Edmonton Oilers (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Filip Gustavsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin
- \, Filip Hållander\, Mattias Ekholm\, Mattias Janmark. https://patv.se/ma
- tch/minnesota-wild-edmonton-oilers-8-dec/
+SUMMARY:Minnesota Wild – Edmonton Oilers 1–5
+DESCRIPTION:NHL. Slutresultat 1–5. Svenskar: Filip Gustavsson\, Jesper Wa
+ llstedt\, Joel Eriksson Ek\, Jonas Brodin\, Filip Hallander\, Mattias Ekho
+ lm\, Mattias Janmark. https://patv.se/match/minnesota-wild-edmonton-oilers
+ -8-dec/
 URL:https://patv.se/match/minnesota-wild-edmonton-oilers-8-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -161,5 +161,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  \, Elias Salomonsson\, Isak Rosén\, Viggo Björck. https://patv.se/match/
  minnesota-wild-winnipeg-jets-12-dec/
 URL:https://patv.se/match/minnesota-wild-winnipeg-jets-12-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020544@patv.se
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Stockholm:20261216T020000
+DTEND;TZID=Europe/Stockholm:20261216T050000
+SUMMARY:Minnesota Wild – Toronto Maple Leafs (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Filip Gustavsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin
+ \, Oliver Ekman Larsson\, William Nylander. https://patv.se/match/minnesot
+ a-wild-toronto-maple-leafs-15-dec/
+URL:https://patv.se/match/minnesota-wild-toronto-maple-leafs-15-dec/
 END:VEVENT
 END:VCALENDAR

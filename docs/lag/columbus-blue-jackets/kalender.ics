@@ -149,13 +149,25 @@ URL:https://patv.se/match/columbus-blue-jackets-montreal-canadiens-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020528@patv.se
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Stockholm:20261214T000000
 DTEND;TZID=Europe/Stockholm:20261214T030000
 SUMMARY:New York Rangers – Columbus Blue Jackets (Viaplay eller Disney+?)
 DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Marcus Pettersson\, Mika Zibanejad\, Isac Lundeström. https://patv.s
- e/match/new-york-rangers-columbus-blue-jackets-13-dec/
+ kar: Anton Blidh\, Marcus Pettersson\, Mika Zibanejad\, Isac Lundeström. 
+ https://patv.se/match/new-york-rangers-columbus-blue-jackets-13-dec/
 URL:https://patv.se/match/new-york-rangers-columbus-blue-jackets-13-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020541@patv.se
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Stockholm:20261216T010000
+DTEND;TZID=Europe/Stockholm:20261216T040000
+SUMMARY:Columbus Blue Jackets – Carolina Hurricanes (Viaplay eller Disney
+ +?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Isac Lundeström. https://patv.se/match/columbus-blue-jackets-carolin
+ a-hurricanes-15-dec/
+URL:https://patv.se/match/columbus-blue-jackets-carolina-hurricanes-15-dec/
 END:VEVENT
 END:VCALENDAR

@@ -135,14 +135,15 @@ URL:https://patv.se/match/new-jersey-devils-detroit-red-wings-9-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020510@patv.se
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Stockholm:20261212T010000
 DTEND;TZID=Europe/Stockholm:20261212T040000
 SUMMARY:Detroit Red Wings – New York Rangers (Viaplay eller Disney+?)
 DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Albert Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\
- , Viktor Arvidsson\, William Wallinder\, Marcus Pettersson\, Mika Zibaneja
- d. https://patv.se/match/detroit-red-wings-new-york-rangers-11-dec/
+ , Viktor Arvidsson\, William Wallinder\, Anton Blidh\, Marcus Pettersson\,
+  Mika Zibanejad. https://patv.se/match/detroit-red-wings-new-york-rangers-
+ 11-dec/
 URL:https://patv.se/match/detroit-red-wings-new-york-rangers-11-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -156,5 +157,18 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  , Viktor Arvidsson\, William Wallinder\, Gustav Forsling\, Jacob Markströ
  m. https://patv.se/match/detroit-red-wings-florida-panthers-12-dec/
 URL:https://patv.se/match/detroit-red-wings-florida-panthers-12-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020538@patv.se
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Stockholm:20261216T013000
+DTEND;TZID=Europe/Stockholm:20261216T043000
+SUMMARY:Detroit Red Wings – Los Angeles Kings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Albert Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\
+ , Viktor Arvidsson\, William Wallinder\, Adrian Kempe\, Andre Lee\, Anton 
+ Forsberg\, Erik Gustafsson. https://patv.se/match/detroit-red-wings-los-an
+ geles-kings-15-dec/
+URL:https://patv.se/match/detroit-red-wings-los-angeles-kings-15-dec/
 END:VEVENT
 END:VCALENDAR

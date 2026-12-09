@@ -123,14 +123,13 @@ URL:https://patv.se/match/boston-bruins-detroit-red-wings-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020493@patv.se
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261209T000000Z
 DTSTART;TZID=Europe/Stockholm:20261209T020000
 DTEND;TZID=Europe/Stockholm:20261209T050000
-SUMMARY:Calgary Flames – Nashville Predators (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Andreas Englund\, Mikael Backlund\, Adam Edström\, Adam Wilsby\, Fil
- ip Forsberg\, Nils Höglander. https://patv.se/match/calgary-flames-nashvi
- lle-predators-8-dec/
+SUMMARY:Calgary Flames – Nashville Predators 6–5
+DESCRIPTION:NHL. Slutresultat 6–5. Svenskar: Andreas Englund\, Mikael Bac
+ klund\, Adam Edstrom\, Adam Wilsby\, Filip Forsberg\, Nils Hoglander. http
+ s://patv.se/match/calgary-flames-nashville-predators-8-dec/
 URL:https://patv.se/match/calgary-flames-nashville-predators-8-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -155,5 +154,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Andreas Englund\, Mikael Backlund. https://patv.se/match/philadelphia
  -flyers-calgary-flames-11-dec/
 URL:https://patv.se/match/philadelphia-flyers-calgary-flames-11-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020537@patv.se
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=Europe/Stockholm:20261216T010000
+DTEND;TZID=Europe/Stockholm:20261216T040000
+SUMMARY:Buffalo Sabres – Calgary Flames (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Noah Östlund\, Rasmus Dahlin\, Andreas Englund\, Mikael Backlund. ht
+ tps://patv.se/match/buffalo-sabres-calgary-flames-15-dec/
+URL:https://patv.se/match/buffalo-sabres-calgary-flames-15-dec/
 END:VEVENT
 END:VCALENDAR
