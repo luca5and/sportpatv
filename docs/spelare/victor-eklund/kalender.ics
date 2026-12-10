@@ -171,4 +171,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  c/
 URL:https://patv.se/match/utah-mammoth-new-york-islanders-15-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020548@patv.se
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Stockholm:20261217T030000
+DTEND;TZID=Europe/Stockholm:20261217T060000
+SUMMARY:Colorado Avalanche – New York Islanders (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Gabriel Landeskog\, Emil Heineman\, Pierre Engvall\, Simon Holmström
+ \, Victor Eklund. https://patv.se/match/colorado-avalanche-new-york-island
+ ers-16-dec/
+URL:https://patv.se/match/colorado-avalanche-new-york-islanders-16-dec/
+END:VEVENT
 END:VCALENDAR

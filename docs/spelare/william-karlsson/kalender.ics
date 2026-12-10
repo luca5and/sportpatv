@@ -150,4 +150,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  s-golden-knights-12-dec/
 URL:https://patv.se/match/toronto-maple-leafs-vegas-golden-knights-12-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020550@patv.se
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Stockholm:20261217T040000
+DTEND;TZID=Europe/Stockholm:20261217T070000
+SUMMARY:Vegas Golden Knights – San Jose Sharks (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Rasmus Andersson\, Victor Olofsson\, William Karlsson\, Alexander Wen
+ nberg\, Ivar Stenberg. https://patv.se/match/vegas-golden-knights-san-jose
+ -sharks-16-dec/
+URL:https://patv.se/match/vegas-golden-knights-san-jose-sharks-16-dec/
+END:VEVENT
 END:VCALENDAR

@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:575295@patv.se
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Stockholm:20261209T210000
 DTEND;TZID=Europe/Stockholm:20261209T230000
-SUMMARY:Liverpool – Porto (Viaplay)
-DESCRIPTION:Champions League. TV i Sverige: Viaplay. Svenskar: Alexander Is
- ak. https://patv.se/match/liverpool-porto-9-dec/
+SUMMARY:Liverpool – Porto 1–2
+DESCRIPTION:Champions League. Slutresultat 1–2. Svenskar: Alexander Isak.
+  https://patv.se/match/liverpool-porto-9-dec/
 URL:https://patv.se/match/liverpool-porto-9-dec/
 END:VEVENT
 END:VCALENDAR

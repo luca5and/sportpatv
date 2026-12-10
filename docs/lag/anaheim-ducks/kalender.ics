@@ -121,46 +121,59 @@ URL:https://patv.se/match/anaheim-ducks-winnipeg-jets-6-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020487@patv.se
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Stockholm:20261209T010000
 DTEND;TZID=Europe/Stockholm:20261209T040000
 SUMMARY:Ottawa Senators – Anaheim Ducks 6–1
 DESCRIPTION:NHL. Slutresultat 6–1. Svenskar: Andre Burakovsky\, Fabian Ze
- tterlund\, Linus Ullmark\, Samuel Ersson\, William Eklund\, Leo Carlsson. 
- https://patv.se/match/ottawa-senators-anaheim-ducks-8-dec/
+ tterlund\, Linus Ullmark\, Samuel Ersson\, William Eklund\, Anton Wahlberg
+ \, Leo Carlsson. https://patv.se/match/ottawa-senators-anaheim-ducks-8-dec
+ /
 URL:https://patv.se/match/ottawa-senators-anaheim-ducks-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020500@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T010000
 DTEND;TZID=Europe/Stockholm:20261211T040000
 SUMMARY:Montréal Canadiens – Anaheim Ducks (Viaplay eller Disney+?)
 DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adam Engström\, Oliver Kapanen\, Leo Carlsson. https://patv.se/match
- /montreal-canadiens-anaheim-ducks-10-dec/
+ kar: Adam Engström\, Oliver Kapanen\, Anton Wahlberg\, Leo Carlsson. http
+ s://patv.se/match/montreal-canadiens-anaheim-ducks-10-dec/
 URL:https://patv.se/match/montreal-canadiens-anaheim-ducks-10-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020518@patv.se
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Stockholm:20261213T010000
 DTEND;TZID=Europe/Stockholm:20261213T040000
 SUMMARY:Buffalo Sabres – Anaheim Ducks (Viaplay eller Disney+?)
 DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Noah Östlund\, Rasmus Dahlin\, Leo Carlsson. https://patv.se/match/b
- uffalo-sabres-anaheim-ducks-12-dec/
+ kar: Noah Östlund\, Rasmus Dahlin\, Anton Wahlberg\, Leo Carlsson. https:
+ //patv.se/match/buffalo-sabres-anaheim-ducks-12-dec/
 URL:https://patv.se/match/buffalo-sabres-anaheim-ducks-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020529@patv.se
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261210T000000Z
 DTSTART;TZID=Europe/Stockholm:20261214T010000
 DTEND;TZID=Europe/Stockholm:20261214T040000
 SUMMARY:Toronto Maple Leafs – Anaheim Ducks (Viaplay eller Disney+?)
 DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Oliver Ekman Larsson\, William Nylander\, Leo Carlsson. https://patv.
- se/match/toronto-maple-leafs-anaheim-ducks-13-dec/
+ kar: Oliver Ekman Larsson\, William Nylander\, Anton Wahlberg\, Leo Carlss
+ on. https://patv.se/match/toronto-maple-leafs-anaheim-ducks-13-dec/
 URL:https://patv.se/match/toronto-maple-leafs-anaheim-ducks-13-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020549@patv.se
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=Europe/Stockholm:20261217T030000
+DTEND;TZID=Europe/Stockholm:20261217T060000
+SUMMARY:Anaheim Ducks – Vancouver Canucks (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Wahlberg\, Leo Carlsson\, Elias Pettersson #25\, Elias Petterss
+ on #40\, Jonathan Lekkerimäki\, Liam Öhgren\, Linus Karlsson\, Tom Willa
+ nder. https://patv.se/match/anaheim-ducks-vancouver-canucks-16-dec/
+URL:https://patv.se/match/anaheim-ducks-vancouver-canucks-16-dec/
 END:VEVENT
 END:VCALENDAR
