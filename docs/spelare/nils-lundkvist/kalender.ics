@@ -144,4 +144,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ps://patv.se/match/dallas-stars-washington-capitals-15-dec/
 URL:https://patv.se/match/dallas-stars-washington-capitals-15-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020557@patv.se
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Stockholm:20261218T020000
+DTEND;TZID=Europe/Stockholm:20261218T050000
+SUMMARY:Edmonton Oilers – Dallas Stars (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Filip Hållander\, Mattias Ekholm\, Mattias Janmark\, Nils Lundkvist\
+ , Oskar Bäck. https://patv.se/match/edmonton-oilers-dallas-stars-17-dec/
+URL:https://patv.se/match/edmonton-oilers-dallas-stars-17-dec/
+END:VEVENT
 END:VCALENDAR

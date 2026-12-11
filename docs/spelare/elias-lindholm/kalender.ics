@@ -117,14 +117,13 @@ URL:https://patv.se/match/florida-panthers-boston-bruins-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020502@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T010000
 DTEND;TZID=Europe/Stockholm:20261211T040000
-SUMMARY:Tampa Bay Lightning – Boston Bruins (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Dennis Hildeby\, Pontus Holmberg\, Victor Hedman\, Elias Lindholm\, H
- ampus Lindholm. https://patv.se/match/tampa-bay-lightning-boston-bruins-10
- -dec/
+SUMMARY:Tampa Bay Lightning – Boston Bruins 1–5
+DESCRIPTION:NHL. Slutresultat 1–5. Svenskar: Dennis Hildeby\, Pontus Holm
+ berg\, Victor Hedman\, Elias Lindholm\, Hampus Lindholm. https://patv.se/m
+ atch/tampa-bay-lightning-boston-bruins-10-dec/
 URL:https://patv.se/match/tampa-bay-lightning-boston-bruins-10-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -159,5 +158,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Elias Lindholm\, Hampus Lindholm\, Gustav Forsling\, Jacob Markström
  . https://patv.se/match/boston-bruins-florida-panthers-15-dec/
 URL:https://patv.se/match/boston-bruins-florida-panthers-15-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020551@patv.se
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Stockholm:20261218T010000
+DTEND;TZID=Europe/Stockholm:20261218T040000
+SUMMARY:Boston Bruins – St. Louis Blues (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Lindholm\, Hampus Lindholm\, Calle Rosén\, Jonatan Berggren\, 
+ Otto Stenberg\, Philip Broberg. https://patv.se/match/boston-bruins-st-lou
+ is-blues-17-dec/
+URL:https://patv.se/match/boston-bruins-st-louis-blues-17-dec/
 END:VEVENT
 END:VCALENDAR

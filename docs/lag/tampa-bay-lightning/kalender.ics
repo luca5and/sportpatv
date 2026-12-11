@@ -116,14 +116,13 @@ URL:https://patv.se/match/tampa-bay-lightning-columbus-blue-jackets-7-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020502@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T010000
 DTEND;TZID=Europe/Stockholm:20261211T040000
-SUMMARY:Tampa Bay Lightning – Boston Bruins (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Dennis Hildeby\, Pontus Holmberg\, Victor Hedman\, Elias Lindholm\, H
- ampus Lindholm. https://patv.se/match/tampa-bay-lightning-boston-bruins-10
- -dec/
+SUMMARY:Tampa Bay Lightning – Boston Bruins 1–5
+DESCRIPTION:NHL. Slutresultat 1–5. Svenskar: Dennis Hildeby\, Pontus Holm
+ berg\, Victor Hedman\, Elias Lindholm\, Hampus Lindholm. https://patv.se/m
+ atch/tampa-bay-lightning-boston-bruins-10-dec/
 URL:https://patv.se/match/tampa-bay-lightning-boston-bruins-10-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -163,5 +162,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  Pontus Holmberg\, Victor Hedman. https://patv.se/match/pittsburgh-penguins
  -tampa-bay-lightning-15-dec/
 URL:https://patv.se/match/pittsburgh-penguins-tampa-bay-lightning-15-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020552@patv.se
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Stockholm:20261218T010000
+DTEND;TZID=Europe/Stockholm:20261218T040000
+SUMMARY:Tampa Bay Lightning – Calgary Flames (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Dennis Hildeby\, Pontus Holmberg\, Victor Hedman\, Andreas Englund\, 
+ Mikael Backlund. https://patv.se/match/tampa-bay-lightning-calgary-flames-
+ 17-dec/
+URL:https://patv.se/match/tampa-bay-lightning-calgary-flames-17-dec/
 END:VEVENT
 END:VCALENDAR

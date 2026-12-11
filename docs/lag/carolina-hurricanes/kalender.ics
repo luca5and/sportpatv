@@ -156,4 +156,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  a-hurricanes-15-dec/
 URL:https://patv.se/match/columbus-blue-jackets-carolina-hurricanes-15-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020558@patv.se
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Stockholm:20261218T030000
+DTEND;TZID=Europe/Stockholm:20261218T060000
+SUMMARY:Utah Mammoth – Carolina Hurricanes (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Kevin Stenlund. https://patv.se/match/utah-mammoth-carolina-hurricane
+ s-17-dec/
+URL:https://patv.se/match/utah-mammoth-carolina-hurricanes-17-dec/
+END:VEVENT
 END:VCALENDAR

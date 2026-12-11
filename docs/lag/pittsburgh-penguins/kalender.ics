@@ -150,14 +150,13 @@ URL:https://patv.se/match/pittsburgh-penguins-chicago-blackhawks-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020503@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T010000
 DTEND;TZID=Europe/Stockholm:20261211T040000
-SUMMARY:Florida Panthers – Pittsburgh Penguins (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Gustav Forsling\, Jacob Markström\, Elmer Söderblom\, Erik Karlsson
- \, Rickard Rakell. https://patv.se/match/florida-panthers-pittsburgh-pengu
- ins-10-dec/
+SUMMARY:Florida Panthers – Pittsburgh Penguins 2–0
+DESCRIPTION:NHL. Slutresultat 2–0. Svenskar: Gustav Forsling\, Jacob Mark
+ strom\, Elmer Soderblom\, Erik Karlsson\, Rickard Rakell. https://patv.se/
+ match/florida-panthers-pittsburgh-penguins-10-dec/
 URL:https://patv.se/match/florida-panthers-pittsburgh-penguins-10-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -185,5 +184,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  Pontus Holmberg\, Victor Hedman. https://patv.se/match/pittsburgh-penguins
  -tampa-bay-lightning-15-dec/
 URL:https://patv.se/match/pittsburgh-penguins-tampa-bay-lightning-15-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020554@patv.se
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Stockholm:20261218T010000
+DTEND;TZID=Europe/Stockholm:20261218T040000
+SUMMARY:Pittsburgh Penguins – Los Angeles Kings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elmer Söderblom\, Erik Karlsson\, Rickard Rakell\, Adrian Kempe\, An
+ dre Lee\, Anton Forsberg\, Erik Gustafsson. https://patv.se/match/pittsbur
+ gh-penguins-los-angeles-kings-17-dec/
+URL:https://patv.se/match/pittsburgh-penguins-los-angeles-kings-17-dec/
 END:VEVENT
 END:VCALENDAR

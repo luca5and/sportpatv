@@ -139,13 +139,13 @@ URL:https://patv.se/match/st-louis-blues-colorado-avalanche-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020507@patv.se
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T030000
 DTEND;TZID=Europe/Stockholm:20261211T060000
-SUMMARY:Utah Mammoth – St. Louis Blues (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Kevin Stenlund\, Calle Rosén\, Jonatan Berggren\, Otto Stenberg\, Ph
- ilip Broberg. https://patv.se/match/utah-mammoth-st-louis-blues-10-dec/
+SUMMARY:Utah Mammoth – St. Louis Blues 3–1
+DESCRIPTION:NHL. Slutresultat 3–1. Svenskar: Kevin Stenlund\, Calle Rosen
+ \, Jonatan Berggren\, Otto Stenberg\, Philip Broberg. https://patv.se/matc
+ h/utah-mammoth-st-louis-blues-10-dec/
 URL:https://patv.se/match/utah-mammoth-st-louis-blues-10-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -183,5 +183,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ias Salomonsson\, Isak Rosén\, Viggo Björck. https://patv.se/match/st-lo
  uis-blues-winnipeg-jets-15-dec/
 URL:https://patv.se/match/st-louis-blues-winnipeg-jets-15-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020551@patv.se
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Stockholm:20261218T010000
+DTEND;TZID=Europe/Stockholm:20261218T040000
+SUMMARY:Boston Bruins – St. Louis Blues (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Lindholm\, Hampus Lindholm\, Calle Rosén\, Jonatan Berggren\, 
+ Otto Stenberg\, Philip Broberg. https://patv.se/match/boston-bruins-st-lou
+ is-blues-17-dec/
+URL:https://patv.se/match/boston-bruins-st-louis-blues-17-dec/
 END:VEVENT
 END:VCALENDAR

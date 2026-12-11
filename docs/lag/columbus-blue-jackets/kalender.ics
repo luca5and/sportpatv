@@ -125,14 +125,13 @@ URL:https://patv.se/match/tampa-bay-lightning-columbus-blue-jackets-7-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020505@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T010000
 DTEND;TZID=Europe/Stockholm:20261211T040000
-SUMMARY:Columbus Blue Jackets – Minnesota Wild (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Isac Lundeström\, Filip Gustavsson\, Jesper Wallstedt\, Joel Eriksso
- n Ek\, Jonas Brodin. https://patv.se/match/columbus-blue-jackets-minnesota
- -wild-10-dec/
+SUMMARY:Columbus Blue Jackets – Minnesota Wild 7–4
+DESCRIPTION:NHL. Slutresultat 7–4. Svenskar: Isac Lundeström\, Filip Gus
+ tavsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin. https://patv
+ .se/match/columbus-blue-jackets-minnesota-wild-10-dec/
 URL:https://patv.se/match/columbus-blue-jackets-minnesota-wild-10-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -169,5 +168,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Isac Lundeström. https://patv.se/match/columbus-blue-jackets-carolin
  a-hurricanes-15-dec/
 URL:https://patv.se/match/columbus-blue-jackets-carolina-hurricanes-15-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020556@patv.se
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Stockholm:20261218T010000
+DTEND;TZID=Europe/Stockholm:20261218T040000
+SUMMARY:Columbus Blue Jackets – Seattle Kraken (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Isac Lundeström\, Adam Larsson. https://patv.se/match/columbus-blue-
+ jackets-seattle-kraken-17-dec/
+URL:https://patv.se/match/columbus-blue-jackets-seattle-kraken-17-dec/
 END:VEVENT
 END:VCALENDAR

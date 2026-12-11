@@ -171,4 +171,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  geles-kings-15-dec/
 URL:https://patv.se/match/detroit-red-wings-los-angeles-kings-15-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020555@patv.se
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Stockholm:20261218T010000
+DTEND;TZID=Europe/Stockholm:20261218T040000
+SUMMARY:Washington Capitals – Detroit Red Wings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Rasmus Sandin\, Timothy Liljegren\, Albert Johansson\, Anton Johansso
+ n\, Lucas Raymond\, Simon Edvinsson\, Viktor Arvidsson\, William Wallinder
+ . https://patv.se/match/washington-capitals-detroit-red-wings-17-dec/
+URL:https://patv.se/match/washington-capitals-detroit-red-wings-17-dec/
+END:VEVENT
 END:VCALENDAR

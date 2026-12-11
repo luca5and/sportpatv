@@ -143,13 +143,13 @@ URL:https://patv.se/match/san-jose-sharks-seattle-kraken-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020509@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261211T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T033000
 DTEND;TZID=Europe/Stockholm:20261211T063000
-SUMMARY:Seattle Kraken – Washington Capitals (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adam Larsson\, Rasmus Sandin\, Timothy Liljegren. https://patv.se/mat
- ch/seattle-kraken-washington-capitals-10-dec/
+SUMMARY:Seattle Kraken – Washington Capitals 3–6
+DESCRIPTION:NHL. Slutresultat 3–6. Svenskar: Adam Larsson\, Rasmus Sandin
+ \, Timothy Liljegren. https://patv.se/match/seattle-kraken-washington-capi
+ tals-10-dec/
 URL:https://patv.se/match/seattle-kraken-washington-capitals-10-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -174,5 +174,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils Höglander\, Adam
   Larsson. https://patv.se/match/nashville-predators-seattle-kraken-15-dec/
 URL:https://patv.se/match/nashville-predators-seattle-kraken-15-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020556@patv.se
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=Europe/Stockholm:20261218T010000
+DTEND;TZID=Europe/Stockholm:20261218T040000
+SUMMARY:Columbus Blue Jackets – Seattle Kraken (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Isac Lundeström\, Adam Larsson. https://patv.se/match/columbus-blue-
+ jackets-seattle-kraken-17-dec/
+URL:https://patv.se/match/columbus-blue-jackets-seattle-kraken-17-dec/
 END:VEVENT
 END:VCALENDAR
