@@ -41,10 +41,14 @@
   }
 
   function dayLabel(key) {
-    const today = eventDay(new Date().toISOString());
-    const tomorrow = eventDay(new Date(Date.now() + 864e5).toISOString());
+    // Kalenderdagen i Sverige. Mellan 00 och 06 hör nattens matcher fortfarande
+    // till gårdagskvällen – den fliken heter då "I natt" och dagens datum "Idag".
+    const today = dayKey(new Date());
+    const tomorrow = dayKey(new Date(Date.now() + 864e5));
+    const tonight = eventDay(new Date().toISOString());
     if (key === today) return "Idag";
     if (key === tomorrow) return "Imorgon";
+    if (key === tonight) return "I natt";
     return dayFmt.format(new Date(key + "T12:00:00"));
   }
 

@@ -2,7 +2,13 @@ name: Uppdatera data
 
 on:
   schedule:
-    - cron: "17 3 * * *"   # varje natt ca 05:17 svensk tid
+    # GitHub startar schemalagda körningar ofta flera timmar sent, så nattkörningen
+    # schemaläggs tre gånger; den som startar först uppdaterar, de andra hoppar över
+    # (se jobbet "check"). Plus en uppdatering mitt på dagen.
+    - cron: "17 3 * * *"   # ca 04:17 svensk vintertid
+    - cron: "47 4 * * *"   # ca 05:47
+    - cron: "37 6 * * *"   # ca 07:37
+    - cron: "23 11 * * *"  # ca 12:23
   workflow_dispatch:        # kan också köras manuellt under fliken Actions
   push:
     branches: [main]
@@ -16,7 +22,29 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    # Schemalagd körning hoppar över om datan redan uppdaterats de senaste 3 timmarna.
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.age.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: age
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          python3 - >> "$GITHUB_OUTPUT" <<'PY'
+          import datetime as dt, json
+          try:
+              g = dt.datetime.fromisoformat(json.load(open("docs/data/swedes-on-tv.json"))["generated"].replace("Z", "+00:00"))
+              age = dt.datetime.now(dt.timezone.utc) - g
+          except Exception:
+              age = dt.timedelta(days=1)
+          print("run=" + ("false" if age < dt.timedelta(hours=3) else "true"))
+          PY
+
   update:
+    needs: check
+    if: needs.check.outputs.run == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
