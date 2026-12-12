@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T06:53+00:00",
+ "generated": "2026-12-12T06:59+00:00",
  "events": [
   {
    "id": "562003",
@@ -5660,6 +5660,105 @@
     }
    ],
    "page": "match/philadelphia-flyers-calgary-flames-11-dec/"
+  },
+  {
+   "id": "nhl-2026020513",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-12T03:00:00Z",
+   "title": "San Jose Sharks – Los Angeles Kings",
+   "score": "5–2",
+   "swedes": [
+    {
+     "name": "Alexander Wennberg",
+     "team": "Sharks",
+     "url": "https://sv.wikipedia.org/wiki/Alexander_Wennberg",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "16:58"
+     },
+     "page": "spelare/alexander-wennberg/"
+    },
+    {
+     "name": "Ivar Stenberg",
+     "team": "Sharks",
+     "url": "https://sv.wikipedia.org/wiki/Ivar_Stenberg",
+     "stats": {
+      "assists": 1,
+      "goals": 1,
+      "kind": "skater",
+      "plusMinus": 2,
+      "points": 2,
+      "shots": 5,
+      "toi": "18:07"
+     },
+     "page": "spelare/ivar-stenberg/"
+    },
+    {
+     "name": "Adrian Kempe",
+     "team": "Kings",
+     "url": "https://sv.wikipedia.org/wiki/Adrian_Kempe",
+     "stats": {
+      "assists": 2,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 2,
+      "shots": 2,
+      "toi": "17:57"
+     },
+     "page": "spelare/adrian-kempe/"
+    },
+    {
+     "name": "Andre Lee",
+     "team": "Kings",
+     "url": "https://sv.wikipedia.org/wiki/Andre_Lee",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "10:09"
+     },
+     "page": "spelare/andre-lee/"
+    },
+    {
+     "name": "Anton Forsberg",
+     "team": "Kings",
+     "url": "https://sv.wikipedia.org/wiki/Anton_Forsberg",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/anton-forsberg/"
+    },
+    {
+     "name": "Erik Gustafsson",
+     "team": "Kings",
+     "url": null,
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/erik-gustafsson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "San Jose Sharks",
+     "page": "lag/san-jose-sharks/"
+    },
+    {
+     "name": "Los Angeles Kings",
+     "page": "lag/los-angeles-kings/"
+    }
+   ],
+   "page": "match/san-jose-sharks-los-angeles-kings-11-dec/"
   }
  ]
 }

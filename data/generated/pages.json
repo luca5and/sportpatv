@@ -418,7 +418,7 @@
   },
   "lag/los-angeles-kings/": {
    "date": "2026-12-12",
-   "hash": "08c5c2c396ce51b90bdab802ed179f6adcd421f4"
+   "hash": "ef043fc124399d2f3378e85f57e50a893a8abeed"
   },
   "lag/m-gladbach/": {
    "date": "2026-12-06",
@@ -606,7 +606,7 @@
   },
   "lag/san-jose-sharks/": {
    "date": "2026-12-12",
-   "hash": "1f13cf509e2c424dc013bf1bcb867cfc969614cb"
+   "hash": "e180542e45025a16cf9a607403f5b6bce3ad7b71"
   },
   "lag/santa-clara/": {
    "date": "2026-11-21",
@@ -2001,8 +2001,8 @@
    "hash": "6ac6ef889ad5fa97db955a30d44c59b94bce68f0"
   },
   "match/san-jose-sharks-los-angeles-kings-11-dec/": {
-   "date": "2026-12-05",
-   "hash": "eac5a9080b4277790f7d83e012d16d7bffb7d630"
+   "date": "2026-12-12",
+   "hash": "baaa9d6def30af9df21a629da675803a94c7964a"
   },
   "match/san-jose-sharks-minnesota-wild-23-nov/": {
    "date": "2026-11-24",
@@ -2478,7 +2478,7 @@
   },
   "spelare/adrian-kempe/": {
    "date": "2026-12-12",
-   "hash": "c4967394f0920be041b5e8e5c40710c75abedac4"
+   "hash": "27baa176b32d7ac57611e31a7ce0a1458e56d2fc"
   },
   "spelare/adrian-lahdo/": {
    "date": "2026-12-10",
@@ -2498,7 +2498,7 @@
   },
   "spelare/alexander-wennberg/": {
    "date": "2026-12-12",
-   "hash": "9b759473c50c3ebcfeb7f90480126fba20099674"
+   "hash": "c77243151a636bfbf169aae7be77e0606fb60b7a"
   },
   "spelare/alieu-njie/": {
    "date": "2026-12-08",
@@ -2514,7 +2514,7 @@
   },
   "spelare/andre-lee/": {
    "date": "2026-12-12",
-   "hash": "b26d463f7dbe0a749e35b6273969e52326fb493c"
+   "hash": "94c06b8719c398c49910865e81f1384ee6a531a8"
   },
   "spelare/andre-picornell/": {
    "date": "2026-12-12",
@@ -2534,7 +2534,7 @@
   },
   "spelare/anton-forsberg/": {
    "date": "2026-12-12",
-   "hash": "282a5d90ad9443637ee937508f7ba5db2b59ae28"
+   "hash": "9ea94bd33dc661239412116a0eaa52d1e6706868"
   },
   "spelare/anton-frondell/": {
    "date": "2026-12-12",
@@ -2638,7 +2638,7 @@
   },
   "spelare/erik-gustafsson/": {
    "date": "2026-12-12",
-   "hash": "839f8e6354e749cdd0c0ada26870ecd88699dedd"
+   "hash": "bb069bc6e63c9e5507d3051db47a4c7d20135d22"
   },
   "spelare/erik-karlsson/": {
    "date": "2026-12-12",
@@ -2730,7 +2730,7 @@
   },
   "spelare/ivar-stenberg/": {
    "date": "2026-12-12",
-   "hash": "1ff4e94542253d6546932213a18b7da5f9e6df68"
+   "hash": "24153dc91deef5f04469f99e9fdfb4cdb371794d"
   },
   "spelare/jacob-markstrom/": {
    "date": "2026-12-11",
@@ -20087,37 +20087,80 @@
    "competition": "NHL",
    "id": "nhl-2026020513",
    "last_seen": "2026-12-12",
+   "score": "5–2",
    "sport": "Ishockey",
    "start": "2026-12-12T03:00:00Z",
    "swedes": [
     {
      "name": "Alexander Wennberg",
      "page": "spelare/alexander-wennberg/",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "16:58"
+     },
      "team": "Sharks"
     },
     {
      "name": "Ivar Stenberg",
      "page": "spelare/ivar-stenberg/",
+     "stats": {
+      "assists": 1,
+      "goals": 1,
+      "kind": "skater",
+      "plusMinus": 2,
+      "points": 2,
+      "shots": 5,
+      "toi": "18:07"
+     },
      "team": "Sharks"
     },
     {
      "name": "Adrian Kempe",
      "page": "spelare/adrian-kempe/",
+     "stats": {
+      "assists": 2,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 2,
+      "shots": 2,
+      "toi": "17:57"
+     },
      "team": "Kings"
     },
     {
      "name": "Andre Lee",
      "page": "spelare/andre-lee/",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "10:09"
+     },
      "team": "Kings"
     },
     {
      "name": "Anton Forsberg",
      "page": "spelare/anton-forsberg/",
+     "stats": {
+      "kind": "dnp"
+     },
      "team": "Kings"
     },
     {
      "name": "Erik Gustafsson",
      "page": "spelare/erik-gustafsson/",
+     "stats": {
+      "kind": "dnp"
+     },
      "team": "Kings"
     }
    ],
@@ -27519,10 +27562,10 @@
    "key": "https://sv.wikipedia.org/wiki/Adrian_Kempe",
    "last": {
     "competition": "NHL",
-    "line": "1 assist · 18:09 istid · 4 skott · +2",
-    "score": "6–3",
-    "start": "2026-12-10T02:30:00Z",
-    "title": "Los Angeles Kings – San Jose Sharks"
+    "line": "2 assist · 17:57 istid · 2 skott · −1",
+    "score": "5–2",
+    "start": "2026-12-12T03:00:00Z",
+    "title": "San Jose Sharks – Los Angeles Kings"
    },
    "last_seen": "2026-12-12",
    "name": "Adrian Kempe",
@@ -27619,10 +27662,10 @@
    "key": "https://sv.wikipedia.org/wiki/Alexander_Wennberg",
    "last": {
     "competition": "NHL",
-    "line": "0 poäng · 19:37 istid · 2 skott · −3",
-    "score": "6–3",
-    "start": "2026-12-10T02:30:00Z",
-    "title": "Los Angeles Kings – San Jose Sharks"
+    "line": "0 poäng · 16:58 istid · 3 skott · ±0",
+    "score": "5–2",
+    "start": "2026-12-12T03:00:00Z",
+    "title": "San Jose Sharks – Los Angeles Kings"
    },
    "last_seen": "2026-12-12",
    "name": "Alexander Wennberg",
@@ -27697,10 +27740,10 @@
    "key": "https://sv.wikipedia.org/wiki/Andre_Lee",
    "last": {
     "competition": "NHL",
-    "line": "1 assist · 10:10 istid · 1 skott · ±0",
-    "score": "6–3",
-    "start": "2026-12-10T02:30:00Z",
-    "title": "Los Angeles Kings – San Jose Sharks"
+    "line": "0 poäng · 10:09 istid · 0 skott · ±0",
+    "score": "5–2",
+    "start": "2026-12-12T03:00:00Z",
+    "title": "San Jose Sharks – Los Angeles Kings"
    },
    "last_seen": "2026-12-12",
    "name": "Andre Lee",
@@ -27796,9 +27839,9 @@
    "last": {
     "competition": "NHL",
     "line": "Spelade inte",
-    "score": "6–3",
-    "start": "2026-12-10T02:30:00Z",
-    "title": "Los Angeles Kings – San Jose Sharks"
+    "score": "5–2",
+    "start": "2026-12-12T03:00:00Z",
+    "title": "San Jose Sharks – Los Angeles Kings"
    },
    "last_seen": "2026-12-12",
    "name": "Anton Forsberg",
@@ -28269,9 +28312,9 @@
    "last": {
     "competition": "NHL",
     "line": "Spelade inte",
-    "score": "6–3",
-    "start": "2026-12-10T02:30:00Z",
-    "title": "Los Angeles Kings – San Jose Sharks"
+    "score": "5–2",
+    "start": "2026-12-12T03:00:00Z",
+    "title": "San Jose Sharks – Los Angeles Kings"
    },
    "last_seen": "2026-12-12",
    "name": "Erik Gustafsson",
@@ -28677,10 +28720,10 @@
    "key": "https://sv.wikipedia.org/wiki/Ivar_Stenberg",
    "last": {
     "competition": "NHL",
-    "line": "1 mål · 17:49 istid · 3 skott · −1",
-    "score": "6–3",
-    "start": "2026-12-10T02:30:00Z",
-    "title": "Los Angeles Kings – San Jose Sharks"
+    "line": "1 mål, 1 assist (2 poäng) · 18:07 istid · 5 skott · +2",
+    "score": "5–2",
+    "start": "2026-12-12T03:00:00Z",
+    "title": "San Jose Sharks – Los Angeles Kings"
    },
    "last_seen": "2026-12-12",
    "name": "Ivar Stenberg",
@@ -31682,9 +31725,9 @@
    "key": "Ishockey|Los Angeles Kings",
    "last": {
     "competition": "NHL",
-    "score": "6–3",
-    "start": "2026-12-10T02:30:00Z",
-    "title": "Los Angeles Kings – San Jose Sharks"
+    "score": "5–2",
+    "start": "2026-12-12T03:00:00Z",
+    "title": "San Jose Sharks – Los Angeles Kings"
    },
    "last_seen": "2026-12-12",
    "name": "Los Angeles Kings",
@@ -32321,9 +32364,9 @@
    "key": "Ishockey|San Jose Sharks",
    "last": {
     "competition": "NHL",
-    "score": "6–3",
-    "start": "2026-12-10T02:30:00Z",
-    "title": "Los Angeles Kings – San Jose Sharks"
+    "score": "5–2",
+    "start": "2026-12-12T03:00:00Z",
+    "title": "San Jose Sharks – Los Angeles Kings"
    },
    "last_seen": "2026-12-12",
    "name": "San Jose Sharks",
