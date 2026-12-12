@@ -347,29 +347,6 @@
    "score": null
   },
   {
-   "id": "562009",
-   "start": "2026-12-12T15:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 21,
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "home": {
-    "id": 325,
-    "name": "Portsmouth FC",
-    "shortName": "Portsmouth",
-    "tla": "POR"
-   },
-   "away": {
-    "id": 332,
-    "name": "Birmingham City FC",
-    "shortName": "Birmingham",
-    "tla": "BIR"
-   },
-   "score": null
-  },
-  {
    "id": "562001",
    "start": "2026-12-12T15:00:00Z",
    "status": "SCHEDULED",
@@ -458,6 +435,29 @@
     "name": "Newcastle United FC",
     "shortName": "Newcastle",
     "tla": "NEW"
+   },
+   "score": null
+  },
+  {
+   "id": "562009",
+   "start": "2026-12-12T15:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 21,
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "home": {
+    "id": 325,
+    "name": "Portsmouth FC",
+    "shortName": "Portsmouth",
+    "tla": "POR"
+   },
+   "away": {
+    "id": 332,
+    "name": "Birmingham City FC",
+    "shortName": "Birmingham",
+    "tla": "BIR"
    },
    "score": null
   },
@@ -715,29 +715,6 @@
    "score": null
   },
   {
-   "id": "565892",
-   "start": "2026-12-12T17:30:00Z",
-   "status": "TIMED",
-   "matchday": 13,
-   "competition": {
-    "code": "BL1",
-    "name": "Bundesliga"
-   },
-   "home": {
-    "id": 18,
-    "name": "Borussia Mönchengladbach",
-    "shortName": "M'gladbach",
-    "tla": "BMG"
-   },
-   "away": {
-    "id": 19,
-    "name": "Eintracht Frankfurt",
-    "shortName": "Frankfurt",
-    "tla": "SGE"
-   },
-   "score": null
-  },
-  {
    "id": "560689",
    "start": "2026-12-12T17:30:00Z",
    "status": "TIMED",
@@ -757,6 +734,29 @@
     "name": "Chelsea FC",
     "shortName": "Chelsea",
     "tla": "CHE"
+   },
+   "score": null
+  },
+  {
+   "id": "565892",
+   "start": "2026-12-12T17:30:00Z",
+   "status": "TIMED",
+   "matchday": 13,
+   "competition": {
+    "code": "BL1",
+    "name": "Bundesliga"
+   },
+   "home": {
+    "id": 18,
+    "name": "Borussia Mönchengladbach",
+    "shortName": "M'gladbach",
+    "tla": "BMG"
+   },
+   "away": {
+    "id": 19,
+    "name": "Eintracht Frankfurt",
+    "shortName": "Frankfurt",
+    "tla": "SGE"
    },
    "score": null
   },
@@ -1106,52 +1106,6 @@
    "score": null
   },
   {
-   "id": "559601",
-   "start": "2026-12-13T14:00:00Z",
-   "status": "TIMED",
-   "matchday": 14,
-   "competition": {
-    "code": "FL1",
-    "name": "Ligue 1"
-   },
-   "home": {
-    "id": 525,
-    "name": "FC Lorient",
-    "shortName": "Lorient",
-    "tla": "FCL"
-   },
-   "away": {
-    "id": 521,
-    "name": "Lille OSC",
-    "shortName": "Lille",
-    "tla": "LIL"
-   },
-   "score": null
-  },
-  {
-   "id": "560682",
-   "start": "2026-12-13T14:00:00Z",
-   "status": "TIMED",
-   "matchday": 15,
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "home": {
-    "id": 71,
-    "name": "Sunderland AFC",
-    "shortName": "Sunderland",
-    "tla": "SUN"
-   },
-   "away": {
-    "id": 351,
-    "name": "Nottingham Forest FC",
-    "shortName": "Nottingham",
-    "tla": "NOT"
-   },
-   "score": null
-  },
-  {
    "id": "560688",
    "start": "2026-12-13T14:00:00Z",
    "status": "TIMED",
@@ -1217,6 +1171,52 @@
     "name": "Norwich City FC",
     "shortName": "Norwich",
     "tla": "NOR"
+   },
+   "score": null
+  },
+  {
+   "id": "559601",
+   "start": "2026-12-13T14:00:00Z",
+   "status": "TIMED",
+   "matchday": 14,
+   "competition": {
+    "code": "FL1",
+    "name": "Ligue 1"
+   },
+   "home": {
+    "id": 525,
+    "name": "FC Lorient",
+    "shortName": "Lorient",
+    "tla": "FCL"
+   },
+   "away": {
+    "id": 521,
+    "name": "Lille OSC",
+    "shortName": "Lille",
+    "tla": "LIL"
+   },
+   "score": null
+  },
+  {
+   "id": "560682",
+   "start": "2026-12-13T14:00:00Z",
+   "status": "TIMED",
+   "matchday": 15,
+   "competition": {
+    "code": "PL",
+    "name": "Premier League"
+   },
+   "home": {
+    "id": 71,
+    "name": "Sunderland AFC",
+    "shortName": "Sunderland",
+    "tla": "SUN"
+   },
+   "away": {
+    "id": 351,
+    "name": "Nottingham Forest FC",
+    "shortName": "Nottingham",
+    "tla": "NOT"
    },
    "score": null
   },
@@ -1290,29 +1290,6 @@
    "score": null
   },
   {
-   "id": "567379",
-   "start": "2026-12-13T15:30:00Z",
-   "status": "TIMED",
-   "matchday": 14,
-   "competition": {
-    "code": "PPL",
-    "name": "Primeira Liga"
-   },
-   "home": {
-    "id": 583,
-    "name": "Moreirense FC",
-    "shortName": "Moreirense",
-    "tla": "MOR"
-   },
-   "away": {
-    "id": 5531,
-    "name": "FC Famalicão",
-    "shortName": "Famalicão",
-    "tla": "FAM"
-   },
-   "score": null
-  },
-  {
    "id": "567377",
    "start": "2026-12-13T15:30:00Z",
    "status": "TIMED",
@@ -1332,6 +1309,29 @@
     "name": "CD Nacional",
     "shortName": "CD Nacional",
     "tla": "CDN"
+   },
+   "score": null
+  },
+  {
+   "id": "567379",
+   "start": "2026-12-13T15:30:00Z",
+   "status": "TIMED",
+   "matchday": 14,
+   "competition": {
+    "code": "PPL",
+    "name": "Primeira Liga"
+   },
+   "home": {
+    "id": 583,
+    "name": "Moreirense FC",
+    "shortName": "Moreirense",
+    "tla": "MOR"
+   },
+   "away": {
+    "id": 5531,
+    "name": "FC Famalicão",
+    "shortName": "Famalicão",
+    "tla": "FAM"
    },
    "score": null
   },
