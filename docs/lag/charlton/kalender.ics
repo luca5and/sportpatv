@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:562001@patv.se
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;TZID=Europe/Stockholm:20261212T160000
 DTEND;TZID=Europe/Stockholm:20261212T180000
-SUMMARY:Charlton – Swansea (Viaplay)
-DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Melker Widell. h
- ttps://patv.se/match/charlton-swansea-12-dec/
+SUMMARY:Charlton – Swansea 1–1
+DESCRIPTION:Championship. Slutresultat 1–1. Svenskar: Melker Widell. http
+ s://patv.se/match/charlton-swansea-12-dec/
 URL:https://patv.se/match/charlton-swansea-12-dec/
 END:VEVENT
 END:VCALENDAR

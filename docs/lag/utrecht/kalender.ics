@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:558804@patv.se
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;TZID=Europe/Stockholm:20261212T163000
 DTEND;TZID=Europe/Stockholm:20261212T183000
-SUMMARY:Utrecht – Sittard (Viaplay)
-DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Kristoffer Peterso
- n. https://patv.se/match/utrecht-sittard-12-dec/
+SUMMARY:Utrecht – Sittard 1–0
+DESCRIPTION:Eredivisie. Slutresultat 1–0. Svenskar: Kristoffer Peterson. 
+ https://patv.se/match/utrecht-sittard-12-dec/
 URL:https://patv.se/match/utrecht-sittard-12-dec/
 END:VEVENT
 END:VCALENDAR
