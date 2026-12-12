@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T04:12+00:00",
+ "generated": "2026-12-12T06:53+00:00",
  "events": [
   {
    "id": "562003",
@@ -801,12 +801,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
-    "channel": null,
-    "source": null,
-    "note": "TV4 Play visar 3 utvalda matcher per omgång",
-    "label": null
+    "status": "confirmed",
+    "service": "TV4 Play",
+    "channel": "TV4 Sportkanalen",
+    "source": "https://www.tv4play.se/program/5b22fa56a6f5bbdeb713/casa-pia-braga",
+    "note": null
    },
    "teams": [
     {

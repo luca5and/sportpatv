@@ -2,11 +2,11 @@
  "lastmod": {
   "": {
    "date": "2026-12-12",
-   "hash": "6abdd84881de4debf46a72048ba2dde70507843e"
+   "hash": "868546d7e5bae31efb2562b1ebd84a1363192335"
   },
   "helgen/": {
    "date": "2026-12-12",
-   "hash": "3bb272afc502ed7f09b2d93fdddd2fa2e172b24c"
+   "hash": "d3b213537961856ad51bde4809fce51c0709a61a"
   },
   "lag/1-fc-koln/": {
    "date": "2026-11-21",
@@ -325,8 +325,8 @@
    "hash": "dfd8911d6d254795cbe5d21eaa6f66921a79d2ce"
   },
   "lag/gil-vicente/": {
-   "date": "2026-12-07",
-   "hash": "38bafeeebf494de4e9865ebd7b5cb4a9f13b934c"
+   "date": "2026-12-12",
+   "hash": "feb435b12684b373c95e46f97880df1711057548"
   },
   "lag/go-ahead/": {
    "date": "2026-12-07",
@@ -661,8 +661,8 @@
    "hash": "37af2c5049b6cc7c88790c9e4813d2a267156689"
   },
   "lag/sporting-cp/": {
-   "date": "2026-12-06",
-   "hash": "8e9e606f68701ff674bda132ee207fabcef264cf"
+   "date": "2026-12-12",
+   "hash": "99cf74cdb51b2b35b411d9493dd71676c414d510"
   },
   "lag/st-louis-blues/": {
    "date": "2026-12-11",
@@ -849,8 +849,8 @@
    "hash": "ed304c9f8f2eb94047e85bf703328acec70a329d"
   },
   "liga/primeira-liga/": {
-   "date": "2026-12-10",
-   "hash": "1f48b0c817be47d344d3359a569e3168eb25200f"
+   "date": "2026-12-12",
+   "hash": "f52bc108dd5383431a59777f4492fcec246b5ed0"
   },
   "liga/serie-a/": {
    "date": "2026-12-12",
@@ -1437,8 +1437,8 @@
    "hash": "77b13a72b5dd7dcaf66d2a3a358e591baea7f987"
   },
   "match/gil-vicente-sporting-cp-12-dec/": {
-   "date": "2026-12-06",
-   "hash": "c80027126e710c0006b19f6d4178bbc0137e0608"
+   "date": "2026-12-12",
+   "hash": "bd986a610bb47d0d0103316c0d13112a4761d754"
   },
   "match/go-ahead-sittard-22-nov/": {
    "date": "2026-11-23",
@@ -2517,8 +2517,8 @@
    "hash": "b26d463f7dbe0a749e35b6273969e52326fb493c"
   },
   "spelare/andre-picornell/": {
-   "date": "2026-12-07",
-   "hash": "1944d2ad1fb0b55b3888e89f5fdfb37f460b9c19"
+   "date": "2026-12-12",
+   "hash": "e34e44103005356f2bf0d8c1484d83a43fc83933"
   },
   "spelare/andreas-englund/": {
    "date": "2026-12-12",
@@ -11371,12 +11371,11 @@
    ],
    "title": "Gil Vicente – Sporting CP",
    "tv": {
-    "channel": null,
-    "label": null,
-    "note": "TV4 Play visar 3 utvalda matcher per omgång",
-    "service": null,
-    "source": null,
-    "status": "unknown"
+    "channel": "TV4 Sportkanalen",
+    "note": null,
+    "service": "TV4 Play",
+    "source": "https://www.tv4play.se/program/5b22fa56a6f5bbdeb713/casa-pia-braga",
+    "status": "confirmed"
    }
   },
   "go-ahead-sittard-22-nov": {
