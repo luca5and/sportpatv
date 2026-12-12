@@ -162,4 +162,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  -sharks-16-dec/
 URL:https://patv.se/match/vegas-golden-knights-san-jose-sharks-16-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020566@patv.se
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T040000
+DTEND;TZID=Europe/Stockholm:20261219T070000
+SUMMARY:Vegas Golden Knights – New York Islanders (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Rasmus Andersson\, Victor Olofsson\, William Karlsson\, Emil Heineman
+ \, Pierre Engvall\, Simon Holmström\, Victor Eklund. https://patv.se/matc
+ h/vegas-golden-knights-new-york-islanders-18-dec/
+URL:https://patv.se/match/vegas-golden-knights-new-york-islanders-18-dec/
+END:VEVENT
 END:VCALENDAR

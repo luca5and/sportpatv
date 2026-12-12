@@ -81,4 +81,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  nder. https://patv.se/match/anaheim-ducks-vancouver-canucks-16-dec/
 URL:https://patv.se/match/anaheim-ducks-vancouver-canucks-16-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020564@patv.se
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T020000
+DTEND;TZID=Europe/Stockholm:20261219T050000
+SUMMARY:Minnesota Wild – Anaheim Ducks (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Filip Gustavsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin
+ \, Anton Wahlberg\, Leo Carlsson. https://patv.se/match/minnesota-wild-ana
+ heim-ducks-18-dec/
+URL:https://patv.se/match/minnesota-wild-anaheim-ducks-18-dec/
+END:VEVENT
 END:VCALENDAR

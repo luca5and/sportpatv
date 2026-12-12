@@ -162,4 +162,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
   Larsson. https://patv.se/match/nashville-predators-seattle-kraken-15-dec/
 URL:https://patv.se/match/nashville-predators-seattle-kraken-15-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020561@patv.se
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T010000
+DTEND;TZID=Europe/Stockholm:20261219T040000
+SUMMARY:New York Rangers – Nashville Predators (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Blidh\, Marcus Pettersson\, Mika Zibanejad\, Adam Edström\, Ad
+ am Wilsby\, Filip Forsberg\, Nils Höglander. https://patv.se/match/new-yo
+ rk-rangers-nashville-predators-18-dec/
+URL:https://patv.se/match/new-york-rangers-nashville-predators-18-dec/
+END:VEVENT
 END:VCALENDAR

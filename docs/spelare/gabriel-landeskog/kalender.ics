@@ -167,4 +167,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ers-16-dec/
 URL:https://patv.se/match/colorado-avalanche-new-york-islanders-16-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020565@patv.se
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T030000
+DTEND;TZID=Europe/Stockholm:20261219T060000
+SUMMARY:Colorado Avalanche – Carolina Hurricanes (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Gabriel Landeskog. https://patv.se/match/colorado-avalanche-carolina-
+ hurricanes-18-dec/
+URL:https://patv.se/match/colorado-avalanche-carolina-hurricanes-18-dec/
+END:VEVENT
 END:VCALENDAR

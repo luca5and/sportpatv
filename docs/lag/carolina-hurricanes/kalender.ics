@@ -124,13 +124,14 @@ URL:https://patv.se/match/carolina-hurricanes-new-york-rangers-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020512@patv.se
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;TZID=Europe/Stockholm:20261212T010000
 DTEND;TZID=Europe/Stockholm:20261212T040000
-SUMMARY:Carolina Hurricanes – New York Islanders (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund. ht
- tps://patv.se/match/carolina-hurricanes-new-york-islanders-11-dec/
+SUMMARY:Carolina Hurricanes – New York Islanders 3–2 efter förlängnin
+ g
+DESCRIPTION:NHL. Slutresultat 3–2 efter förlängning. Svenskar: Emil Hei
+ neman\, Pierre Engvall\, Simon Holmstrom\, Victor Eklund. https://patv.se/
+ match/carolina-hurricanes-new-york-islanders-11-dec/
 URL:https://patv.se/match/carolina-hurricanes-new-york-islanders-11-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -166,5 +167,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Kevin Stenlund. https://patv.se/match/utah-mammoth-carolina-hurricane
  s-17-dec/
 URL:https://patv.se/match/utah-mammoth-carolina-hurricanes-17-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020565@patv.se
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T030000
+DTEND;TZID=Europe/Stockholm:20261219T060000
+SUMMARY:Colorado Avalanche – Carolina Hurricanes (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Gabriel Landeskog. https://patv.se/match/colorado-avalanche-carolina-
+ hurricanes-18-dec/
+URL:https://patv.se/match/colorado-avalanche-carolina-hurricanes-18-dec/
 END:VEVENT
 END:VCALENDAR

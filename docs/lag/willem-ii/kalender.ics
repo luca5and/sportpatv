@@ -65,4 +65,14 @@ DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Armin Ćulum. http
  s://patv.se/match/willem-ii-den-haag-13-dec/
 URL:https://patv.se/match/willem-ii-den-haag-13-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558794@patv.se
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Stockholm:20261218T200000
+DTEND;TZID=Europe/Stockholm:20261218T220000
+SUMMARY:Telstar – Willem II (Viaplay)
+DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Armin Ćulum. http
+ s://patv.se/match/telstar-willem-ii-18-dec/
+URL:https://patv.se/match/telstar-willem-ii-18-dec/
+END:VEVENT
 END:VCALENDAR

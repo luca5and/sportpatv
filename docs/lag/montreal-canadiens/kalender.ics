@@ -181,4 +181,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  -14-dec/
 URL:https://patv.se/match/montreal-canadiens-edmonton-oilers-14-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020559@patv.se
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T013000
+DTEND;TZID=Europe/Stockholm:20261219T043000
+SUMMARY:Buffalo Sabres – Montréal Canadiens (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Noah Östlund\, Rasmus Dahlin\, Adam Engström\, Oliver Kapanen. http
+ s://patv.se/match/buffalo-sabres-montreal-canadiens-18-dec/
+URL:https://patv.se/match/buffalo-sabres-montreal-canadiens-18-dec/
+END:VEVENT
 END:VCALENDAR

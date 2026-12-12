@@ -135,15 +135,14 @@ URL:https://patv.se/match/new-jersey-devils-detroit-red-wings-9-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020510@patv.se
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;TZID=Europe/Stockholm:20261212T010000
 DTEND;TZID=Europe/Stockholm:20261212T040000
-SUMMARY:Detroit Red Wings – New York Rangers (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Albert Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\
- , Viktor Arvidsson\, William Wallinder\, Anton Blidh\, Marcus Pettersson\,
-  Mika Zibanejad. https://patv.se/match/detroit-red-wings-new-york-rangers-
- 11-dec/
+SUMMARY:Detroit Red Wings – New York Rangers 4–5 efter förlängning
+DESCRIPTION:NHL. Slutresultat 4–5 efter förlängning. Svenskar: Albert J
+ ohansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\, Viktor Arvi
+ dsson\, William Wallinder\, Anton Blidh\, Marcus Pettersson\, Mika Zibanej
+ ad. https://patv.se/match/detroit-red-wings-new-york-rangers-11-dec/
 URL:https://patv.se/match/detroit-red-wings-new-york-rangers-11-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -182,5 +181,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  n\, Lucas Raymond\, Simon Edvinsson\, Viktor Arvidsson\, William Wallinder
  . https://patv.se/match/washington-capitals-detroit-red-wings-17-dec/
 URL:https://patv.se/match/washington-capitals-detroit-red-wings-17-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020562@patv.se
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T010000
+DTEND;TZID=Europe/Stockholm:20261219T040000
+SUMMARY:Philadelphia Flyers – Detroit Red Wings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Albert Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\
+ , Viktor Arvidsson\, William Wallinder. https://patv.se/match/philadelphia
+ -flyers-detroit-red-wings-18-dec/
+URL:https://patv.se/match/philadelphia-flyers-detroit-red-wings-18-dec/
 END:VEVENT
 END:VCALENDAR

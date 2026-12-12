@@ -125,13 +125,12 @@ URL:https://patv.se/match/winnipeg-jets-philadelphia-flyers-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020511@patv.se
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261212T000000Z
 DTSTART;TZID=Europe/Stockholm:20261212T010000
 DTEND;TZID=Europe/Stockholm:20261212T040000
-SUMMARY:Philadelphia Flyers – Calgary Flames (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Andreas Englund\, Mikael Backlund. https://patv.se/match/philadelphia
- -flyers-calgary-flames-11-dec/
+SUMMARY:Philadelphia Flyers – Calgary Flames 4–0
+DESCRIPTION:NHL. Slutresultat 4–0. Svenskar: Andreas Englund\, Mikael Bac
+ klund. https://patv.se/match/philadelphia-flyers-calgary-flames-11-dec/
 URL:https://patv.se/match/philadelphia-flyers-calgary-flames-11-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -155,5 +154,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Anton Blidh\, Marcus Pettersson\, Mika Zibanejad. https://patv.se/mat
  ch/philadelphia-flyers-new-york-rangers-16-dec/
 URL:https://patv.se/match/philadelphia-flyers-new-york-rangers-16-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020562@patv.se
+DTSTAMP:20261212T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T010000
+DTEND;TZID=Europe/Stockholm:20261219T040000
+SUMMARY:Philadelphia Flyers – Detroit Red Wings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Albert Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\
+ , Viktor Arvidsson\, William Wallinder. https://patv.se/match/philadelphia
+ -flyers-detroit-red-wings-18-dec/
+URL:https://patv.se/match/philadelphia-flyers-detroit-red-wings-18-dec/
 END:VEVENT
 END:VCALENDAR
