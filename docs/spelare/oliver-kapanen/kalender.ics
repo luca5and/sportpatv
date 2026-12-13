@@ -191,4 +191,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  s://patv.se/match/buffalo-sabres-montreal-canadiens-18-dec/
 URL:https://patv.se/match/buffalo-sabres-montreal-canadiens-18-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020573@patv.se
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Stockholm:20261220T010000
+DTEND;TZID=Europe/Stockholm:20261220T040000
+SUMMARY:Minnesota Wild – Montréal Canadiens (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Filip Gustavsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin
+ \, Adam Engström\, Oliver Kapanen. https://patv.se/match/minnesota-wild-m
+ ontreal-canadiens-19-dec/
+URL:https://patv.se/match/minnesota-wild-montreal-canadiens-19-dec/
+END:VEVENT
 END:VCALENDAR

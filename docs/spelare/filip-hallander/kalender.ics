@@ -149,14 +149,14 @@ URL:https://patv.se/match/buffalo-sabres-edmonton-oilers-10-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020520@patv.se
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261213T000000Z
 DTSTART;TZID=Europe/Stockholm:20261213T010000
 DTEND;TZID=Europe/Stockholm:20261213T040000
-SUMMARY:Ottawa Senators – Edmonton Oilers (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: André Burakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel Ersson
- \, William Eklund\, Filip Hållander\, Mattias Ekholm\, Mattias Janmark. h
- ttps://patv.se/match/ottawa-senators-edmonton-oilers-12-dec/
+SUMMARY:Ottawa Senators – Edmonton Oilers 0–1 efter förlängning
+DESCRIPTION:NHL. Slutresultat 0–1 efter förlängning. Svenskar: Andre Bu
+ rakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel Ersson\, William Ekl
+ und\, Filip Hallander\, Mattias Ekholm\, Mattias Janmark. https://patv.se/
+ match/ottawa-senators-edmonton-oilers-12-dec/
 URL:https://patv.se/match/ottawa-senators-edmonton-oilers-12-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -181,5 +181,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Filip Hållander\, Mattias Ekholm\, Mattias Janmark\, Nils Lundkvist\
  , Oskar Bäck. https://patv.se/match/edmonton-oilers-dallas-stars-17-dec/
 URL:https://patv.se/match/edmonton-oilers-dallas-stars-17-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020569@patv.se
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T213000
+DTEND;TZID=Europe/Stockholm:20261220T003000
+SUMMARY:Edmonton Oilers – Utah Mammoth (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Filip Hållander\, Mattias Ekholm\, Mattias Janmark\, Kevin Stenlund.
+  https://patv.se/match/edmonton-oilers-utah-mammoth-19-dec/
+URL:https://patv.se/match/edmonton-oilers-utah-mammoth-19-dec/
 END:VEVENT
 END:VCALENDAR

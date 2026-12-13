@@ -84,4 +84,15 @@ DESCRIPTION:Championship. Slutresultat 1–0. Svenskar: Svante Ingelsson\,
  Viktor Johansson. https://patv.se/match/stoke-west-brom-12-dec/
 URL:https://patv.se/match/stoke-west-brom-12-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:562017@patv.se
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T160000
+DTEND;TZID=Europe/Stockholm:20261219T180000
+SUMMARY:Burnley – Stoke (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Hjalmar Ekdal\, 
+ Svante Ingelsson\, Viktor Johansson. https://patv.se/match/burnley-stoke-1
+ 9-dec/
+URL:https://patv.se/match/burnley-stoke-19-dec/
+END:VEVENT
 END:VCALENDAR

@@ -64,4 +64,14 @@ DESCRIPTION:Bundesliga. Slutresultat 2–2. Svenskar: Hugo Bolin\, Isac Lid
  berg\, Love Arrhov. https://patv.se/match/m-gladbach-frankfurt-12-dec/
 URL:https://patv.se/match/m-gladbach-frankfurt-12-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:565896@patv.se
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T153000
+DTEND;TZID=Europe/Stockholm:20261219T173000
+SUMMARY:Leverkusen – Frankfurt (Viaplay)
+DESCRIPTION:Bundesliga. TV i Sverige: Viaplay. Svenskar: Love Arrhov. https
+ ://patv.se/match/leverkusen-frankfurt-19-dec/
+URL:https://patv.se/match/leverkusen-frankfurt-19-dec/
+END:VEVENT
 END:VCALENDAR

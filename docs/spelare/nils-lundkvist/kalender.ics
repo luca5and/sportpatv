@@ -155,4 +155,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  , Oskar Bäck. https://patv.se/match/edmonton-oilers-dallas-stars-17-dec/
 URL:https://patv.se/match/edmonton-oilers-dallas-stars-17-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020574@patv.se
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Stockholm:20261220T010000
+DTEND;TZID=Europe/Stockholm:20261220T040000
+SUMMARY:Winnipeg Jets – Dallas Stars (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Salomonsson\, Isak Rosén\, Viggo Björck\, Nils Lundkvist\, Os
+ kar Bäck. https://patv.se/match/winnipeg-jets-dallas-stars-19-dec/
+URL:https://patv.se/match/winnipeg-jets-dallas-stars-19-dec/
+END:VEVENT
 END:VCALENDAR

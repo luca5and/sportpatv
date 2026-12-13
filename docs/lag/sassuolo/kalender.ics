@@ -24,4 +24,14 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:558480@patv.se
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T150000
+DTEND;TZID=Europe/Stockholm:20261219T170000
+SUMMARY:Sassuolo – Parma (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Pontus Almqvist. htt
+ ps://patv.se/match/sassuolo-parma-19-dec/
+URL:https://patv.se/match/sassuolo-parma-19-dec/
+END:VEVENT
 END:VCALENDAR

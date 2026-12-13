@@ -44,4 +44,14 @@ DESCRIPTION:Championship. Slutresultat 3–0. Svenskar: Melker Widell. http
  s://patv.se/match/swansea-cardiff-29-nov/
 URL:https://patv.se/match/swansea-cardiff-29-nov/
 END:VEVENT
+BEGIN:VEVENT
+UID:562014@patv.se
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T133000
+DTEND;TZID=Europe/Stockholm:20261219T153000
+SUMMARY:Bristol City – Cardiff (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Noah Eile. https
+ ://patv.se/match/bristol-city-cardiff-19-dec/
+URL:https://patv.se/match/bristol-city-cardiff-19-dec/
+END:VEVENT
 END:VCALENDAR

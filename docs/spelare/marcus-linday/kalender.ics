@@ -65,4 +65,14 @@ DESCRIPTION:Eredivisie. Slutresultat 3–0. Svenskar: Marcus Linday\, Victo
  r Edvardsen. https://patv.se/match/heerenveen-go-ahead-12-dec/
 URL:https://patv.se/match/heerenveen-go-ahead-12-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558799@patv.se
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T210000
+DTEND;TZID=Europe/Stockholm:20261219T230000
+SUMMARY:Utrecht – Heerenveen (Viaplay)
+DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Marcus Linday. htt
+ ps://patv.se/match/utrecht-heerenveen-19-dec/
+URL:https://patv.se/match/utrecht-heerenveen-19-dec/
+END:VEVENT
 END:VCALENDAR

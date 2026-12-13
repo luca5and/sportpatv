@@ -34,4 +34,14 @@ DESCRIPTION:La Liga. Slutresultat 6–1. Svenskar: Jens Cajuste. https://pa
  tv.se/match/sevilla-fc-malaga-7-dec/
 URL:https://patv.se/match/sevilla-fc-malaga-7-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:564797@patv.se
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T140000
+DTEND;TZID=Europe/Stockholm:20261219T160000
+SUMMARY:Sevilla FC – Santander (Disney+)
+DESCRIPTION:La Liga. TV i Sverige: Disney+. Svenskar: Simon Eriksson. https
+ ://patv.se/match/sevilla-fc-santander-19-dec/
+URL:https://patv.se/match/sevilla-fc-santander-19-dec/
+END:VEVENT
 END:VCALENDAR

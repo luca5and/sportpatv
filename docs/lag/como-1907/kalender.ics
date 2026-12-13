@@ -84,4 +84,14 @@ DESCRIPTION:Serie A. Slutresultat 2–1. Svenskar: Adrian Lahdo\, Emil Holm
  . https://patv.se/match/como-1907-bologna-12-dec/
 URL:https://patv.se/match/como-1907-bologna-12-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558479@patv.se
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T180000
+DTEND;TZID=Europe/Stockholm:20261219T200000
+SUMMARY:Milan – Como 1907 (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Adrian Lahdo. https:
+ //patv.se/match/milan-como-1907-19-dec/
+URL:https://patv.se/match/milan-como-1907-19-dec/
+END:VEVENT
 END:VCALENDAR

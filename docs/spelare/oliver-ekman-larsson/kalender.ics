@@ -174,4 +174,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  er. https://patv.se/match/new-jersey-devils-toronto-maple-leafs-17-dec/
 URL:https://patv.se/match/new-jersey-devils-toronto-maple-leafs-17-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020570@patv.se
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Stockholm:20261220T010000
+DTEND;TZID=Europe/Stockholm:20261220T040000
+SUMMARY:Toronto Maple Leafs – Tampa Bay Lightning (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Oliver Ekman Larsson\, William Nylander\, Dennis Hildeby\, Pontus Hol
+ mberg\, Victor Hedman. https://patv.se/match/toronto-maple-leafs-tampa-bay
+ -lightning-19-dec/
+URL:https://patv.se/match/toronto-maple-leafs-tampa-bay-lightning-19-dec/
+END:VEVENT
 END:VCALENDAR

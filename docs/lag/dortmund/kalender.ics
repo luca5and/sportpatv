@@ -84,4 +84,14 @@ DESCRIPTION:Bundesliga. Slutresultat 4–2. Svenskar: Daniel Svensson. http
  s://patv.se/match/dortmund-augsburg-12-dec/
 URL:https://patv.se/match/dortmund-augsburg-12-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:565898@patv.se
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T183000
+DTEND;TZID=Europe/Stockholm:20261219T203000
+SUMMARY:RB Leipzig – Dortmund (Viaplay)
+DESCRIPTION:Bundesliga. TV i Sverige: Viaplay. Svenskar: Daniel Svensson. h
+ ttps://patv.se/match/rb-leipzig-dortmund-19-dec/
+URL:https://patv.se/match/rb-leipzig-dortmund-19-dec/
+END:VEVENT
 END:VCALENDAR
