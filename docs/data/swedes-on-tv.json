@@ -1,189 +1,6 @@
 {
- "generated": "2026-12-13T03:05+00:00",
+ "generated": "2026-12-13T17:45+00:00",
  "events": [
-  {
-   "id": "558803",
-   "sport": "Fotboll",
-   "competition": "Eredivisie",
-   "start": "2026-12-13T13:30:00Z",
-   "title": "Groningen – Feyenoord",
-   "swedes": [
-    {
-     "name": "Alvin Nordin",
-     "team": "Groningen",
-     "url": "https://sv.wikipedia.org/wiki/Alvin_Nordin",
-     "page": "spelare/alvin-nordin/"
-    },
-    {
-     "name": "Elvis van der Laan",
-     "team": "Groningen",
-     "url": "https://sv.wikipedia.org/wiki/Elvis_van_der_Laan",
-     "page": "spelare/elvis-van-der-laan/"
-    },
-    {
-     "name": "Jacob Ondrejka",
-     "team": "Groningen",
-     "url": "https://sv.wikipedia.org/wiki/Jacob_Ondrejka",
-     "page": "spelare/jacob-ondrejka/"
-    },
-    {
-     "name": "Malcolm Jeng",
-     "team": "Groningen",
-     "url": "https://sv.wikipedia.org/wiki/Malcolm_Jeng",
-     "page": "spelare/malcolm-jeng/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://cybernews.com/stream-online/how-to-watch-dutch-eredivisie-2026-27/",
-    "note": "Alla matcher i turneringen sänds här"
-   },
-   "teams": [
-    {
-     "name": "Groningen",
-     "page": "lag/groningen/"
-    },
-    {
-     "name": "Feyenoord",
-     "page": "lag/feyenoord/"
-    }
-   ],
-   "page": "match/groningen-feyenoord-13-dec/"
-  },
-  {
-   "id": "558806",
-   "sport": "Fotboll",
-   "competition": "Eredivisie",
-   "start": "2026-12-13T13:30:00Z",
-   "title": "Willem II – Den Haag",
-   "swedes": [
-    {
-     "name": "Armin Ćulum",
-     "team": "Willem II",
-     "url": "https://en.wikipedia.org/wiki/Armin_%C4%86ulum",
-     "page": "spelare/armin-culum/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://cybernews.com/stream-online/how-to-watch-dutch-eredivisie-2026-27/",
-    "note": "Alla matcher i turneringen sänds här"
-   },
-   "teams": [
-    {
-     "name": "Willem II",
-     "page": "lag/willem-ii/"
-    },
-    {
-     "name": "Den Haag",
-     "page": "lag/den-haag/"
-    }
-   ],
-   "page": "match/willem-ii-den-haag-13-dec/"
-  },
-  {
-   "id": "560688",
-   "sport": "Fotboll",
-   "competition": "Premier League",
-   "start": "2026-12-13T14:00:00Z",
-   "title": "Arsenal – Bournemouth",
-   "swedes": [
-    {
-     "name": "Viktor Gyökeres",
-     "team": "Arsenal",
-     "url": "https://sv.wikipedia.org/wiki/Viktor_Gy%C3%B6keres",
-     "page": "spelare/viktor-gyokeres/"
-    }
-   ],
-   "tv": {
-    "status": "likely",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://hurbra.se/premier-league-prime-video-2026-2027/",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Arsenal",
-     "page": "lag/arsenal/"
-    },
-    {
-     "name": "Bournemouth",
-     "page": "lag/bournemouth/"
-    }
-   ],
-   "page": "match/arsenal-bournemouth-13-dec/"
-  },
-  {
-   "id": "560685",
-   "sport": "Fotboll",
-   "competition": "Premier League",
-   "start": "2026-12-13T14:00:00Z",
-   "title": "Brighton Hove – Everton",
-   "swedes": [
-    {
-     "name": "Yasin Ayari",
-     "team": "Brighton Hove",
-     "url": "https://sv.wikipedia.org/wiki/Yasin_Ayari",
-     "page": "spelare/yasin-ayari/"
-    }
-   ],
-   "tv": {
-    "status": "likely",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://hurbra.se/premier-league-prime-video-2026-2027/",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Brighton Hove",
-     "page": "lag/brighton-hove/"
-    },
-    {
-     "name": "Everton",
-     "page": "lag/everton/"
-    }
-   ],
-   "page": "match/brighton-hove-everton-13-dec/"
-  },
-  {
-   "id": "560682",
-   "sport": "Fotboll",
-   "competition": "Premier League",
-   "start": "2026-12-13T14:00:00Z",
-   "title": "Sunderland – Nottingham",
-   "swedes": [
-    {
-     "name": "Melker Ellborg",
-     "team": "Sunderland",
-     "url": "https://sv.wikipedia.org/wiki/Melker_Ellborg",
-     "page": "spelare/melker-ellborg/"
-    }
-   ],
-   "tv": {
-    "status": "likely",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://hurbra.se/premier-league-prime-video-2026-2027/",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Sunderland",
-     "page": "lag/sunderland/"
-    },
-    {
-     "name": "Nottingham",
-     "page": "lag/nottingham/"
-    }
-   ],
-   "page": "match/sunderland-nottingham-13-dec/"
-  },
   {
    "id": "560687",
    "sport": "Fotboll",
@@ -770,6 +587,12 @@
    "start": "2026-12-15T00:00:00Z",
    "title": "Philadelphia Flyers – Florida Panthers",
    "swedes": [
+    {
+     "name": "Erik Portillo",
+     "team": "Flyers",
+     "url": null,
+     "page": "spelare/erik-portillo/"
+    },
     {
      "name": "Gustav Forsling",
      "team": "Panthers",
@@ -1635,6 +1458,12 @@
    "title": "Philadelphia Flyers – New York Rangers",
    "swedes": [
     {
+     "name": "Erik Portillo",
+     "team": "Flyers",
+     "url": null,
+     "page": "spelare/erik-portillo/"
+    },
+    {
      "name": "Anton Blidh",
      "team": "Rangers",
      "url": "https://sv.wikipedia.org/wiki/Anton_Blidh",
@@ -2491,6 +2320,12 @@
    "start": "2026-12-19T00:00:00Z",
    "title": "Philadelphia Flyers – Detroit Red Wings",
    "swedes": [
+    {
+     "name": "Erik Portillo",
+     "team": "Flyers",
+     "url": null,
+     "page": "spelare/erik-portillo/"
+    },
     {
      "name": "Albert Johansson",
      "team": "Red Wings",
@@ -4004,6 +3839,60 @@
  ],
  "results": [
   {
+   "id": "559602",
+   "sport": "Fotboll",
+   "competition": "Ligue 1",
+   "start": "2026-12-11T19:45:00Z",
+   "title": "Auxerre – Toulouse",
+   "score": "1–1",
+   "swedes": [
+    {
+     "name": "Sion Oppong",
+     "team": "Toulouse",
+     "url": "https://sv.wikipedia.org/wiki/Sion_Oppong",
+     "page": "spelare/sion-oppong/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Auxerre",
+     "page": "lag/auxerre/"
+    },
+    {
+     "name": "Toulouse",
+     "page": "lag/toulouse/"
+    }
+   ],
+   "page": "match/auxerre-toulouse-11-dec/"
+  },
+  {
+   "id": "558491",
+   "sport": "Fotboll",
+   "competition": "Serie A",
+   "start": "2026-12-11T19:45:00Z",
+   "title": "Udinese – Frosinone",
+   "score": "2–3",
+   "swedes": [
+    {
+     "name": "Jesper Karlström",
+     "team": "Udinese",
+     "url": "https://sv.wikipedia.org/wiki/Jesper_Karlstr%C3%B6m",
+     "page": "spelare/jesper-karlstrom/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Udinese",
+     "page": "lag/udinese/"
+    },
+    {
+     "name": "Frosinone",
+     "page": "lag/frosinone/"
+    }
+   ],
+   "page": "match/udinese-frosinone-11-dec/"
+  },
+  {
    "id": "nhl-2026020512",
    "sport": "Ishockey",
    "competition": "NHL",
@@ -4249,6 +4138,15 @@
    "score": "4–0",
    "swedes": [
     {
+     "name": "Erik Portillo",
+     "team": "Flyers",
+     "url": null,
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/erik-portillo/"
+    },
+    {
      "name": "Andreas Englund",
      "team": "Flames",
      "url": "https://sv.wikipedia.org/wiki/Andreas_Englund",
@@ -4391,6 +4289,426 @@
    "page": "match/san-jose-sharks-los-angeles-kings-11-dec/"
   },
   {
+   "id": "562003",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2026-12-12T12:30:00Z",
+   "title": "Preston NE – Middlesbrough",
+   "score": "1–3",
+   "swedes": [
+    {
+     "name": "Jusef Erabi",
+     "team": "Preston NE",
+     "url": "https://sv.wikipedia.org/wiki/Jusef_Erabi",
+     "page": "spelare/jusef-erabi/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Preston NE",
+     "page": "lag/preston-ne/"
+    },
+    {
+     "name": "Middlesbrough",
+     "page": "lag/middlesbrough/"
+    }
+   ],
+   "page": "match/preston-ne-middlesbrough-12-dec/"
+  },
+  {
+   "id": "562005",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2026-12-12T12:30:00Z",
+   "title": "Stoke – West Brom",
+   "score": "1–0",
+   "swedes": [
+    {
+     "name": "Svante Ingelsson",
+     "team": "Stoke",
+     "url": "https://sv.wikipedia.org/wiki/Svante_Ingelsson",
+     "page": "spelare/svante-ingelsson/"
+    },
+    {
+     "name": "Viktor Johansson",
+     "team": "Stoke",
+     "url": "https://sv.wikipedia.org/wiki/Viktor_Johansson_(fotbollsspelare)",
+     "page": "spelare/viktor-johansson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Stoke",
+     "page": "lag/stoke/"
+    },
+    {
+     "name": "West Brom",
+     "page": "lag/west-brom/"
+    }
+   ],
+   "page": "match/stoke-west-brom-12-dec/"
+  },
+  {
+   "id": "565887",
+   "sport": "Fotboll",
+   "competition": "Bundesliga",
+   "start": "2026-12-12T14:30:00Z",
+   "title": "Dortmund – Augsburg",
+   "score": "4–2",
+   "swedes": [
+    {
+     "name": "Daniel Svensson",
+     "team": "Dortmund",
+     "url": "https://sv.wikipedia.org/wiki/Daniel_Svensson_(fotbollsspelare_f%C3%B6dd_2002)",
+     "page": "spelare/daniel-svensson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Dortmund",
+     "page": "lag/dortmund/"
+    },
+    {
+     "name": "Augsburg",
+     "page": "lag/augsburg/"
+    }
+   ],
+   "page": "match/dortmund-augsburg-12-dec/"
+  },
+  {
+   "id": "562008",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2026-12-12T15:00:00Z",
+   "title": "Blackburn – Derby County",
+   "score": "0–1",
+   "swedes": [
+    {
+     "name": "Jacob Widell Zetterström",
+     "team": "Derby County",
+     "url": "https://sv.wikipedia.org/wiki/Jacob_Widell_Zetterstr%C3%B6m",
+     "page": "spelare/jacob-widell-zetterstrom/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Blackburn",
+     "page": "lag/blackburn/"
+    },
+    {
+     "name": "Derby County",
+     "page": "lag/derby-county/"
+    }
+   ],
+   "page": "match/blackburn-derby-county-12-dec/"
+  },
+  {
+   "id": "562001",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2026-12-12T15:00:00Z",
+   "title": "Charlton – Swansea",
+   "score": "1–1",
+   "swedes": [
+    {
+     "name": "Melker Widell",
+     "team": "Swansea",
+     "url": "https://sv.wikipedia.org/wiki/Melker_Widell",
+     "page": "spelare/melker-widell/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Charlton",
+     "page": "lag/charlton/"
+    },
+    {
+     "name": "Swansea",
+     "page": "lag/swansea/"
+    }
+   ],
+   "page": "match/charlton-swansea-12-dec/"
+  },
+  {
+   "id": "560691",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-12T15:00:00Z",
+   "title": "Fulham – Brentford",
+   "score": "0–2",
+   "swedes": [
+    {
+     "name": "Hugo Larsson",
+     "team": "Fulham",
+     "url": "https://sv.wikipedia.org/wiki/Hugo_Larsson_(fotbollsspelare)",
+     "page": "spelare/hugo-larsson/"
+    },
+    {
+     "name": "Jonah Kusi-Asare",
+     "team": "Fulham",
+     "url": "https://sv.wikipedia.org/wiki/Jonah_Kusi-Asare",
+     "page": "spelare/jonah-kusi-asare/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Fulham",
+     "page": "lag/fulham/"
+    },
+    {
+     "name": "Brentford",
+     "page": "lag/brentford/"
+    }
+   ],
+   "page": "match/fulham-brentford-12-dec/"
+  },
+  {
+   "id": "560686",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-12T15:00:00Z",
+   "title": "Ipswich Town – Newcastle",
+   "score": "0–3",
+   "swedes": [
+    {
+     "name": "Anthony Elanga",
+     "team": "Newcastle",
+     "url": "https://sv.wikipedia.org/wiki/Anthony_Elanga",
+     "page": "spelare/anthony-elanga/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Ipswich Town",
+     "page": "lag/ipswich-town/"
+    },
+    {
+     "name": "Newcastle",
+     "page": "lag/newcastle/"
+    }
+   ],
+   "page": "match/ipswich-town-newcastle-12-dec/"
+  },
+  {
+   "id": "560690",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-12T15:00:00Z",
+   "title": "Liverpool – Leeds United",
+   "score": "0–0",
+   "swedes": [
+    {
+     "name": "Alexander Isak",
+     "team": "Liverpool",
+     "url": "https://sv.wikipedia.org/wiki/Alexander_Isak",
+     "page": "spelare/alexander-isak/"
+    },
+    {
+     "name": "Gabriel Gudmundsson",
+     "team": "Leeds United",
+     "url": "https://sv.wikipedia.org/wiki/Gabriel_Gudmundsson",
+     "page": "spelare/gabriel-gudmundsson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Liverpool",
+     "page": "lag/liverpool/"
+    },
+    {
+     "name": "Leeds United",
+     "page": "lag/leeds-united/"
+    }
+   ],
+   "page": "match/liverpool-leeds-united-12-dec/"
+  },
+  {
+   "id": "562010",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2026-12-12T15:00:00Z",
+   "title": "Sheffield Utd – Burnley",
+   "score": "3–0",
+   "swedes": [
+    {
+     "name": "Hjalmar Ekdal",
+     "team": "Burnley",
+     "url": "https://sv.wikipedia.org/wiki/Hjalmar_Ekdal",
+     "page": "spelare/hjalmar-ekdal/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Sheffield Utd",
+     "page": "lag/sheffield-utd/"
+    },
+    {
+     "name": "Burnley",
+     "page": "lag/burnley/"
+    }
+   ],
+   "page": "match/sheffield-utd-burnley-12-dec/"
+  },
+  {
+   "id": "562002",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2026-12-12T15:00:00Z",
+   "title": "West Ham – Bristol City",
+   "score": "2–0",
+   "swedes": [
+    {
+     "name": "Noah Eile",
+     "team": "Bristol City",
+     "url": "https://sv.wikipedia.org/wiki/Noah_Eile",
+     "page": "spelare/noah-eile/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "West Ham",
+     "page": "lag/west-ham/"
+    },
+    {
+     "name": "Bristol City",
+     "page": "lag/bristol-city/"
+    }
+   ],
+   "page": "match/west-ham-bristol-city-12-dec/"
+  },
+  {
+   "id": "558804",
+   "sport": "Fotboll",
+   "competition": "Eredivisie",
+   "start": "2026-12-12T15:30:00Z",
+   "title": "Utrecht – Sittard",
+   "score": "1–0",
+   "swedes": [
+    {
+     "name": "Kristoffer Peterson",
+     "team": "Sittard",
+     "url": "https://sv.wikipedia.org/wiki/Kristoffer_Peterson",
+     "page": "spelare/kristoffer-peterson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Utrecht",
+     "page": "lag/utrecht/"
+    },
+    {
+     "name": "Sittard",
+     "page": "lag/sittard/"
+    }
+   ],
+   "page": "match/utrecht-sittard-12-dec/"
+  },
+  {
+   "id": "565892",
+   "sport": "Fotboll",
+   "competition": "Bundesliga",
+   "start": "2026-12-12T17:30:00Z",
+   "title": "M'gladbach – Frankfurt",
+   "score": "2–2",
+   "swedes": [
+    {
+     "name": "Hugo Bolin",
+     "team": "M'gladbach",
+     "url": "https://sv.wikipedia.org/wiki/Hugo_Bolin",
+     "page": "spelare/hugo-bolin/"
+    },
+    {
+     "name": "Isac Lidberg",
+     "team": "M'gladbach",
+     "url": "https://sv.wikipedia.org/wiki/Isac_Lidberg",
+     "page": "spelare/isac-lidberg/"
+    },
+    {
+     "name": "Love Arrhov",
+     "team": "Frankfurt",
+     "url": "https://sv.wikipedia.org/wiki/Love_Arrhov",
+     "page": "spelare/love-arrhov/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "M'gladbach",
+     "page": "lag/m-gladbach/"
+    },
+    {
+     "name": "Frankfurt",
+     "page": "lag/frankfurt/"
+    }
+   ],
+   "page": "match/m-gladbach-frankfurt-12-dec/"
+  },
+  {
+   "id": "564779",
+   "sport": "Fotboll",
+   "competition": "La Liga",
+   "start": "2026-12-12T17:30:00Z",
+   "title": "Málaga – Barça",
+   "score": "0–6",
+   "swedes": [
+    {
+     "name": "Jens Cajuste",
+     "team": "Málaga",
+     "url": "https://sv.wikipedia.org/wiki/Jens_Cajuste",
+     "page": "spelare/jens-cajuste/"
+    },
+    {
+     "name": "Roony Bardghji",
+     "team": "Barça",
+     "url": "https://sv.wikipedia.org/wiki/Roony_Bardghji",
+     "page": "spelare/roony-bardghji/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Málaga",
+     "page": "lag/malaga/"
+    },
+    {
+     "name": "Barça",
+     "page": "lag/barca/"
+    }
+   ],
+   "page": "match/malaga-barca-12-dec/"
+  },
+  {
+   "id": "558809",
+   "sport": "Fotboll",
+   "competition": "Eredivisie",
+   "start": "2026-12-12T17:45:00Z",
+   "title": "Heerenveen – Go Ahead",
+   "score": "3–0",
+   "swedes": [
+    {
+     "name": "Marcus Linday",
+     "team": "Heerenveen",
+     "url": "https://sv.wikipedia.org/wiki/Marcus_Linday",
+     "page": "spelare/marcus-linday/"
+    },
+    {
+     "name": "Victor Edvardsen",
+     "team": "Go Ahead",
+     "url": "https://sv.wikipedia.org/wiki/Victor_Edvardsen",
+     "page": "spelare/victor-edvardsen/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Heerenveen",
+     "page": "lag/heerenveen/"
+    },
+    {
+     "name": "Go Ahead",
+     "page": "lag/go-ahead/"
+    }
+   ],
+   "page": "match/heerenveen-go-ahead-12-dec/"
+  },
+  {
    "id": "nhl-2026020514",
    "sport": "Ishockey",
    "competition": "NHL",
@@ -4518,6 +4836,186 @@
     }
    ],
    "page": "match/columbus-blue-jackets-montreal-canadiens-12-dec/"
+  },
+  {
+   "id": "559597",
+   "sport": "Fotboll",
+   "competition": "Ligue 1",
+   "start": "2026-12-12T19:45:00Z",
+   "title": "Angers SCO – Strasbourg",
+   "score": "1–0",
+   "swedes": [
+    {
+     "name": "Benjamin Brantlind",
+     "team": "Strasbourg",
+     "url": "https://sv.wikipedia.org/wiki/Benjamin_Brantlind",
+     "page": "spelare/benjamin-brantlind/"
+    },
+    {
+     "name": "Sebastian Nanasi",
+     "team": "Strasbourg",
+     "url": "https://sv.wikipedia.org/wiki/Sebastian_Nanasi",
+     "page": "spelare/sebastian-nanasi/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Angers SCO",
+     "page": "lag/angers-sco/"
+    },
+    {
+     "name": "Strasbourg",
+     "page": "lag/strasbourg/"
+    }
+   ],
+   "page": "match/angers-sco-strasbourg-12-dec/"
+  },
+  {
+   "id": "558490",
+   "sport": "Fotboll",
+   "competition": "Serie A",
+   "start": "2026-12-12T19:45:00Z",
+   "title": "Como 1907 – Bologna",
+   "score": "2–1",
+   "swedes": [
+    {
+     "name": "Adrian Lahdo",
+     "team": "Como 1907",
+     "url": "https://sv.wikipedia.org/wiki/Adrian_Lahdo",
+     "page": "spelare/adrian-lahdo/"
+    },
+    {
+     "name": "Emil Holm",
+     "team": "Bologna",
+     "url": "https://sv.wikipedia.org/wiki/Emil_Holm",
+     "page": "spelare/emil-holm/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Como 1907",
+     "page": "lag/como-1907/"
+    },
+    {
+     "name": "Bologna",
+     "page": "lag/bologna/"
+    }
+   ],
+   "page": "match/como-1907-bologna-12-dec/"
+  },
+  {
+   "id": "559595",
+   "sport": "Fotboll",
+   "competition": "Ligue 1",
+   "start": "2026-12-12T19:45:00Z",
+   "title": "Nice – RC Lens",
+   "score": "1–2",
+   "swedes": [
+    {
+     "name": "Isak Jansson",
+     "team": "Nice",
+     "url": "https://sv.wikipedia.org/wiki/Isak_Jansson_(fotbollsspelare)",
+     "page": "spelare/isak-jansson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Nice",
+     "page": "lag/nice/"
+    },
+    {
+     "name": "RC Lens",
+     "page": "lag/rc-lens/"
+    }
+   ],
+   "page": "match/nice-rc-lens-12-dec/"
+  },
+  {
+   "id": "564785",
+   "sport": "Fotboll",
+   "competition": "La Liga",
+   "start": "2026-12-12T20:00:00Z",
+   "title": "Real Betis – Santander",
+   "score": "1–1",
+   "swedes": [
+    {
+     "name": "Simon Eriksson",
+     "team": "Santander",
+     "url": null,
+     "page": "spelare/simon-eriksson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Real Betis",
+     "page": "lag/real-betis/"
+    },
+    {
+     "name": "Santander",
+     "page": "lag/santander/"
+    }
+   ],
+   "page": "match/real-betis-santander-12-dec/"
+  },
+  {
+   "id": "558802",
+   "sport": "Fotboll",
+   "competition": "Eredivisie",
+   "start": "2026-12-12T20:00:00Z",
+   "title": "Zwolle – Excelsior",
+   "score": "0–2",
+   "swedes": [
+    {
+     "name": "Casper Widell",
+     "team": "Excelsior",
+     "url": "https://sv.wikipedia.org/wiki/Casper_Widell",
+     "page": "spelare/casper-widell/"
+    },
+    {
+     "name": "Yacqub Finey",
+     "team": "Excelsior",
+     "url": null,
+     "page": "spelare/yacqub-finey/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Zwolle",
+     "page": "lag/zwolle/"
+    },
+    {
+     "name": "Excelsior",
+     "page": "lag/excelsior/"
+    }
+   ],
+   "page": "match/zwolle-excelsior-12-dec/"
+  },
+  {
+   "id": "567376",
+   "sport": "Fotboll",
+   "competition": "Primeira Liga",
+   "start": "2026-12-12T20:30:00Z",
+   "title": "Gil Vicente – Sporting CP",
+   "score": "0–4",
+   "swedes": [
+    {
+     "name": "Andre Picornell",
+     "team": "Gil Vicente",
+     "url": "https://sv.wikipedia.org/wiki/Andr%C3%A9_Picornell",
+     "page": "spelare/andre-picornell/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Gil Vicente",
+     "page": "lag/gil-vicente/"
+    },
+    {
+     "name": "Sporting CP",
+     "page": "lag/sporting-cp/"
+    }
+   ],
+   "page": "match/gil-vicente-sporting-cp-12-dec/"
   },
   {
    "id": "nhl-2026020517",
@@ -5103,6 +5601,687 @@
     }
    ],
    "page": "match/ottawa-senators-edmonton-oilers-12-dec/"
+  },
+  {
+   "id": "nhl-2026020519",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-13T00:00:00Z",
+   "title": "Toronto Maple Leafs – Vegas Golden Knights",
+   "score": "4–3 efter förlängning",
+   "swedes": [
+    {
+     "name": "Oliver Ekman-Larsson",
+     "team": "Maple Leafs",
+     "url": "https://sv.wikipedia.org/wiki/Oliver_Ekman_Larsson",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/oliver-ekman-larsson/"
+    },
+    {
+     "name": "William Nylander",
+     "team": "Maple Leafs",
+     "url": "https://sv.wikipedia.org/wiki/William_Nylander_(ishockeyspelare)",
+     "stats": {
+      "assists": 0,
+      "goals": 1,
+      "kind": "skater",
+      "plusMinus": 2,
+      "points": 1,
+      "shots": 2,
+      "toi": "18:57"
+     },
+     "page": "spelare/william-nylander/"
+    },
+    {
+     "name": "Rasmus Andersson",
+     "team": "Golden Knights",
+     "url": null,
+     "stats": {
+      "assists": 0,
+      "goals": 1,
+      "kind": "skater",
+      "plusMinus": -3,
+      "points": 1,
+      "shots": 4,
+      "toi": "24:55"
+     },
+     "page": "spelare/rasmus-andersson/"
+    },
+    {
+     "name": "Victor Olofsson",
+     "team": "Golden Knights",
+     "url": "https://sv.wikipedia.org/wiki/Victor_Olofsson",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 1,
+      "shots": 2,
+      "toi": "15:37"
+     },
+     "page": "spelare/victor-olofsson/"
+    },
+    {
+     "name": "William Karlsson",
+     "team": "Golden Knights",
+     "url": "https://sv.wikipedia.org/wiki/William_Karlsson",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 0,
+      "shots": 1,
+      "toi": "18:20"
+     },
+     "page": "spelare/william-karlsson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Toronto Maple Leafs",
+     "page": "lag/toronto-maple-leafs/"
+    },
+    {
+     "name": "Vegas Golden Knights",
+     "page": "lag/vegas-golden-knights/"
+    }
+   ],
+   "page": "match/toronto-maple-leafs-vegas-golden-knights-12-dec/"
+  },
+  {
+   "id": "nhl-2026020523",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-13T01:00:00Z",
+   "title": "Dallas Stars – St. Louis Blues",
+   "score": "8–4",
+   "swedes": [
+    {
+     "name": "Nils Lundkvist",
+     "team": "Stars",
+     "url": "https://sv.wikipedia.org/wiki/Nils_Lundkvist",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 1,
+      "shots": 1,
+      "toi": "22:02"
+     },
+     "page": "spelare/nils-lundkvist/"
+    },
+    {
+     "name": "Oskar Bäck",
+     "team": "Stars",
+     "url": "https://sv.wikipedia.org/wiki/Oskar_B%C3%A4ck",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 1,
+      "shots": 2,
+      "toi": "12:28"
+     },
+     "page": "spelare/oskar-back/"
+    },
+    {
+     "name": "Calle Rosen",
+     "team": "Blues",
+     "url": "https://sv.wikipedia.org/wiki/Calle_Ros%C3%A9n",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/calle-rosen/"
+    },
+    {
+     "name": "Jonatan Berggren",
+     "team": "Blues",
+     "url": "https://sv.wikipedia.org/wiki/Jonatan_Berggren",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "16:07"
+     },
+     "page": "spelare/jonatan-berggren/"
+    },
+    {
+     "name": "Otto Stenberg",
+     "team": "Blues",
+     "url": "https://sv.wikipedia.org/wiki/Otto_Stenberg",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 0,
+      "shots": 0,
+      "toi": "11:44"
+     },
+     "page": "spelare/otto-stenberg/"
+    },
+    {
+     "name": "Philip Broberg",
+     "team": "Blues",
+     "url": "https://sv.wikipedia.org/wiki/Philip_Broberg",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -2,
+      "points": 0,
+      "shots": 1,
+      "toi": "25:35"
+     },
+     "page": "spelare/philip-broberg/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Dallas Stars",
+     "page": "lag/dallas-stars/"
+    },
+    {
+     "name": "St. Louis Blues",
+     "page": "lag/st-louis-blues/"
+    }
+   ],
+   "page": "match/dallas-stars-st-louis-blues-12-dec/"
+  },
+  {
+   "id": "nhl-2026020524",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-13T02:00:00Z",
+   "title": "Colorado Avalanche – Washington Capitals",
+   "score": "0–2",
+   "swedes": [
+    {
+     "name": "Gabriel Landeskog",
+     "team": "Avalanche",
+     "url": "https://sv.wikipedia.org/wiki/Gabriel_Landeskog",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 0,
+      "shots": 1,
+      "toi": "17:56"
+     },
+     "page": "spelare/gabriel-landeskog/"
+    },
+    {
+     "name": "Rasmus Sandin",
+     "team": "Capitals",
+     "url": "https://sv.wikipedia.org/wiki/Rasmus_Sandin",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 1,
+      "shots": 0,
+      "toi": "19:25"
+     },
+     "page": "spelare/rasmus-sandin/"
+    },
+    {
+     "name": "Timothy Liljegren",
+     "team": "Capitals",
+     "url": "https://sv.wikipedia.org/wiki/Timothy_Liljegren",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "15:28"
+     },
+     "page": "spelare/timothy-liljegren/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Colorado Avalanche",
+     "page": "lag/colorado-avalanche/"
+    },
+    {
+     "name": "Washington Capitals",
+     "page": "lag/washington-capitals/"
+    }
+   ],
+   "page": "match/colorado-avalanche-washington-capitals-12-dec/"
+  },
+  {
+   "id": "nhl-2026020525",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-13T03:00:00Z",
+   "title": "Los Angeles Kings – Vancouver Canucks",
+   "score": "2–3",
+   "swedes": [
+    {
+     "name": "Adrian Kempe",
+     "team": "Kings",
+     "url": "https://sv.wikipedia.org/wiki/Adrian_Kempe",
+     "stats": {
+      "assists": 1,
+      "goals": 1,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 2,
+      "shots": 4,
+      "toi": "20:13"
+     },
+     "page": "spelare/adrian-kempe/"
+    },
+    {
+     "name": "Andre Lee",
+     "team": "Kings",
+     "url": "https://sv.wikipedia.org/wiki/Andre_Lee",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "08:23"
+     },
+     "page": "spelare/andre-lee/"
+    },
+    {
+     "name": "Anton Forsberg",
+     "team": "Kings",
+     "url": "https://sv.wikipedia.org/wiki/Anton_Forsberg",
+     "stats": {
+      "decision": "L",
+      "goalsAgainst": 3,
+      "kind": "goalie",
+      "savePctg": 0.90625,
+      "saves": 29,
+      "shotsAgainst": 32,
+      "toi": "58:06"
+     },
+     "page": "spelare/anton-forsberg/"
+    },
+    {
+     "name": "Erik Gustafsson",
+     "team": "Kings",
+     "url": null,
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "19:16"
+     },
+     "page": "spelare/erik-gustafsson/"
+    },
+    {
+     "name": "Elias Pettersson #25",
+     "team": "Canucks",
+     "url": null,
+     "stats": {
+      "assists": 0,
+      "goals": 1,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 1,
+      "shots": 2,
+      "toi": "24:28"
+     },
+     "page": "spelare/elias-pettersson-25/"
+    },
+    {
+     "name": "Elias Pettersson #40",
+     "team": "Canucks",
+     "url": null,
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 1,
+      "shots": 3,
+      "toi": "20:43"
+     },
+     "page": "spelare/elias-pettersson-40/"
+    },
+    {
+     "name": "Jonathan Lekkerimäki",
+     "team": "Canucks",
+     "url": "https://sv.wikipedia.org/wiki/Jonathan_Lekkerim%C3%A4ki",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "15:13"
+     },
+     "page": "spelare/jonathan-lekkerimaki/"
+    },
+    {
+     "name": "Liam Ohgren",
+     "team": "Canucks",
+     "url": "https://sv.wikipedia.org/wiki/Liam_%C3%96hgren",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "15:06"
+     },
+     "page": "spelare/liam-ohgren/"
+    },
+    {
+     "name": "Linus Karlsson",
+     "team": "Canucks",
+     "url": "https://sv.wikipedia.org/wiki/Linus_Karlsson",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 1,
+      "shots": 2,
+      "toi": "15:01"
+     },
+     "page": "spelare/linus-karlsson/"
+    },
+    {
+     "name": "Tom Willander",
+     "team": "Canucks",
+     "url": "https://sv.wikipedia.org/wiki/Tom_Willander",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 0,
+      "shots": 2,
+      "toi": "18:59"
+     },
+     "page": "spelare/tom-willander/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Los Angeles Kings",
+     "page": "lag/los-angeles-kings/"
+    },
+    {
+     "name": "Vancouver Canucks",
+     "page": "lag/vancouver-canucks/"
+    }
+   ],
+   "page": "match/los-angeles-kings-vancouver-canucks-12-dec/"
+  },
+  {
+   "id": "nhl-2026020526",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-13T03:00:00Z",
+   "title": "Seattle Kraken – Nashville Predators",
+   "score": "2–3 efter förlängning",
+   "swedes": [
+    {
+     "name": "Adam Larsson",
+     "team": "Kraken",
+     "url": null,
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "17:52"
+     },
+     "page": "spelare/adam-larsson/"
+    },
+    {
+     "name": "Adam Edstrom",
+     "team": "Predators",
+     "url": "https://sv.wikipedia.org/wiki/Adam_Edstr%C3%B6m",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 3,
+      "toi": "12:14"
+     },
+     "page": "spelare/adam-edstrom/"
+    },
+    {
+     "name": "Adam Wilsby",
+     "team": "Predators",
+     "url": "https://sv.wikipedia.org/wiki/Adam_Wilsby",
+     "stats": {
+      "assists": 2,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 2,
+      "shots": 1,
+      "toi": "21:28"
+     },
+     "page": "spelare/adam-wilsby/"
+    },
+    {
+     "name": "Filip Forsberg",
+     "team": "Predators",
+     "url": "https://sv.wikipedia.org/wiki/Filip_Forsberg",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 1,
+      "shots": 3,
+      "toi": "21:39"
+     },
+     "page": "spelare/filip-forsberg/"
+    },
+    {
+     "name": "Nils Hoglander",
+     "team": "Predators",
+     "url": "https://sv.wikipedia.org/wiki/Nils_H%C3%B6glander",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 0,
+      "shots": 3,
+      "toi": "14:21"
+     },
+     "page": "spelare/nils-hoglander/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Seattle Kraken",
+     "page": "lag/seattle-kraken/"
+    },
+    {
+     "name": "Nashville Predators",
+     "page": "lag/nashville-predators/"
+    }
+   ],
+   "page": "match/seattle-kraken-nashville-predators-12-dec/"
+  },
+  {
+   "id": "558803",
+   "sport": "Fotboll",
+   "competition": "Eredivisie",
+   "start": "2026-12-13T13:30:00Z",
+   "title": "Groningen – Feyenoord",
+   "score": "6–5",
+   "swedes": [
+    {
+     "name": "Alvin Nordin",
+     "team": "Groningen",
+     "url": "https://sv.wikipedia.org/wiki/Alvin_Nordin",
+     "page": "spelare/alvin-nordin/"
+    },
+    {
+     "name": "Elvis Van Der Laan",
+     "team": "Groningen",
+     "url": "https://sv.wikipedia.org/wiki/Elvis_van_der_Laan",
+     "page": "spelare/elvis-van-der-laan/"
+    },
+    {
+     "name": "Jacob Ondrejka",
+     "team": "Groningen",
+     "url": "https://sv.wikipedia.org/wiki/Jacob_Ondrejka",
+     "page": "spelare/jacob-ondrejka/"
+    },
+    {
+     "name": "Malcolm Jeng",
+     "team": "Groningen",
+     "url": "https://sv.wikipedia.org/wiki/Malcolm_Jeng",
+     "page": "spelare/malcolm-jeng/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Groningen",
+     "page": "lag/groningen/"
+    },
+    {
+     "name": "Feyenoord",
+     "page": "lag/feyenoord/"
+    }
+   ],
+   "page": "match/groningen-feyenoord-13-dec/"
+  },
+  {
+   "id": "558806",
+   "sport": "Fotboll",
+   "competition": "Eredivisie",
+   "start": "2026-12-13T13:30:00Z",
+   "title": "Willem II – Den Haag",
+   "score": "0–0",
+   "swedes": [
+    {
+     "name": "Armin Ćulum",
+     "team": "Willem II",
+     "url": "https://en.wikipedia.org/wiki/Armin_%C4%86ulum",
+     "page": "spelare/armin-culum/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Willem II",
+     "page": "lag/willem-ii/"
+    },
+    {
+     "name": "Den Haag",
+     "page": "lag/den-haag/"
+    }
+   ],
+   "page": "match/willem-ii-den-haag-13-dec/"
+  },
+  {
+   "id": "560688",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-13T14:00:00Z",
+   "title": "Arsenal – Bournemouth",
+   "score": "4–1",
+   "swedes": [
+    {
+     "name": "Viktor Gyökeres",
+     "team": "Arsenal",
+     "url": "https://sv.wikipedia.org/wiki/Viktor_Gy%C3%B6keres",
+     "page": "spelare/viktor-gyokeres/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Arsenal",
+     "page": "lag/arsenal/"
+    },
+    {
+     "name": "Bournemouth",
+     "page": "lag/bournemouth/"
+    }
+   ],
+   "page": "match/arsenal-bournemouth-13-dec/"
+  },
+  {
+   "id": "560685",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-13T14:00:00Z",
+   "title": "Brighton Hove – Everton",
+   "score": "2–1",
+   "swedes": [
+    {
+     "name": "Yasin Ayari",
+     "team": "Brighton Hove",
+     "url": "https://sv.wikipedia.org/wiki/Yasin_Ayari",
+     "page": "spelare/yasin-ayari/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Brighton Hove",
+     "page": "lag/brighton-hove/"
+    },
+    {
+     "name": "Everton",
+     "page": "lag/everton/"
+    }
+   ],
+   "page": "match/brighton-hove-everton-13-dec/"
+  },
+  {
+   "id": "560682",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-13T14:00:00Z",
+   "title": "Sunderland – Nottingham",
+   "score": "2–2",
+   "swedes": [
+    {
+     "name": "Melker Ellborg",
+     "team": "Sunderland",
+     "url": "https://sv.wikipedia.org/wiki/Melker_Ellborg",
+     "page": "spelare/melker-ellborg/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Sunderland",
+     "page": "lag/sunderland/"
+    },
+    {
+     "name": "Nottingham",
+     "page": "lag/nottingham/"
+    }
+   ],
+   "page": "match/sunderland-nottingham-13-dec/"
   }
  ]
 }

@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//patv.se//Svenskar på TV//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Erik Portillo på TV – påTV
+X-WR-TIMEZONE:Europe/Stockholm
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Stockholm
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:nhl-2026020511@patv.se
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Stockholm:20261212T010000
+DTEND;TZID=Europe/Stockholm:20261212T040000
+SUMMARY:Philadelphia Flyers – Calgary Flames 4–0
+DESCRIPTION:NHL. Slutresultat 4–0. Svenskar: Erik Portillo\, Andreas Engl
+ und\, Mikael Backlund. https://patv.se/match/philadelphia-flyers-calgary-f
+ lames-11-dec/
+URL:https://patv.se/match/philadelphia-flyers-calgary-flames-11-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020532@patv.se
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Stockholm:20261215T010000
+DTEND;TZID=Europe/Stockholm:20261215T040000
+SUMMARY:Philadelphia Flyers – Florida Panthers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Erik Portillo\, Gustav Forsling\, Jacob Markström. https://patv.se/m
+ atch/philadelphia-flyers-florida-panthers-14-dec/
+URL:https://patv.se/match/philadelphia-flyers-florida-panthers-14-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020547@patv.se
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Stockholm:20261217T013000
+DTEND;TZID=Europe/Stockholm:20261217T043000
+SUMMARY:Philadelphia Flyers – New York Rangers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Erik Portillo\, Anton Blidh\, Marcus Pettersson\, Mika Zibanejad. htt
+ ps://patv.se/match/philadelphia-flyers-new-york-rangers-16-dec/
+URL:https://patv.se/match/philadelphia-flyers-new-york-rangers-16-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020562@patv.se
+DTSTAMP:20261213T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T010000
+DTEND;TZID=Europe/Stockholm:20261219T040000
+SUMMARY:Philadelphia Flyers – Detroit Red Wings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Erik Portillo\, Albert Johansson\, Anton Johansson\, Lucas Raymond\, 
+ Simon Edvinsson\, Viktor Arvidsson\, William Wallinder. https://patv.se/ma
+ tch/philadelphia-flyers-detroit-red-wings-18-dec/
+URL:https://patv.se/match/philadelphia-flyers-detroit-red-wings-18-dec/
+END:VEVENT
+END:VCALENDAR
