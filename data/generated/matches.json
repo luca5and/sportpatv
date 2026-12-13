@@ -288,32 +288,6 @@
    }
   },
   {
-   "id": "565890",
-   "start": "2026-12-12T14:30:00Z",
-   "status": "FINISHED",
-   "matchday": 13,
-   "competition": {
-    "code": "BL1",
-    "name": "Bundesliga"
-   },
-   "home": {
-    "id": 1,
-    "name": "1. FC Köln",
-    "shortName": "1. FC Köln",
-    "tla": "KOE"
-   },
-   "away": {
-    "id": 721,
-    "name": "RB Leipzig",
-    "shortName": "RB Leipzig",
-    "tla": "RBL"
-   },
-   "score": {
-    "home": 4,
-    "away": 1
-   }
-  },
-  {
    "id": "565886",
    "start": "2026-12-12T14:30:00Z",
    "status": "FINISHED",
@@ -366,6 +340,32 @@
    }
   },
   {
+   "id": "565890",
+   "start": "2026-12-12T14:30:00Z",
+   "status": "FINISHED",
+   "matchday": 13,
+   "competition": {
+    "code": "BL1",
+    "name": "Bundesliga"
+   },
+   "home": {
+    "id": 1,
+    "name": "1. FC Köln",
+    "shortName": "1. FC Köln",
+    "tla": "KOE"
+   },
+   "away": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "shortName": "RB Leipzig",
+    "tla": "RBL"
+   },
+   "score": {
+    "home": 4,
+    "away": 1
+   }
+  },
+  {
    "id": "565887",
    "start": "2026-12-12T14:30:00Z",
    "status": "FINISHED",
@@ -389,58 +389,6 @@
    "score": {
     "home": 4,
     "away": 2
-   }
-  },
-  {
-   "id": "562002",
-   "start": "2026-12-12T15:00:00Z",
-   "status": "FINISHED",
-   "matchday": 21,
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "home": {
-    "id": 563,
-    "name": "West Ham United FC",
-    "shortName": "West Ham",
-    "tla": "WHU"
-   },
-   "away": {
-    "id": 387,
-    "name": "Bristol City FC",
-    "shortName": "Bristol City",
-    "tla": "BRI"
-   },
-   "score": {
-    "home": 2,
-    "away": 0
-   }
-  },
-  {
-   "id": "562012",
-   "start": "2026-12-12T15:00:00Z",
-   "status": "FINISHED",
-   "matchday": 21,
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "home": {
-    "id": 715,
-    "name": "Cardiff City FC",
-    "shortName": "Cardiff",
-    "tla": "CAR"
-   },
-   "away": {
-    "id": 340,
-    "name": "Southampton FC",
-    "shortName": "Southampton",
-    "tla": "SOU"
-   },
-   "score": {
-    "home": 4,
-    "away": 1
    }
   },
   {
@@ -545,6 +493,58 @@
    "score": {
     "home": 0,
     "away": 3
+   }
+  },
+  {
+   "id": "562002",
+   "start": "2026-12-12T15:00:00Z",
+   "status": "FINISHED",
+   "matchday": 21,
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "home": {
+    "id": 563,
+    "name": "West Ham United FC",
+    "shortName": "West Ham",
+    "tla": "WHU"
+   },
+   "away": {
+    "id": 387,
+    "name": "Bristol City FC",
+    "shortName": "Bristol City",
+    "tla": "BRI"
+   },
+   "score": {
+    "home": 2,
+    "away": 0
+   }
+  },
+  {
+   "id": "562012",
+   "start": "2026-12-12T15:00:00Z",
+   "status": "FINISHED",
+   "matchday": 21,
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "home": {
+    "id": 715,
+    "name": "Cardiff City FC",
+    "shortName": "Cardiff",
+    "tla": "CAR"
+   },
+   "away": {
+    "id": 340,
+    "name": "Southampton FC",
+    "shortName": "Southampton",
+    "tla": "SOU"
+   },
+   "score": {
+    "home": 4,
+    "away": 1
    }
   },
   {
@@ -938,58 +938,6 @@
    }
   },
   {
-   "id": "559599",
-   "start": "2026-12-12T19:45:00Z",
-   "status": "FINISHED",
-   "matchday": 14,
-   "competition": {
-    "code": "FL1",
-    "name": "Ligue 1"
-   },
-   "home": {
-    "id": 533,
-    "name": "Le Havre AC",
-    "shortName": "Le Havre",
-    "tla": "HAC"
-   },
-   "away": {
-    "id": 535,
-    "name": "Le Mans FC",
-    "shortName": "Le Mans",
-    "tla": "LMF"
-   },
-   "score": {
-    "home": 2,
-    "away": 0
-   }
-  },
-  {
-   "id": "559595",
-   "start": "2026-12-12T19:45:00Z",
-   "status": "FINISHED",
-   "matchday": 14,
-   "competition": {
-    "code": "FL1",
-    "name": "Ligue 1"
-   },
-   "home": {
-    "id": 522,
-    "name": "OGC Nice",
-    "shortName": "Nice",
-    "tla": "NIC"
-   },
-   "away": {
-    "id": 546,
-    "name": "Racing Club de Lens",
-    "shortName": "RC Lens",
-    "tla": "RCL"
-   },
-   "score": {
-    "home": 1,
-    "away": 2
-   }
-  },
-  {
    "id": "558490",
    "start": "2026-12-12T19:45:00Z",
    "status": "FINISHED",
@@ -1039,6 +987,58 @@
    "score": {
     "home": 1,
     "away": 0
+   }
+  },
+  {
+   "id": "559599",
+   "start": "2026-12-12T19:45:00Z",
+   "status": "FINISHED",
+   "matchday": 14,
+   "competition": {
+    "code": "FL1",
+    "name": "Ligue 1"
+   },
+   "home": {
+    "id": 533,
+    "name": "Le Havre AC",
+    "shortName": "Le Havre",
+    "tla": "HAC"
+   },
+   "away": {
+    "id": 535,
+    "name": "Le Mans FC",
+    "shortName": "Le Mans",
+    "tla": "LMF"
+   },
+   "score": {
+    "home": 2,
+    "away": 0
+   }
+  },
+  {
+   "id": "559595",
+   "start": "2026-12-12T19:45:00Z",
+   "status": "FINISHED",
+   "matchday": 14,
+   "competition": {
+    "code": "FL1",
+    "name": "Ligue 1"
+   },
+   "home": {
+    "id": 522,
+    "name": "OGC Nice",
+    "shortName": "Nice",
+    "tla": "NIC"
+   },
+   "away": {
+    "id": 546,
+    "name": "Racing Club de Lens",
+    "shortName": "RC Lens",
+    "tla": "RCL"
+   },
+   "score": {
+    "home": 1,
+    "away": 2
    }
   },
   {
@@ -1250,32 +1250,6 @@
    }
   },
   {
-   "id": "560688",
-   "start": "2026-12-13T14:00:00Z",
-   "status": "FINISHED",
-   "matchday": 15,
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "home": {
-    "id": 57,
-    "name": "Arsenal FC",
-    "shortName": "Arsenal",
-    "tla": "ARS"
-   },
-   "away": {
-    "id": 1044,
-    "name": "AFC Bournemouth",
-    "shortName": "Bournemouth",
-    "tla": "BOU"
-   },
-   "score": {
-    "home": 4,
-    "away": 1
-   }
-  },
-  {
    "id": "558495",
    "start": "2026-12-13T14:00:00Z",
    "status": "FINISHED",
@@ -1328,29 +1302,29 @@
    }
   },
   {
-   "id": "562007",
+   "id": "560688",
    "start": "2026-12-13T14:00:00Z",
    "status": "FINISHED",
-   "matchday": 21,
+   "matchday": 15,
    "competition": {
-    "code": "ELC",
-    "name": "Championship"
+    "code": "PL",
+    "name": "Premier League"
    },
    "home": {
-    "id": 1126,
-    "name": "Lincoln City FC",
-    "shortName": "Lincoln City",
-    "tla": "LIN"
+    "id": 57,
+    "name": "Arsenal FC",
+    "shortName": "Arsenal",
+    "tla": "ARS"
    },
    "away": {
-    "id": 68,
-    "name": "Norwich City FC",
-    "shortName": "Norwich",
-    "tla": "NOR"
+    "id": 1044,
+    "name": "AFC Bournemouth",
+    "shortName": "Bournemouth",
+    "tla": "BOU"
    },
    "score": {
-    "home": 2,
-    "away": 2
+    "home": 4,
+    "away": 1
    }
   },
   {
@@ -1403,6 +1377,32 @@
    "score": {
     "home": 2,
     "away": 1
+   }
+  },
+  {
+   "id": "562007",
+   "start": "2026-12-13T14:00:00Z",
+   "status": "FINISHED",
+   "matchday": 21,
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "home": {
+    "id": 1126,
+    "name": "Lincoln City FC",
+    "shortName": "Lincoln City",
+    "tla": "LIN"
+   },
+   "away": {
+    "id": 68,
+    "name": "Norwich City FC",
+    "shortName": "Norwich",
+    "tla": "NOR"
+   },
+   "score": {
+    "home": 2,
+    "away": 2
    }
   },
   {
@@ -1512,7 +1512,7 @@
   {
    "id": "558807",
    "start": "2026-12-13T15:45:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "matchday": 16,
    "competition": {
     "code": "DED",
@@ -1530,12 +1530,15 @@
     "shortName": "NEC",
     "tla": "NEC"
    },
-   "score": null
+   "score": {
+    "home": 0,
+    "away": 1
+   }
   },
   {
    "id": "559600",
    "start": "2026-12-13T16:15:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "matchday": 14,
    "competition": {
     "code": "FL1",
@@ -1553,35 +1556,15 @@
     "shortName": "Monaco",
     "tla": "ASM"
    },
-   "score": null
-  },
-  {
-   "id": "560687",
-   "start": "2026-12-13T16:30:00Z",
-   "status": "IN_PLAY",
-   "matchday": 15,
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "home": {
-    "id": 1076,
-    "name": "Coventry City FC",
-    "shortName": "Coventry City",
-    "tla": "COV"
-   },
-   "away": {
-    "id": 58,
-    "name": "Aston Villa FC",
-    "shortName": "Aston Villa",
-    "tla": "AVL"
-   },
-   "score": null
+   "score": {
+    "home": 4,
+    "away": 2
+   }
   },
   {
    "id": "565891",
    "start": "2026-12-13T16:30:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "matchday": 13,
    "competition": {
     "code": "BL1",
@@ -1599,12 +1582,41 @@
     "shortName": "Bayern",
     "tla": "FCB"
    },
-   "score": null
+   "score": {
+    "home": 3,
+    "away": 1
+   }
+  },
+  {
+   "id": "560687",
+   "start": "2026-12-13T16:30:00Z",
+   "status": "FINISHED",
+   "matchday": 15,
+   "competition": {
+    "code": "PL",
+    "name": "Premier League"
+   },
+   "home": {
+    "id": 1076,
+    "name": "Coventry City FC",
+    "shortName": "Coventry City",
+    "tla": "COV"
+   },
+   "away": {
+    "id": 58,
+    "name": "Aston Villa FC",
+    "shortName": "Aston Villa",
+    "tla": "AVL"
+   },
+   "score": {
+    "home": 0,
+    "away": 6
+   }
   },
   {
    "id": "558493",
    "start": "2026-12-13T17:00:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "matchday": 15,
    "competition": {
     "code": "SA",
@@ -1622,12 +1634,15 @@
     "shortName": "Fiorentina",
     "tla": "FIO"
    },
-   "score": null
+   "score": {
+    "home": 1,
+    "away": 0
+   }
   },
   {
    "id": "564786",
    "start": "2026-12-13T17:30:00Z",
-   "status": "IN_PLAY",
+   "status": "FINISHED",
    "matchday": 16,
    "competition": {
     "code": "PD",
@@ -1645,12 +1660,15 @@
     "shortName": "Getafe",
     "tla": "GET"
    },
-   "score": null
+   "score": {
+    "home": 2,
+    "away": 0
+   }
   },
   {
    "id": "567378",
    "start": "2026-12-13T18:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 14,
    "competition": {
     "code": "PPL",
@@ -1668,12 +1686,15 @@
     "shortName": "Alverca",
     "tla": "ALV"
    },
-   "score": null
+   "score": {
+    "home": 2,
+    "away": 1
+   }
   },
   {
    "id": "565885",
    "start": "2026-12-13T18:30:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 13,
    "competition": {
     "code": "BL1",
@@ -1691,35 +1712,15 @@
     "shortName": "Leverkusen",
     "tla": "B04"
    },
-   "score": null
-  },
-  {
-   "id": "560683",
-   "start": "2026-12-13T19:00:00Z",
-   "status": "TIMED",
-   "matchday": 15,
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "home": {
-    "id": 354,
-    "name": "Crystal Palace FC",
-    "shortName": "Crystal Palace",
-    "tla": "CRY"
-   },
-   "away": {
-    "id": 66,
-    "name": "Manchester United FC",
-    "shortName": "Man United",
-    "tla": "MUN"
-   },
-   "score": null
+   "score": {
+    "home": 0,
+    "away": 3
+   }
   },
   {
    "id": "558801",
    "start": "2026-12-13T19:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "competition": {
     "code": "DED",
@@ -1737,35 +1738,41 @@
     "shortName": "Cambuur",
     "tla": "CAM"
    },
-   "score": null
+   "score": {
+    "home": 2,
+    "away": 1
+   }
   },
   {
-   "id": "559594",
-   "start": "2026-12-13T19:45:00Z",
-   "status": "TIMED",
-   "matchday": 14,
+   "id": "560683",
+   "start": "2026-12-13T19:00:00Z",
+   "status": "FINISHED",
+   "matchday": 15,
    "competition": {
-    "code": "FL1",
-    "name": "Ligue 1"
+    "code": "PL",
+    "name": "Premier League"
    },
    "home": {
-    "id": 523,
-    "name": "Olympique Lyonnais",
-    "shortName": "Olympique Lyon",
-    "tla": "LYO"
+    "id": 354,
+    "name": "Crystal Palace FC",
+    "shortName": "Crystal Palace",
+    "tla": "CRY"
    },
    "away": {
-    "id": 516,
-    "name": "Olympique de Marseille",
-    "shortName": "Marseille",
-    "tla": "MAR"
+    "id": 66,
+    "name": "Manchester United FC",
+    "shortName": "Man United",
+    "tla": "MUN"
    },
-   "score": null
+   "score": {
+    "home": 2,
+    "away": 1
+   }
   },
   {
    "id": "558489",
    "start": "2026-12-13T19:45:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 15,
    "competition": {
     "code": "SA",
@@ -1783,12 +1790,41 @@
     "shortName": "Milan",
     "tla": "MIL"
    },
-   "score": null
+   "score": {
+    "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "id": "559594",
+   "start": "2026-12-13T19:45:00Z",
+   "status": "FINISHED",
+   "matchday": 14,
+   "competition": {
+    "code": "FL1",
+    "name": "Ligue 1"
+   },
+   "home": {
+    "id": 523,
+    "name": "Olympique Lyonnais",
+    "shortName": "Olympique Lyon",
+    "tla": "LYO"
+   },
+   "away": {
+    "id": 516,
+    "name": "Olympique de Marseille",
+    "shortName": "Marseille",
+    "tla": "MAR"
+   },
+   "score": {
+    "home": 1,
+    "away": 2
+   }
   },
   {
    "id": "564780",
    "start": "2026-12-13T20:00:00Z",
-   "status": "TIMED",
+   "status": "FINISHED",
    "matchday": 16,
    "competition": {
     "code": "PD",
@@ -1806,12 +1842,15 @@
     "shortName": "Osasuna",
     "tla": "OSA"
    },
-   "score": null
+   "score": {
+    "home": 5,
+    "away": 0
+   }
   },
   {
    "id": "567382",
    "start": "2026-12-13T20:30:00Z",
-   "status": "TIMED",
+   "status": "IN_PLAY",
    "matchday": 14,
    "competition": {
     "code": "PPL",
@@ -1878,29 +1917,6 @@
    "score": null
   },
   {
-   "id": "564778",
-   "start": "2026-12-14T20:00:00Z",
-   "status": "TIMED",
-   "matchday": 16,
-   "competition": {
-    "code": "PD",
-    "name": "Primera Division"
-   },
-   "home": {
-    "id": 80,
-    "name": "RCD Espanyol de Barcelona",
-    "shortName": "Espanyol",
-    "tla": "ESP"
-   },
-   "away": {
-    "id": 558,
-    "name": "RC Celta de Vigo",
-    "shortName": "Celta",
-    "tla": "CEL"
-   },
-   "score": null
-  },
-  {
    "id": "560684",
    "start": "2026-12-14T20:00:00Z",
    "status": "TIMED",
@@ -1920,6 +1936,29 @@
     "name": "Tottenham Hotspur FC",
     "shortName": "Tottenham",
     "tla": "TOT"
+   },
+   "score": null
+  },
+  {
+   "id": "564778",
+   "start": "2026-12-14T20:00:00Z",
+   "status": "TIMED",
+   "matchday": 16,
+   "competition": {
+    "code": "PD",
+    "name": "Primera Division"
+   },
+   "home": {
+    "id": 80,
+    "name": "RCD Espanyol de Barcelona",
+    "shortName": "Espanyol",
+    "tla": "ESP"
+   },
+   "away": {
+    "id": 558,
+    "name": "RC Celta de Vigo",
+    "shortName": "Celta",
+    "tla": "CEL"
    },
    "score": null
   },
@@ -2062,29 +2101,6 @@
    "score": null
   },
   {
-   "id": "562022",
-   "start": "2026-12-19T12:30:00Z",
-   "status": "SCHEDULED",
-   "matchday": 22,
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "home": {
-    "id": 332,
-    "name": "Birmingham City FC",
-    "shortName": "Birmingham",
-    "tla": "BIR"
-   },
-   "away": {
-    "id": 563,
-    "name": "West Ham United FC",
-    "shortName": "West Ham",
-    "tla": "WHU"
-   },
-   "score": null
-  },
-  {
    "id": "562014",
    "start": "2026-12-19T12:30:00Z",
    "status": "SCHEDULED",
@@ -2154,25 +2170,25 @@
    "score": null
   },
   {
-   "id": "560695",
+   "id": "562022",
    "start": "2026-12-19T12:30:00Z",
-   "status": "TIMED",
-   "matchday": 16,
+   "status": "SCHEDULED",
+   "matchday": 22,
    "competition": {
-    "code": "PL",
-    "name": "Premier League"
+    "code": "ELC",
+    "name": "Championship"
    },
    "home": {
-    "id": 402,
-    "name": "Brentford FC",
-    "shortName": "Brentford",
-    "tla": "BRE"
+    "id": 332,
+    "name": "Birmingham City FC",
+    "shortName": "Birmingham",
+    "tla": "BIR"
    },
    "away": {
-    "id": 67,
-    "name": "Newcastle United FC",
-    "shortName": "Newcastle",
-    "tla": "NEW"
+    "id": 563,
+    "name": "West Ham United FC",
+    "shortName": "West Ham",
+    "tla": "WHU"
    },
    "score": null
   },
@@ -2196,6 +2212,29 @@
     "name": "Preston North End FC",
     "shortName": "Preston NE",
     "tla": "PNE"
+   },
+   "score": null
+  },
+  {
+   "id": "560695",
+   "start": "2026-12-19T12:30:00Z",
+   "status": "TIMED",
+   "matchday": 16,
+   "competition": {
+    "code": "PL",
+    "name": "Premier League"
+   },
+   "home": {
+    "id": 402,
+    "name": "Brentford FC",
+    "shortName": "Brentford",
+    "tla": "BRE"
+   },
+   "away": {
+    "id": 67,
+    "name": "Newcastle United FC",
+    "shortName": "Newcastle",
+    "tla": "NEW"
    },
    "score": null
   },
@@ -2292,29 +2331,6 @@
    "score": null
   },
   {
-   "id": "565896",
-   "start": "2026-12-19T14:30:00Z",
-   "status": "TIMED",
-   "matchday": 14,
-   "competition": {
-    "code": "BL1",
-    "name": "Bundesliga"
-   },
-   "home": {
-    "id": 3,
-    "name": "Bayer 04 Leverkusen",
-    "shortName": "Leverkusen",
-    "tla": "B04"
-   },
-   "away": {
-    "id": 19,
-    "name": "Eintracht Frankfurt",
-    "shortName": "Frankfurt",
-    "tla": "SGE"
-   },
-   "score": null
-  },
-  {
    "id": "565899",
    "start": "2026-12-19T14:30:00Z",
    "status": "TIMED",
@@ -2338,25 +2354,25 @@
    "score": null
   },
   {
-   "id": "560692",
-   "start": "2026-12-19T15:00:00Z",
+   "id": "565896",
+   "start": "2026-12-19T14:30:00Z",
    "status": "TIMED",
-   "matchday": 16,
+   "matchday": 14,
    "competition": {
-    "code": "PL",
-    "name": "Premier League"
+    "code": "BL1",
+    "name": "Bundesliga"
    },
    "home": {
-    "id": 341,
-    "name": "Leeds United FC",
-    "shortName": "Leeds United",
-    "tla": "LEE"
+    "id": 3,
+    "name": "Bayer 04 Leverkusen",
+    "shortName": "Leverkusen",
+    "tla": "B04"
    },
    "away": {
-    "id": 63,
-    "name": "Fulham FC",
-    "shortName": "Fulham",
-    "tla": "FUL"
+    "id": 19,
+    "name": "Eintracht Frankfurt",
+    "shortName": "Frankfurt",
+    "tla": "SGE"
    },
    "score": null
   },
@@ -2430,25 +2446,25 @@
    "score": null
   },
   {
-   "id": "562017",
+   "id": "560692",
    "start": "2026-12-19T15:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 22,
+   "status": "TIMED",
+   "matchday": 16,
    "competition": {
-    "code": "ELC",
-    "name": "Championship"
+    "code": "PL",
+    "name": "Premier League"
    },
    "home": {
-    "id": 328,
-    "name": "Burnley FC",
-    "shortName": "Burnley",
-    "tla": "BUR"
+    "id": 341,
+    "name": "Leeds United FC",
+    "shortName": "Leeds United",
+    "tla": "LEE"
    },
    "away": {
-    "id": 70,
-    "name": "Stoke City FC",
-    "shortName": "Stoke",
-    "tla": "STK"
+    "id": 63,
+    "name": "Fulham FC",
+    "shortName": "Fulham",
+    "tla": "FUL"
    },
    "score": null
   },
@@ -2541,6 +2557,29 @@
     "name": "Wolverhampton Wanderers FC",
     "shortName": "Wolverhampton",
     "tla": "WOL"
+   },
+   "score": null
+  },
+  {
+   "id": "562017",
+   "start": "2026-12-19T15:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 22,
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "home": {
+    "id": 328,
+    "name": "Burnley FC",
+    "shortName": "Burnley",
+    "tla": "BUR"
+   },
+   "away": {
+    "id": 70,
+    "name": "Stoke City FC",
+    "shortName": "Stoke",
+    "tla": "STK"
    },
    "score": null
   },

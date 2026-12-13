@@ -1,152 +1,6 @@
 {
- "generated": "2026-12-13T17:45+00:00",
+ "generated": "2026-12-13T22:14+00:00",
  "events": [
-  {
-   "id": "560687",
-   "sport": "Fotboll",
-   "competition": "Premier League",
-   "start": "2026-12-13T16:30:00Z",
-   "title": "Coventry City – Aston Villa",
-   "swedes": [
-    {
-     "name": "Victor Nilsson Lindelöf",
-     "team": "Aston Villa",
-     "url": "https://sv.wikipedia.org/wiki/Victor_Nilsson_Lindel%C3%B6f",
-     "page": "spelare/victor-nilsson-lindelof/"
-    }
-   ],
-   "tv": {
-    "status": "likely",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://hurbra.se/premier-league-prime-video-2026-2027/",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Coventry City",
-     "page": "lag/coventry-city/"
-    },
-    {
-     "name": "Aston Villa",
-     "page": "lag/aston-villa/"
-    }
-   ],
-   "page": "match/coventry-city-aston-villa-13-dec/"
-  },
-  {
-   "id": "558493",
-   "sport": "Fotboll",
-   "competition": "Serie A",
-   "start": "2026-12-13T17:00:00Z",
-   "title": "Parma – Fiorentina",
-   "swedes": [
-    {
-     "name": "Pontus Almqvist",
-     "team": "Parma",
-     "url": "https://sv.wikipedia.org/wiki/Pontus_Almqvist",
-     "page": "spelare/pontus-almqvist/"
-    },
-    {
-     "name": "Alieu Njie",
-     "team": "Fiorentina",
-     "url": "https://sv.wikipedia.org/wiki/Alieu_Njie",
-     "page": "spelare/alieu-njie/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "TV4 Play",
-    "channel": null,
-    "source": "https://www.sportbusiness.com/news/swedens-tv4-retains-serie-a-after-laliga-loss/",
-    "note": "Alla matcher i turneringen sänds här"
-   },
-   "teams": [
-    {
-     "name": "Parma",
-     "page": "lag/parma/"
-    },
-    {
-     "name": "Fiorentina",
-     "page": "lag/fiorentina/"
-    }
-   ],
-   "page": "match/parma-fiorentina-13-dec/"
-  },
-  {
-   "id": "nhl-2026020527",
-   "sport": "Ishockey",
-   "competition": "NHL",
-   "start": "2026-12-13T18:00:00Z",
-   "title": "Carolina Hurricanes – Boston Bruins",
-   "swedes": [
-    {
-     "name": "Elias Lindholm",
-     "team": "Bruins",
-     "url": "https://sv.wikipedia.org/wiki/Elias_Lindholm",
-     "page": "spelare/elias-lindholm/"
-    },
-    {
-     "name": "Hampus Lindholm",
-     "team": "Bruins",
-     "url": "https://sv.wikipedia.org/wiki/Hampus_Lindholm",
-     "page": "spelare/hampus-lindholm/"
-    }
-   ],
-   "tv": {
-    "status": "unknown",
-    "service": null,
-    "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
-   },
-   "teams": [
-    {
-     "name": "Carolina Hurricanes",
-     "page": "lag/carolina-hurricanes/"
-    },
-    {
-     "name": "Boston Bruins",
-     "page": "lag/boston-bruins/"
-    }
-   ],
-   "page": "match/carolina-hurricanes-boston-bruins-13-dec/"
-  },
-  {
-   "id": "567378",
-   "sport": "Fotboll",
-   "competition": "Primeira Liga",
-   "start": "2026-12-13T18:00:00Z",
-   "title": "Vitória SC – Alverca",
-   "swedes": [
-    {
-     "name": "Victor Andersson",
-     "team": "Vitória SC",
-     "url": "https://sv.wikipedia.org/wiki/Victor_Andersson_(fotbollsspelare)",
-     "page": "spelare/victor-andersson/"
-    }
-   ],
-   "tv": {
-    "status": "unknown",
-    "service": null,
-    "channel": null,
-    "source": null,
-    "note": "TV4 Play visar 3 utvalda matcher per omgång",
-    "label": null
-   },
-   "teams": [
-    {
-     "name": "Vitória SC",
-     "page": "lag/vitoria-sc/"
-    },
-    {
-     "name": "Alverca",
-     "page": "lag/alverca/"
-    }
-   ],
-   "page": "match/vitoria-sc-alverca-13-dec/"
-  },
   {
    "id": "nhl-2026020528",
    "sport": "Ishockey",
@@ -6282,6 +6136,132 @@
     }
    ],
    "page": "match/sunderland-nottingham-13-dec/"
+  },
+  {
+   "id": "560687",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-13T16:30:00Z",
+   "title": "Coventry City – Aston Villa",
+   "score": "0–6",
+   "swedes": [
+    {
+     "name": "Victor Nilsson-Lindelöf",
+     "team": "Aston Villa",
+     "url": "https://sv.wikipedia.org/wiki/Victor_Nilsson_Lindel%C3%B6f",
+     "page": "spelare/victor-nilsson-lindelof/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Coventry City",
+     "page": "lag/coventry-city/"
+    },
+    {
+     "name": "Aston Villa",
+     "page": "lag/aston-villa/"
+    }
+   ],
+   "page": "match/coventry-city-aston-villa-13-dec/"
+  },
+  {
+   "id": "558493",
+   "sport": "Fotboll",
+   "competition": "Serie A",
+   "start": "2026-12-13T17:00:00Z",
+   "title": "Parma – Fiorentina",
+   "score": "1–0",
+   "swedes": [
+    {
+     "name": "Pontus Almqvist",
+     "team": "Parma",
+     "url": "https://sv.wikipedia.org/wiki/Pontus_Almqvist",
+     "page": "spelare/pontus-almqvist/"
+    },
+    {
+     "name": "Alieu Njie",
+     "team": "Fiorentina",
+     "url": "https://sv.wikipedia.org/wiki/Alieu_Njie",
+     "page": "spelare/alieu-njie/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Parma",
+     "page": "lag/parma/"
+    },
+    {
+     "name": "Fiorentina",
+     "page": "lag/fiorentina/"
+    }
+   ],
+   "page": "match/parma-fiorentina-13-dec/"
+  },
+  {
+   "id": "nhl-2026020527",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-13T18:00:00Z",
+   "title": "Carolina Hurricanes – Boston Bruins",
+   "score": "4–1",
+   "swedes": [
+    {
+     "name": "Elias Lindholm",
+     "team": "Bruins",
+     "url": "https://sv.wikipedia.org/wiki/Elias_Lindholm",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/elias-lindholm/"
+    },
+    {
+     "name": "Hampus Lindholm",
+     "team": "Bruins",
+     "url": "https://sv.wikipedia.org/wiki/Hampus_Lindholm",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/hampus-lindholm/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Carolina Hurricanes",
+     "page": "lag/carolina-hurricanes/"
+    },
+    {
+     "name": "Boston Bruins",
+     "page": "lag/boston-bruins/"
+    }
+   ],
+   "page": "match/carolina-hurricanes-boston-bruins-13-dec/"
+  },
+  {
+   "id": "567378",
+   "sport": "Fotboll",
+   "competition": "Primeira Liga",
+   "start": "2026-12-13T18:00:00Z",
+   "title": "Vitória SC – Alverca",
+   "score": "2–1",
+   "swedes": [
+    {
+     "name": "Victor Andersson",
+     "team": "Vitória SC",
+     "url": "https://sv.wikipedia.org/wiki/Victor_Andersson_(fotbollsspelare)",
+     "page": "spelare/victor-andersson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Vitória SC",
+     "page": "lag/vitoria-sc/"
+    },
+    {
+     "name": "Alverca",
+     "page": "lag/alverca/"
+    }
+   ],
+   "page": "match/vitoria-sc-alverca-13-dec/"
   }
  ]
 }
