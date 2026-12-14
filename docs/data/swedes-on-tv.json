@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T02:37+00:00",
+ "generated": "2026-12-14T19:20+00:00",
  "events": [
   {
    "id": "558497",
@@ -6728,6 +6728,189 @@
     }
    ],
    "page": "match/new-york-rangers-columbus-blue-jackets-13-dec/"
+  },
+  {
+   "id": "nhl-2026020529",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-14T00:00:00Z",
+   "title": "Toronto Maple Leafs – Anaheim Ducks",
+   "score": "3–4",
+   "swedes": [
+    {
+     "name": "Oliver Ekman-Larsson",
+     "team": "Maple Leafs",
+     "url": "https://sv.wikipedia.org/wiki/Oliver_Ekman_Larsson",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/oliver-ekman-larsson/"
+    },
+    {
+     "name": "William Nylander",
+     "team": "Maple Leafs",
+     "url": "https://sv.wikipedia.org/wiki/William_Nylander_(ishockeyspelare)",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 0,
+      "shots": 3,
+      "toi": "18:58"
+     },
+     "page": "spelare/william-nylander/"
+    },
+    {
+     "name": "Anton Wahlberg",
+     "team": "Ducks",
+     "url": "https://sv.wikipedia.org/wiki/Anton_Wahlberg_(ishockeyspelare)",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 2,
+      "points": 0,
+      "shots": 3,
+      "toi": "10:33"
+     },
+     "page": "spelare/anton-wahlberg/"
+    },
+    {
+     "name": "Leo Carlsson",
+     "team": "Ducks",
+     "url": "https://sv.wikipedia.org/wiki/Leo_Carlsson",
+     "stats": {
+      "assists": 1,
+      "goals": 2,
+      "kind": "skater",
+      "plusMinus": 2,
+      "points": 3,
+      "shots": 8,
+      "toi": "19:26"
+     },
+     "page": "spelare/leo-carlsson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Toronto Maple Leafs",
+     "page": "lag/toronto-maple-leafs/"
+    },
+    {
+     "name": "Anaheim Ducks",
+     "page": "lag/anaheim-ducks/"
+    }
+   ],
+   "page": "match/toronto-maple-leafs-anaheim-ducks-13-dec/"
+  },
+  {
+   "id": "nhl-2026020530",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-14T01:00:00Z",
+   "title": "St. Louis Blues – Tampa Bay Lightning",
+   "score": "2–7",
+   "swedes": [
+    {
+     "name": "Calle Rosen",
+     "team": "Blues",
+     "url": "https://sv.wikipedia.org/wiki/Calle_Ros%C3%A9n",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/calle-rosen/"
+    },
+    {
+     "name": "Jonatan Berggren",
+     "team": "Blues",
+     "url": "https://sv.wikipedia.org/wiki/Jonatan_Berggren",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -2,
+      "points": 0,
+      "shots": 0,
+      "toi": "12:46"
+     },
+     "page": "spelare/jonatan-berggren/"
+    },
+    {
+     "name": "Otto Stenberg",
+     "team": "Blues",
+     "url": "https://sv.wikipedia.org/wiki/Otto_Stenberg",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/otto-stenberg/"
+    },
+    {
+     "name": "Philip Broberg",
+     "team": "Blues",
+     "url": "https://sv.wikipedia.org/wiki/Philip_Broberg",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 1,
+      "shots": 2,
+      "toi": "21:48"
+     },
+     "page": "spelare/philip-broberg/"
+    },
+    {
+     "name": "Dennis Hildeby",
+     "team": "Lightning",
+     "url": "https://sv.wikipedia.org/wiki/Dennis_Hildeby",
+     "stats": {
+      "decision": "W",
+      "goalsAgainst": 2,
+      "kind": "goalie",
+      "savePctg": 0.888889,
+      "saves": 16,
+      "shotsAgainst": 18,
+      "toi": "60:00"
+     },
+     "page": "spelare/dennis-hildeby/"
+    },
+    {
+     "name": "Pontus Holmberg",
+     "team": "Lightning",
+     "url": "https://sv.wikipedia.org/wiki/Pontus_Holmberg",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/pontus-holmberg/"
+    },
+    {
+     "name": "Victor Hedman",
+     "team": "Lightning",
+     "url": "https://sv.wikipedia.org/wiki/Victor_Hedman",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 0,
+      "shots": 2,
+      "toi": "15:55"
+     },
+     "page": "spelare/victor-hedman/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "St. Louis Blues",
+     "page": "lag/st-louis-blues/"
+    },
+    {
+     "name": "Tampa Bay Lightning",
+     "page": "lag/tampa-bay-lightning/"
+    }
+   ],
+   "page": "match/st-louis-blues-tampa-bay-lightning-13-dec/"
   }
  ]
 }
