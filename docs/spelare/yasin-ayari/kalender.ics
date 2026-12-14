@@ -74,4 +74,15 @@ DESCRIPTION:Premier League. Slutresultat 2–1. Svenskar: Yasin Ayari. http
  s://patv.se/match/brighton-hove-everton-13-dec/
 URL:https://patv.se/match/brighton-hove-everton-13-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:560693@patv.se
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Stockholm:20261220T150000
+DTEND;TZID=Europe/Stockholm:20261220T170000
+SUMMARY:Brighton Hove – Ipswich Town (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Yasin Ayari. https://patv.se/match/brighton-hove-ipswi
+ ch-town-20-dec/
+URL:https://patv.se/match/brighton-hove-ipswich-town-20-dec/
+END:VEVENT
 END:VCALENDAR

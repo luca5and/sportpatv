@@ -188,4 +188,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  9-dec/
 URL:https://patv.se/match/columbus-blue-jackets-los-angeles-kings-19-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020579@patv.se
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Stockholm:20261221T000000
+DTEND;TZID=Europe/Stockholm:20261221T030000
+SUMMARY:Buffalo Sabres – Los Angeles Kings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Noah Östlund\, Rasmus Dahlin\, Adrian Kempe\, Andre Lee\, Anton Fors
+ berg\, Erik Gustafsson. https://patv.se/match/buffalo-sabres-los-angeles-k
+ ings-20-dec/
+URL:https://patv.se/match/buffalo-sabres-los-angeles-kings-20-dec/
+END:VEVENT
 END:VCALENDAR

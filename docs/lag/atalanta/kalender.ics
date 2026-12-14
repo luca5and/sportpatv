@@ -64,4 +64,14 @@ DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Isak Hien. https://p
  atv.se/match/atalanta-genoa-14-dec/
 URL:https://patv.se/match/atalanta-genoa-14-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558483@patv.se
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Stockholm:20261220T204500
+DTEND;TZID=Europe/Stockholm:20261220T224500
+SUMMARY:Atalanta – Napoli (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Isak Hien. https://p
+ atv.se/match/atalanta-napoli-20-dec/
+URL:https://patv.se/match/atalanta-napoli-20-dec/
+END:VEVENT
 END:VCALENDAR

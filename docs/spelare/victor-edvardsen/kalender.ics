@@ -64,4 +64,14 @@ DESCRIPTION:Eredivisie. Slutresultat 3–0. Svenskar: Marcus Linday\, Victo
  r Edvardsen. https://patv.se/match/heerenveen-go-ahead-12-dec/
 URL:https://patv.se/match/heerenveen-go-ahead-12-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558796@patv.se
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Stockholm:20261220T164500
+DTEND;TZID=Europe/Stockholm:20261220T184500
+SUMMARY:Go Ahead – Ajax (Viaplay)
+DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Victor Edvardsen. 
+ https://patv.se/match/go-ahead-ajax-20-dec/
+URL:https://patv.se/match/go-ahead-ajax-20-dec/
+END:VEVENT
 END:VCALENDAR

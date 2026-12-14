@@ -135,13 +135,13 @@ URL:https://patv.se/match/detroit-red-wings-new-york-rangers-11-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020528@patv.se
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;TZID=Europe/Stockholm:20261214T000000
 DTEND;TZID=Europe/Stockholm:20261214T030000
-SUMMARY:New York Rangers – Columbus Blue Jackets (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Anton Blidh\, Marcus Pettersson\, Mika Zibanejad\, Isac Lundeström. 
- https://patv.se/match/new-york-rangers-columbus-blue-jackets-13-dec/
+SUMMARY:New York Rangers – Columbus Blue Jackets 2–1
+DESCRIPTION:NHL. Slutresultat 2–1. Svenskar: Anton Blidh\, Marcus Petters
+ son\, Mika Zibanejad\, Isac Lundeström. https://patv.se/match/new-york-ra
+ ngers-columbus-blue-jackets-13-dec/
 URL:https://patv.se/match/new-york-rangers-columbus-blue-jackets-13-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -178,5 +178,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  am Wilsby\, Filip Forsberg\, Nils Höglander. https://patv.se/match/new-yo
  rk-rangers-nashville-predators-18-dec/
 URL:https://patv.se/match/new-york-rangers-nashville-predators-18-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020582@patv.se
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Stockholm:20261221T010000
+DTEND;TZID=Europe/Stockholm:20261221T040000
+SUMMARY:New York Islanders – New York Rangers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund\, A
+ nton Blidh\, Marcus Pettersson\, Mika Zibanejad. https://patv.se/match/new
+ -york-islanders-new-york-rangers-20-dec/
+URL:https://patv.se/match/new-york-islanders-new-york-rangers-20-dec/
 END:VEVENT
 END:VCALENDAR

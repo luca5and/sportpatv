@@ -69,4 +69,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  tch/philadelphia-flyers-detroit-red-wings-18-dec/
 URL:https://patv.se/match/philadelphia-flyers-detroit-red-wings-18-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020576@patv.se
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Stockholm:20261220T190000
+DTEND;TZID=Europe/Stockholm:20261220T220000
+SUMMARY:Boston Bruins – Philadelphia Flyers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Lindholm\, Hampus Lindholm\, Erik Portillo. https://patv.se/mat
+ ch/boston-bruins-philadelphia-flyers-20-dec/
+URL:https://patv.se/match/boston-bruins-philadelphia-flyers-20-dec/
+END:VEVENT
 END:VCALENDAR

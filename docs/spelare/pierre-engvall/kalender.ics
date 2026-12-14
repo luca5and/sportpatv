@@ -128,4 +128,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  h/vegas-golden-knights-new-york-islanders-18-dec/
 URL:https://patv.se/match/vegas-golden-knights-new-york-islanders-18-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020582@patv.se
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=Europe/Stockholm:20261221T010000
+DTEND;TZID=Europe/Stockholm:20261221T040000
+SUMMARY:New York Islanders – New York Rangers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund\, A
+ nton Blidh\, Marcus Pettersson\, Mika Zibanejad. https://patv.se/match/new
+ -york-islanders-new-york-rangers-20-dec/
+URL:https://patv.se/match/new-york-islanders-new-york-rangers-20-dec/
+END:VEVENT
 END:VCALENDAR
