@@ -187,4 +187,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  -lightning-19-dec/
 URL:https://patv.se/match/toronto-maple-leafs-tampa-bay-lightning-19-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020585@patv.se
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Stockholm:20261221T200000
+DTEND;TZID=Europe/Stockholm:20261221T230000
+SUMMARY:Toronto Maple Leafs – Washington Capitals (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Oliver Ekman Larsson\, William Nylander\, Rasmus Sandin\, Timothy Lil
+ jegren. https://patv.se/match/toronto-maple-leafs-washington-capitals-21-d
+ ec/
+URL:https://patv.se/match/toronto-maple-leafs-washington-capitals-21-dec/
+END:VEVENT
 END:VCALENDAR

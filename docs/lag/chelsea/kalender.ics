@@ -44,4 +44,15 @@ DESCRIPTION:Premier League. Slutresultat 3–0. Svenskar: Alexander Isak. h
  ttps://patv.se/match/chelsea-liverpool-5-dec/
 URL:https://patv.se/match/chelsea-liverpool-5-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:560701@patv.se
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Stockholm:20261221T210000
+DTEND;TZID=Europe/Stockholm:20261221T230000
+SUMMARY:Chelsea – Aston Villa (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Victor Nilsson Lindelöf. https://patv.se/match/chelse
+ a-aston-villa-21-dec/
+URL:https://patv.se/match/chelsea-aston-villa-21-dec/
+END:VEVENT
 END:VCALENDAR

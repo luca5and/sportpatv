@@ -80,4 +80,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ch/boston-bruins-philadelphia-flyers-20-dec/
 URL:https://patv.se/match/boston-bruins-philadelphia-flyers-20-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020587@patv.se
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=Europe/Stockholm:20261222T010000
+DTEND;TZID=Europe/Stockholm:20261222T040000
+SUMMARY:Philadelphia Flyers – Columbus Blue Jackets (Viaplay eller Disney
+ +?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Erik Portillo\, Isac Lundeström. https://patv.se/match/philadelphia-
+ flyers-columbus-blue-jackets-21-dec/
+URL:https://patv.se/match/philadelphia-flyers-columbus-blue-jackets-21-dec/
+END:VEVENT
 END:VCALENDAR
