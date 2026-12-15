@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T02:35+00:00",
+ "generated": "2026-12-15T08:50+00:00",
  "events": [
   {
    "id": "nhl-2026020536",
@@ -5038,6 +5038,336 @@
     }
    ],
    "page": "match/ottawa-senators-buffalo-sabres-14-dec/"
+  },
+  {
+   "id": "nhl-2026020532",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-15T00:00:00Z",
+   "title": "Philadelphia Flyers – Florida Panthers",
+   "score": "4–3 efter straffar",
+   "swedes": [
+    {
+     "name": "Erik Portillo",
+     "team": "Flyers",
+     "url": null,
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/erik-portillo/"
+    },
+    {
+     "name": "Gustav Forsling",
+     "team": "Panthers",
+     "url": "https://sv.wikipedia.org/wiki/Gustav_Forsling",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 0,
+      "shots": 2,
+      "toi": "24:46"
+     },
+     "page": "spelare/gustav-forsling/"
+    },
+    {
+     "name": "Jacob Markstrom",
+     "team": "Panthers",
+     "url": "https://sv.wikipedia.org/wiki/Jacob_Markstr%C3%B6m",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/jacob-markstrom/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Philadelphia Flyers",
+     "page": "lag/philadelphia-flyers/"
+    },
+    {
+     "name": "Florida Panthers",
+     "page": "lag/florida-panthers/"
+    }
+   ],
+   "page": "match/philadelphia-flyers-florida-panthers-14-dec/"
+  },
+  {
+   "id": "nhl-2026020533",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-15T00:30:00Z",
+   "title": "Montréal Canadiens – Edmonton Oilers",
+   "score": "4–1",
+   "swedes": [
+    {
+     "name": "Adam Engstrom",
+     "team": "Canadiens",
+     "url": "https://sv.wikipedia.org/wiki/Adam_Engstr%C3%B6m",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "11:39"
+     },
+     "page": "spelare/adam-engstrom/"
+    },
+    {
+     "name": "Oliver Kapanen",
+     "team": "Canadiens",
+     "url": null,
+     "stats": {
+      "assists": 0,
+      "goals": 1,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 1,
+      "shots": 1,
+      "toi": "13:14"
+     },
+     "page": "spelare/oliver-kapanen/"
+    },
+    {
+     "name": "Filip Hallander",
+     "team": "Oilers",
+     "url": "https://sv.wikipedia.org/wiki/Filip_H%C3%A5llander",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/filip-hallander/"
+    },
+    {
+     "name": "Mattias Ekholm",
+     "team": "Oilers",
+     "url": "https://sv.wikipedia.org/wiki/Mattias_Ekholm",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 4,
+      "toi": "23:40"
+     },
+     "page": "spelare/mattias-ekholm/"
+    },
+    {
+     "name": "Mattias Janmark",
+     "team": "Oilers",
+     "url": "https://sv.wikipedia.org/wiki/Mattias_Janmark",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/mattias-janmark/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Montréal Canadiens",
+     "page": "lag/montreal-canadiens/"
+    },
+    {
+     "name": "Edmonton Oilers",
+     "page": "lag/edmonton-oilers/"
+    }
+   ],
+   "page": "match/montreal-canadiens-edmonton-oilers-14-dec/"
+  },
+  {
+   "id": "nhl-2026020534",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-15T02:00:00Z",
+   "title": "Colorado Avalanche – Utah Mammoth",
+   "score": "2–3 efter förlängning",
+   "swedes": [
+    {
+     "name": "Gabriel Landeskog",
+     "team": "Avalanche",
+     "url": "https://sv.wikipedia.org/wiki/Gabriel_Landeskog",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 0,
+      "shots": 1,
+      "toi": "19:54"
+     },
+     "page": "spelare/gabriel-landeskog/"
+    },
+    {
+     "name": "Kevin Stenlund",
+     "team": "Mammoth",
+     "url": "https://sv.wikipedia.org/wiki/Kevin_Stenlund",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "13:30"
+     },
+     "page": "spelare/kevin-stenlund/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Colorado Avalanche",
+     "page": "lag/colorado-avalanche/"
+    },
+    {
+     "name": "Utah Mammoth",
+     "page": "lag/utah-mammoth/"
+    }
+   ],
+   "page": "match/colorado-avalanche-utah-mammoth-14-dec/"
+  },
+  {
+   "id": "nhl-2026020535",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-15T03:00:00Z",
+   "title": "San Jose Sharks – Vancouver Canucks",
+   "score": "5–2",
+   "swedes": [
+    {
+     "name": "Alexander Wennberg",
+     "team": "Sharks",
+     "url": "https://sv.wikipedia.org/wiki/Alexander_Wennberg",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "17:41"
+     },
+     "page": "spelare/alexander-wennberg/"
+    },
+    {
+     "name": "Ivar Stenberg",
+     "team": "Sharks",
+     "url": "https://sv.wikipedia.org/wiki/Ivar_Stenberg",
+     "stats": {
+      "assists": 1,
+      "goals": 1,
+      "kind": "skater",
+      "plusMinus": 2,
+      "points": 2,
+      "shots": 3,
+      "toi": "17:06"
+     },
+     "page": "spelare/ivar-stenberg/"
+    },
+    {
+     "name": "Elias Pettersson #25",
+     "team": "Canucks",
+     "url": null,
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -3,
+      "points": 0,
+      "shots": 2,
+      "toi": "22:39"
+     },
+     "page": "spelare/elias-pettersson-25/"
+    },
+    {
+     "name": "Elias Pettersson #40",
+     "team": "Canucks",
+     "url": null,
+     "stats": {
+      "assists": 0,
+      "goals": 1,
+      "kind": "skater",
+      "plusMinus": -3,
+      "points": 1,
+      "shots": 1,
+      "toi": "20:41"
+     },
+     "page": "spelare/elias-pettersson-40/"
+    },
+    {
+     "name": "Jonathan Lekkerimäki",
+     "team": "Canucks",
+     "url": "https://sv.wikipedia.org/wiki/Jonathan_Lekkerim%C3%A4ki",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 0,
+      "shots": 1,
+      "toi": "16:43"
+     },
+     "page": "spelare/jonathan-lekkerimaki/"
+    },
+    {
+     "name": "Liam Ohgren",
+     "team": "Canucks",
+     "url": "https://sv.wikipedia.org/wiki/Liam_%C3%96hgren",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 0,
+      "shots": 1,
+      "toi": "18:08"
+     },
+     "page": "spelare/liam-ohgren/"
+    },
+    {
+     "name": "Linus Karlsson",
+     "team": "Canucks",
+     "url": "https://sv.wikipedia.org/wiki/Linus_Karlsson",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 1,
+      "shots": 3,
+      "toi": "15:30"
+     },
+     "page": "spelare/linus-karlsson/"
+    },
+    {
+     "name": "Tom Willander",
+     "team": "Canucks",
+     "url": "https://sv.wikipedia.org/wiki/Tom_Willander",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 0,
+      "shots": 0,
+      "toi": "16:54"
+     },
+     "page": "spelare/tom-willander/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "San Jose Sharks",
+     "page": "lag/san-jose-sharks/"
+    },
+    {
+     "name": "Vancouver Canucks",
+     "page": "lag/vancouver-canucks/"
+    }
+   ],
+   "page": "match/san-jose-sharks-vancouver-canucks-14-dec/"
   }
  ]
 }
