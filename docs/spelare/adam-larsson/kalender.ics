@@ -207,4 +207,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  anche-seattle-kraken-20-dec/
 URL:https://patv.se/match/colorado-avalanche-seattle-kraken-20-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020599@patv.se
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Stockholm:20261223T034000
+DTEND;TZID=Europe/Stockholm:20261223T064000
+SUMMARY:Seattle Kraken – San Jose Sharks (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Larsson\, Alexander Wennberg\, Ivar Stenberg. https://patv.se/ma
+ tch/seattle-kraken-san-jose-sharks-22-dec/
+URL:https://patv.se/match/seattle-kraken-san-jose-sharks-22-dec/
+END:VEVENT
 END:VCALENDAR

@@ -203,4 +203,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar Bäck. https://patv.se/match/winnipeg-jets-dallas-stars-20-dec/
 URL:https://patv.se/match/winnipeg-jets-dallas-stars-20-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020596@patv.se
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Stockholm:20261223T020000
+DTEND;TZID=Europe/Stockholm:20261223T050000
+SUMMARY:Nashville Predators – Winnipeg Jets (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils Höglander\, Elia
+ s Salomonsson\, Isak Rosén\, Viggo Björck. https://patv.se/match/nashvil
+ le-predators-winnipeg-jets-22-dec/
+URL:https://patv.se/match/nashville-predators-winnipeg-jets-22-dec/
+END:VEVENT
 END:VCALENDAR

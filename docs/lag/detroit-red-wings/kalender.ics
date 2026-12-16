@@ -207,4 +207,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ng-20-dec/
 URL:https://patv.se/match/detroit-red-wings-tampa-bay-lightning-20-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020595@patv.se
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Stockholm:20261223T010000
+DTEND;TZID=Europe/Stockholm:20261223T040000
+SUMMARY:Detroit Red Wings – Toronto Maple Leafs (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Albert Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\
+ , Viktor Arvidsson\, William Wallinder\, Oliver Ekman Larsson\, William Ny
+ lander. https://patv.se/match/detroit-red-wings-toronto-maple-leafs-22-dec
+ /
+URL:https://patv.se/match/detroit-red-wings-toronto-maple-leafs-22-dec/
+END:VEVENT
 END:VCALENDAR

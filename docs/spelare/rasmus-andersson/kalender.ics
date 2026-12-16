@@ -187,4 +187,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  e/match/vegas-golden-knights-carolina-hurricanes-21-dec/
 URL:https://patv.se/match/vegas-golden-knights-carolina-hurricanes-21-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020600@patv.se
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Stockholm:20261223T033000
+DTEND;TZID=Europe/Stockholm:20261223T063000
+SUMMARY:Anaheim Ducks – Vegas Golden Knights (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Wahlberg\, Leo Carlsson\, Rasmus Andersson\, Victor Olofsson\, 
+ William Karlsson. https://patv.se/match/anaheim-ducks-vegas-golden-knights
+ -22-dec/
+URL:https://patv.se/match/anaheim-ducks-vegas-golden-knights-22-dec/
+END:VEVENT
 END:VCALENDAR

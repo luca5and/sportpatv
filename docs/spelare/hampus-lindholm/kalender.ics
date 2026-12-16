@@ -192,4 +192,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  -philadelphia-flyers-20-dec/
 URL:https://patv.se/match/boston-bruins-philadelphia-flyers-20-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020591@patv.se
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Stockholm:20261223T010000
+DTEND;TZID=Europe/Stockholm:20261223T040000
+SUMMARY:New York Islanders – Boston Bruins (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund\, E
+ lias Lindholm\, Hampus Lindholm. https://patv.se/match/new-york-islanders-
+ boston-bruins-22-dec/
+URL:https://patv.se/match/new-york-islanders-boston-bruins-22-dec/
+END:VEVENT
 END:VCALENDAR

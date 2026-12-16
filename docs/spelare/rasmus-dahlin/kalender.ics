@@ -192,4 +192,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ings-20-dec/
 URL:https://patv.se/match/buffalo-sabres-los-angeles-kings-20-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020593@patv.se
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=Europe/Stockholm:20261223T010000
+DTEND;TZID=Europe/Stockholm:20261223T040000
+SUMMARY:Pittsburgh Penguins – Buffalo Sabres (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elmer Söderblom\, Erik Karlsson\, Rickard Rakell\, Noah Östlund\, R
+ asmus Dahlin. https://patv.se/match/pittsburgh-penguins-buffalo-sabres-22-
+ dec/
+URL:https://patv.se/match/pittsburgh-penguins-buffalo-sabres-22-dec/
+END:VEVENT
 END:VCALENDAR
