@@ -247,29 +247,6 @@
    "score": null
   },
   {
-   "id": "562022",
-   "start": "2026-12-19T12:30:00Z",
-   "status": "SCHEDULED",
-   "matchday": 22,
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "home": {
-    "id": 332,
-    "name": "Birmingham City FC",
-    "shortName": "Birmingham",
-    "tla": "BIR"
-   },
-   "away": {
-    "id": 563,
-    "name": "West Ham United FC",
-    "shortName": "West Ham",
-    "tla": "WHU"
-   },
-   "score": null
-  },
-  {
    "id": "562014",
    "start": "2026-12-19T12:30:00Z",
    "status": "SCHEDULED",
@@ -339,25 +316,25 @@
    "score": null
   },
   {
-   "id": "560695",
+   "id": "562022",
    "start": "2026-12-19T12:30:00Z",
-   "status": "TIMED",
-   "matchday": 16,
+   "status": "SCHEDULED",
+   "matchday": 22,
    "competition": {
-    "code": "PL",
-    "name": "Premier League"
+    "code": "ELC",
+    "name": "Championship"
    },
    "home": {
-    "id": 402,
-    "name": "Brentford FC",
-    "shortName": "Brentford",
-    "tla": "BRE"
+    "id": 332,
+    "name": "Birmingham City FC",
+    "shortName": "Birmingham",
+    "tla": "BIR"
    },
    "away": {
-    "id": 67,
-    "name": "Newcastle United FC",
-    "shortName": "Newcastle",
-    "tla": "NEW"
+    "id": 563,
+    "name": "West Ham United FC",
+    "shortName": "West Ham",
+    "tla": "WHU"
    },
    "score": null
   },
@@ -381,6 +358,29 @@
     "name": "Preston North End FC",
     "shortName": "Preston NE",
     "tla": "PNE"
+   },
+   "score": null
+  },
+  {
+   "id": "560695",
+   "start": "2026-12-19T12:30:00Z",
+   "status": "TIMED",
+   "matchday": 16,
+   "competition": {
+    "code": "PL",
+    "name": "Premier League"
+   },
+   "home": {
+    "id": 402,
+    "name": "Brentford FC",
+    "shortName": "Brentford",
+    "tla": "BRE"
+   },
+   "away": {
+    "id": 67,
+    "name": "Newcastle United FC",
+    "shortName": "Newcastle",
+    "tla": "NEW"
    },
    "score": null
   },
@@ -454,29 +454,6 @@
    "score": null
   },
   {
-   "id": "565895",
-   "start": "2026-12-19T14:30:00Z",
-   "status": "TIMED",
-   "matchday": 14,
-   "competition": {
-    "code": "BL1",
-    "name": "Bundesliga"
-   },
-   "home": {
-    "id": 719,
-    "name": "SV 07 Elversberg",
-    "shortName": "Elversberg",
-    "tla": "ELV"
-   },
-   "away": {
-    "id": 7,
-    "name": "Hamburger SV",
-    "shortName": "HSV",
-    "tla": "HSV"
-   },
-   "score": null
-  },
-  {
    "id": "565901",
    "start": "2026-12-19T14:30:00Z",
    "status": "TIMED",
@@ -519,6 +496,29 @@
     "name": "1. FC Köln",
     "shortName": "1. FC Köln",
     "tla": "KOE"
+   },
+   "score": null
+  },
+  {
+   "id": "565895",
+   "start": "2026-12-19T14:30:00Z",
+   "status": "TIMED",
+   "matchday": 14,
+   "competition": {
+    "code": "BL1",
+    "name": "Bundesliga"
+   },
+   "home": {
+    "id": 719,
+    "name": "SV 07 Elversberg",
+    "shortName": "Elversberg",
+    "tla": "ELV"
+   },
+   "away": {
+    "id": 7,
+    "name": "Hamburger SV",
+    "shortName": "HSV",
+    "tla": "HSV"
    },
    "score": null
   },
@@ -638,29 +638,6 @@
    "score": null
   },
   {
-   "id": "562017",
-   "start": "2026-12-19T15:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 22,
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "home": {
-    "id": 328,
-    "name": "Burnley FC",
-    "shortName": "Burnley",
-    "tla": "BUR"
-   },
-   "away": {
-    "id": 70,
-    "name": "Stoke City FC",
-    "shortName": "Stoke",
-    "tla": "STK"
-   },
-   "score": null
-  },
-  {
    "id": "562013",
    "start": "2026-12-19T15:00:00Z",
    "status": "SCHEDULED",
@@ -726,6 +703,29 @@
     "name": "Wolverhampton Wanderers FC",
     "shortName": "Wolverhampton",
     "tla": "WOL"
+   },
+   "score": null
+  },
+  {
+   "id": "562017",
+   "start": "2026-12-19T15:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 22,
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "home": {
+    "id": 328,
+    "name": "Burnley FC",
+    "shortName": "Burnley",
+    "tla": "BUR"
+   },
+   "away": {
+    "id": 70,
+    "name": "Stoke City FC",
+    "shortName": "Stoke",
+    "tla": "STK"
    },
    "score": null
   },
@@ -799,29 +799,6 @@
    "score": null
   },
   {
-   "id": "560700",
-   "start": "2026-12-19T17:30:00Z",
-   "status": "TIMED",
-   "matchday": 16,
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "home": {
-    "id": 64,
-    "name": "Liverpool FC",
-    "shortName": "Liverpool",
-    "tla": "LIV"
-   },
-   "away": {
-    "id": 73,
-    "name": "Tottenham Hotspur FC",
-    "shortName": "Tottenham",
-    "tla": "TOT"
-   },
-   "score": null
-  },
-  {
    "id": "565898",
    "start": "2026-12-19T17:30:00Z",
    "status": "TIMED",
@@ -841,6 +818,29 @@
     "name": "Borussia Dortmund",
     "shortName": "Dortmund",
     "tla": "BVB"
+   },
+   "score": null
+  },
+  {
+   "id": "560700",
+   "start": "2026-12-19T17:30:00Z",
+   "status": "TIMED",
+   "matchday": 16,
+   "competition": {
+    "code": "PL",
+    "name": "Premier League"
+   },
+   "home": {
+    "id": 64,
+    "name": "Liverpool FC",
+    "shortName": "Liverpool",
+    "tla": "LIV"
+   },
+   "away": {
+    "id": 73,
+    "name": "Tottenham Hotspur FC",
+    "shortName": "Tottenham",
+    "tla": "TOT"
    },
    "score": null
   },
