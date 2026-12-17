@@ -324,29 +324,6 @@
    "score": null
   },
   {
-   "id": "565895",
-   "start": "2026-12-19T14:30:00Z",
-   "status": "TIMED",
-   "matchday": 14,
-   "competition": {
-    "code": "BL1",
-    "name": "Bundesliga"
-   },
-   "home": {
-    "id": 719,
-    "name": "SV 07 Elversberg",
-    "shortName": "Elversberg",
-    "tla": "ELV"
-   },
-   "away": {
-    "id": 7,
-    "name": "Hamburger SV",
-    "shortName": "HSV",
-    "tla": "HSV"
-   },
-   "score": null
-  },
-  {
    "id": "565901",
    "start": "2026-12-19T14:30:00Z",
    "status": "TIMED",
@@ -393,25 +370,25 @@
    "score": null
   },
   {
-   "id": "562015",
-   "start": "2026-12-19T15:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 22,
+   "id": "565895",
+   "start": "2026-12-19T14:30:00Z",
+   "status": "TIMED",
+   "matchday": 14,
    "competition": {
-    "code": "ELC",
-    "name": "Championship"
+    "code": "BL1",
+    "name": "Bundesliga"
    },
    "home": {
-    "id": 68,
-    "name": "Norwich City FC",
-    "shortName": "Norwich",
-    "tla": "NOR"
+    "id": 719,
+    "name": "SV 07 Elversberg",
+    "shortName": "Elversberg",
+    "tla": "ELV"
    },
    "away": {
-    "id": 76,
-    "name": "Wolverhampton Wanderers FC",
-    "shortName": "Wolverhampton",
-    "tla": "WOL"
+    "id": 7,
+    "name": "Hamburger SV",
+    "shortName": "HSV",
+    "tla": "HSV"
    },
    "score": null
   },
@@ -485,7 +462,7 @@
    "score": null
   },
   {
-   "id": "562020",
+   "id": "562015",
    "start": "2026-12-19T15:00:00Z",
    "status": "SCHEDULED",
    "matchday": 22,
@@ -494,16 +471,16 @@
     "name": "Championship"
    },
    "home": {
-    "id": 340,
-    "name": "Southampton FC",
-    "shortName": "Southampton",
-    "tla": "SOU"
+    "id": 68,
+    "name": "Norwich City FC",
+    "shortName": "Norwich",
+    "tla": "NOR"
    },
    "away": {
-    "id": 59,
-    "name": "Blackburn Rovers FC",
-    "shortName": "Blackburn",
-    "tla": "BLA"
+    "id": 76,
+    "name": "Wolverhampton Wanderers FC",
+    "shortName": "Wolverhampton",
+    "tla": "WOL"
    },
    "score": null
   },
@@ -596,6 +573,29 @@
     "name": "Fulham FC",
     "shortName": "Fulham",
     "tla": "FUL"
+   },
+   "score": null
+  },
+  {
+   "id": "562020",
+   "start": "2026-12-19T15:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 22,
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "home": {
+    "id": 340,
+    "name": "Southampton FC",
+    "shortName": "Southampton",
+    "tla": "SOU"
+   },
+   "away": {
+    "id": 59,
+    "name": "Blackburn Rovers FC",
+    "shortName": "Blackburn",
+    "tla": "BLA"
    },
    "score": null
   },
@@ -991,29 +991,6 @@
    "score": null
   },
   {
-   "id": "560697",
-   "start": "2026-12-20T14:00:00Z",
-   "status": "TIMED",
-   "matchday": 16,
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "home": {
-    "id": 71,
-    "name": "Sunderland AFC",
-    "shortName": "Sunderland",
-    "tla": "SUN"
-   },
-   "away": {
-    "id": 354,
-    "name": "Crystal Palace FC",
-    "shortName": "Crystal Palace",
-    "tla": "CRY"
-   },
-   "score": null
-  },
-  {
    "id": "560693",
    "start": "2026-12-20T14:00:00Z",
    "status": "TIMED",
@@ -1056,6 +1033,29 @@
     "name": "AC Monza",
     "shortName": "Monza",
     "tla": "MON"
+   },
+   "score": null
+  },
+  {
+   "id": "560697",
+   "start": "2026-12-20T14:00:00Z",
+   "status": "TIMED",
+   "matchday": 16,
+   "competition": {
+    "code": "PL",
+    "name": "Premier League"
+   },
+   "home": {
+    "id": 71,
+    "name": "Sunderland AFC",
+    "shortName": "Sunderland",
+    "tla": "SUN"
+   },
+   "away": {
+    "id": 354,
+    "name": "Crystal Palace FC",
+    "shortName": "Crystal Palace",
+    "tla": "CRY"
    },
    "score": null
   },
@@ -1198,29 +1198,6 @@
    "score": null
   },
   {
-   "id": "565900",
-   "start": "2026-12-20T16:30:00Z",
-   "status": "TIMED",
-   "matchday": 14,
-   "competition": {
-    "code": "BL1",
-    "name": "Bundesliga"
-   },
-   "home": {
-    "id": 28,
-    "name": "1. FC Union Berlin",
-    "shortName": "Union Berlin",
-    "tla": "UNB"
-   },
-   "away": {
-    "id": 2,
-    "name": "TSG 1899 Hoffenheim",
-    "shortName": "Hoffenheim",
-    "tla": "TSG"
-   },
-   "score": null
-  },
-  {
    "id": "560699",
    "start": "2026-12-20T16:30:00Z",
    "status": "TIMED",
@@ -1240,6 +1217,29 @@
     "name": "Manchester United FC",
     "shortName": "Man United",
     "tla": "MUN"
+   },
+   "score": null
+  },
+  {
+   "id": "565900",
+   "start": "2026-12-20T16:30:00Z",
+   "status": "TIMED",
+   "matchday": 14,
+   "competition": {
+    "code": "BL1",
+    "name": "Bundesliga"
+   },
+   "home": {
+    "id": 28,
+    "name": "1. FC Union Berlin",
+    "shortName": "Union Berlin",
+    "tla": "UNB"
+   },
+   "away": {
+    "id": 2,
+    "name": "TSG 1899 Hoffenheim",
+    "shortName": "Hoffenheim",
+    "tla": "TSG"
    },
    "score": null
   },
@@ -1292,7 +1292,7 @@
   {
    "id": "564789",
    "start": "2026-12-20T17:30:00Z",
-   "status": "2026-12-20 16:00:00Z",
+   "status": "TIMED",
    "matchday": 17,
    "competition": {
     "code": "PD",
