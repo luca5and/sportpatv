@@ -2,11 +2,11 @@
  "lastmod": {
   "": {
    "date": "2026-12-18",
-   "hash": "99c883f84b9efca1675027d96777c55c644ebe44"
+   "hash": "0d8a4d9c62cac989ab1f13ab4f93f1d58b7d073c"
   },
   "helgen/": {
-   "date": "2026-12-17",
-   "hash": "4b54a40d810628220ba17c8d31af9747528ecc92"
+   "date": "2026-12-18",
+   "hash": "225cb9c02d4d2ecd22f09f5745e670ab30f08e17"
   },
   "lag/1-fc-koln/": {
    "date": "2026-11-21",
@@ -170,7 +170,7 @@
   },
   "lag/carolina-hurricanes/": {
    "date": "2026-12-18",
-   "hash": "06a841468abb299abfe9c4baeb0f2212647adf1f"
+   "hash": "7990fad99f124c74921f9ecd8a424c942e935002"
   },
   "lag/casa-pia/": {
    "date": "2026-12-01",
@@ -201,8 +201,8 @@
    "hash": "d4121d46075c175e8d9fd5071a3043edb703ac0b"
   },
   "lag/colorado-avalanche/": {
-   "date": "2026-12-17",
-   "hash": "b2f3037fd2032b7785fda6c035e2c946d37d7158"
+   "date": "2026-12-18",
+   "hash": "43cfc69a76d5867a393b92f485d3c0f869b17d98"
   },
   "lag/columbus-blue-jackets/": {
    "date": "2026-12-18",
@@ -634,7 +634,7 @@
   },
   "lag/seattle-kraken/": {
    "date": "2026-12-18",
-   "hash": "2acf03deeb7890b14e40377f54368ab0cd0d620f"
+   "hash": "a047f3282419d028d577e38b7258ef0c1cc9fc14"
   },
   "lag/sevilla-fc/": {
    "date": "2026-12-13",
@@ -846,7 +846,7 @@
   },
   "liga/nhl/": {
    "date": "2026-12-18",
-   "hash": "1b52d2ec8b79c1b53ad5d84925cfe5ad2d86bac2"
+   "hash": "c7600092c8f0135d46ce0f55d618d801929744fb"
   },
   "liga/premier-league/": {
    "date": "2026-12-17",
@@ -1245,24 +1245,24 @@
    "hash": "b2d400b8158e442d7c5914b330cfecae5fb94449"
   },
   "match/colorado-avalanche-carolina-hurricanes-18-dec/": {
-   "date": "2026-12-12",
-   "hash": "162d3f5c7c2c1d72b7b5f19ff940cbe500def255"
+   "date": "2026-12-18",
+   "hash": "4fb8f9edd722e1880f526dc45a17569908444813"
   },
   "match/colorado-avalanche-montreal-canadiens-25-nov/": {
    "date": "2026-11-26",
    "hash": "b4c4e90f642e3d8f7bfb89406229f5ab1aca9545"
   },
   "match/colorado-avalanche-new-york-islanders-16-dec/": {
-   "date": "2026-12-17",
-   "hash": "2cc802b3b7b4b31403467ea3af193420a5e02ffa"
+   "date": "2026-12-18",
+   "hash": "6d5983ae5713458778459100a1aa4cdb3d0495a5"
   },
   "match/colorado-avalanche-san-jose-sharks-28-nov/": {
    "date": "2026-11-29",
    "hash": "9a28d487d31a853c26b84f41321480dcee53327f"
   },
   "match/colorado-avalanche-seattle-kraken-20-dec/": {
-   "date": "2026-12-14",
-   "hash": "e4b5a5a691ca712297aff40e013f3138fac22ea2"
+   "date": "2026-12-18",
+   "hash": "3f0fd33af88e5e88c2845ace2d903aab86eb4666"
   },
   "match/colorado-avalanche-utah-mammoth-14-dec/": {
    "date": "2026-12-15",
@@ -2746,7 +2746,7 @@
   },
   "spelare/adam-larsson/": {
    "date": "2026-12-18",
-   "hash": "35eff28dc85ae202e97dcd97cb2bd1ed62a116be"
+   "hash": "7b3cfc56e40b15830e026eecb73866c756569547"
   },
   "spelare/adam-wilsby/": {
    "date": "2026-12-16",
@@ -2924,6 +2924,10 @@
    "date": "2026-12-16",
    "hash": "ea4f563a899861d642f049205a3555183313485d"
   },
+  "spelare/fabian-lysell/": {
+   "date": "2026-12-18",
+   "hash": "cae7c5fa8ee823c5293493da61e8881a007b20b9"
+  },
   "spelare/fabian-zetterlund/": {
    "date": "2026-12-17",
    "hash": "a860f7b605a84bb90db5b8bb7e17d668f767a89e"
@@ -2949,8 +2953,8 @@
    "hash": "c513690552496e543d9f58608e6c9d97b5d3b3f3"
   },
   "spelare/gabriel-landeskog/": {
-   "date": "2026-12-17",
-   "hash": "87ccd2fe731fdc761d053911083a8204579680a2"
+   "date": "2026-12-18",
+   "hash": "bdd4f9d1d70da9f28b90142dd4028af44891993e"
   },
   "spelare/gustaf-lagerbielke/": {
    "date": "2026-12-16",
@@ -8427,6 +8431,11 @@
    "start": "2026-12-19T02:00:00Z",
    "swedes": [
     {
+     "name": "Fabian Lysell",
+     "page": "spelare/fabian-lysell/",
+     "team": "Avalanche"
+    },
+    {
      "name": "Gabriel Landeskog",
      "page": "spelare/gabriel-landeskog/",
      "team": "Avalanche"
@@ -8531,6 +8540,14 @@
    "sport": "Ishockey",
    "start": "2026-12-17T02:00:00Z",
    "swedes": [
+    {
+     "name": "Fabian Lysell",
+     "page": "spelare/fabian-lysell/",
+     "stats": {
+      "kind": "dnp"
+     },
+     "team": "Avalanche"
+    },
     {
      "name": "Gabriel Landeskog",
      "page": "spelare/gabriel-landeskog/",
@@ -8694,6 +8711,11 @@
    "sport": "Ishockey",
    "start": "2026-12-21T01:00:00Z",
    "swedes": [
+    {
+     "name": "Fabian Lysell",
+     "page": "spelare/fabian-lysell/",
+     "team": "Avalanche"
+    },
     {
      "name": "Gabriel Landeskog",
      "page": "spelare/gabriel-landeskog/",
@@ -33457,6 +33479,26 @@
    "team_full": "Philadelphia Flyers",
    "team_page": "lag/philadelphia-flyers/",
    "wiki": null
+  },
+  "fabian-lysell": {
+   "competitions": [
+    "NHL"
+   ],
+   "key": "https://sv.wikipedia.org/wiki/Fabian_Lysell",
+   "last": {
+    "competition": "NHL",
+    "line": "Spelade inte",
+    "score": "5–3",
+    "start": "2026-12-17T02:00:00Z",
+    "title": "Colorado Avalanche – New York Islanders"
+   },
+   "last_seen": "2026-12-18",
+   "name": "Fabian Lysell",
+   "sport": "Ishockey",
+   "team": "Avalanche",
+   "team_full": "Colorado Avalanche",
+   "team_page": "lag/colorado-avalanche/",
+   "wiki": "https://sv.wikipedia.org/wiki/Fabian_Lysell"
   },
   "fabian-zetterlund": {
    "competitions": [

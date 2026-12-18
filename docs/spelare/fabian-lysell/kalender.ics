@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//patv.se//Svenskar på TV//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Fabian Lysell på TV – påTV
+X-WR-TIMEZONE:Europe/Stockholm
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Stockholm
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:nhl-2026020548@patv.se
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Stockholm:20261217T030000
+DTEND;TZID=Europe/Stockholm:20261217T060000
+SUMMARY:Colorado Avalanche – New York Islanders 5–3
+DESCRIPTION:NHL. Slutresultat 5–3. Svenskar: Fabian Lysell\, Gabriel Land
+ eskog\, Emil Heineman\, Pierre Engvall\, Simon Holmstrom\, Victor Eklund. 
+ https://patv.se/match/colorado-avalanche-new-york-islanders-16-dec/
+URL:https://patv.se/match/colorado-avalanche-new-york-islanders-16-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020565@patv.se
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Stockholm:20261219T030000
+DTEND;TZID=Europe/Stockholm:20261219T060000
+SUMMARY:Colorado Avalanche – Carolina Hurricanes (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Fabian Lysell\, Gabriel Landeskog. https://patv.se/match/colorado-ava
+ lanche-carolina-hurricanes-18-dec/
+URL:https://patv.se/match/colorado-avalanche-carolina-hurricanes-18-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020584@patv.se
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=Europe/Stockholm:20261221T020000
+DTEND;TZID=Europe/Stockholm:20261221T050000
+SUMMARY:Colorado Avalanche – Seattle Kraken (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Fabian Lysell\, Gabriel Landeskog\, Adam Larsson. https://patv.se/mat
+ ch/colorado-avalanche-seattle-kraken-20-dec/
+URL:https://patv.se/match/colorado-avalanche-seattle-kraken-20-dec/
+END:VEVENT
+END:VCALENDAR
