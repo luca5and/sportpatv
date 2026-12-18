@@ -393,29 +393,6 @@
    "score": null
   },
   {
-   "id": "562015",
-   "start": "2026-12-19T15:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 22,
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "home": {
-    "id": 68,
-    "name": "Norwich City FC",
-    "shortName": "Norwich",
-    "tla": "NOR"
-   },
-   "away": {
-    "id": 76,
-    "name": "Wolverhampton Wanderers FC",
-    "shortName": "Wolverhampton",
-    "tla": "WOL"
-   },
-   "score": null
-  },
-  {
    "id": "562017",
    "start": "2026-12-19T15:00:00Z",
    "status": "SCHEDULED",
@@ -485,7 +462,7 @@
    "score": null
   },
   {
-   "id": "562020",
+   "id": "562015",
    "start": "2026-12-19T15:00:00Z",
    "status": "SCHEDULED",
    "matchday": 22,
@@ -494,16 +471,16 @@
     "name": "Championship"
    },
    "home": {
-    "id": 340,
-    "name": "Southampton FC",
-    "shortName": "Southampton",
-    "tla": "SOU"
+    "id": 68,
+    "name": "Norwich City FC",
+    "shortName": "Norwich",
+    "tla": "NOR"
    },
    "away": {
-    "id": 59,
-    "name": "Blackburn Rovers FC",
-    "shortName": "Blackburn",
-    "tla": "BLA"
+    "id": 76,
+    "name": "Wolverhampton Wanderers FC",
+    "shortName": "Wolverhampton",
+    "tla": "WOL"
    },
    "score": null
   },
@@ -596,6 +573,29 @@
     "name": "Fulham FC",
     "shortName": "Fulham",
     "tla": "FUL"
+   },
+   "score": null
+  },
+  {
+   "id": "562020",
+   "start": "2026-12-19T15:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 22,
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "home": {
+    "id": 340,
+    "name": "Southampton FC",
+    "shortName": "Southampton",
+    "tla": "SOU"
+   },
+   "away": {
+    "id": 59,
+    "name": "Blackburn Rovers FC",
+    "shortName": "Blackburn",
+    "tla": "BLA"
    },
    "score": null
   },
