@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020344@patv.se
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Stockholm:20261119T013000
-DTEND;TZID=Europe/Stockholm:20261119T043000
-SUMMARY:Detroit Red Wings – Boston Bruins 1–4
-DESCRIPTION:NHL. Slutresultat 1–4. Svenskar: Albert Johansson\, Andreas E
- nglund\, Anton Johansson\, Lucas Raymond\, Viktor Arvidsson\, William Wall
- inder\, Elias Lindholm\, Hampus Lindholm. https://patv.se/match/detroit-re
- d-wings-boston-bruins-18-nov/
-URL:https://patv.se/match/detroit-red-wings-boston-bruins-18-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020367@patv.se
 DTSTAMP:20261122T000000Z
 DTSTART;TZID=Europe/Stockholm:20261122T010000
