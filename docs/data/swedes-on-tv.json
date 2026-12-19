@@ -1,144 +1,6 @@
 {
- "generated": "2026-12-19T10:27+00:00",
+ "generated": "2026-12-19T16:00+00:00",
  "events": [
-  {
-   "id": "560695",
-   "sport": "Fotboll",
-   "competition": "Premier League",
-   "start": "2026-12-19T12:30:00Z",
-   "title": "Brentford – Newcastle",
-   "swedes": [
-    {
-     "name": "Anthony Elanga",
-     "team": "Newcastle",
-     "url": "https://sv.wikipedia.org/wiki/Anthony_Elanga",
-     "page": "spelare/anthony-elanga/"
-    }
-   ],
-   "tv": {
-    "status": "likely",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://hurbra.se/premier-league-prime-video-2026-2027/",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Brentford",
-     "page": "lag/brentford/"
-    },
-    {
-     "name": "Newcastle",
-     "page": "lag/newcastle/"
-    }
-   ],
-   "page": "match/brentford-newcastle-19-dec/"
-  },
-  {
-   "id": "562014",
-   "sport": "Fotboll",
-   "competition": "Championship",
-   "start": "2026-12-19T12:30:00Z",
-   "title": "Bristol City – Cardiff",
-   "swedes": [
-    {
-     "name": "Noah Eile",
-     "team": "Bristol City",
-     "url": "https://sv.wikipedia.org/wiki/Noah_Eile",
-     "page": "spelare/noah-eile/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://www.sportbusiness.com/geography/sweden/",
-    "note": "Alla matcher i turneringen sänds här"
-   },
-   "teams": [
-    {
-     "name": "Bristol City",
-     "page": "lag/bristol-city/"
-    },
-    {
-     "name": "Cardiff",
-     "page": "lag/cardiff/"
-    }
-   ],
-   "page": "match/bristol-city-cardiff-19-dec/"
-  },
-  {
-   "id": "562023",
-   "sport": "Fotboll",
-   "competition": "Championship",
-   "start": "2026-12-19T12:30:00Z",
-   "title": "Swansea – Preston NE",
-   "swedes": [
-    {
-     "name": "Melker Widell",
-     "team": "Swansea",
-     "url": "https://sv.wikipedia.org/wiki/Melker_Widell",
-     "page": "spelare/melker-widell/"
-    },
-    {
-     "name": "Jusef Erabi",
-     "team": "Preston NE",
-     "url": "https://sv.wikipedia.org/wiki/Jusef_Erabi",
-     "page": "spelare/jusef-erabi/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://www.sportbusiness.com/geography/sweden/",
-    "note": "Alla matcher i turneringen sänds här"
-   },
-   "teams": [
-    {
-     "name": "Swansea",
-     "page": "lag/swansea/"
-    },
-    {
-     "name": "Preston NE",
-     "page": "lag/preston-ne/"
-    }
-   ],
-   "page": "match/swansea-preston-ne-19-dec/"
-  },
-  {
-   "id": "564797",
-   "sport": "Fotboll",
-   "competition": "La Liga",
-   "start": "2026-12-19T13:00:00Z",
-   "title": "Sevilla FC – Santander",
-   "swedes": [
-    {
-     "name": "Simon Eriksson",
-     "team": "Santander",
-     "url": null,
-     "page": "spelare/simon-eriksson/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Disney+",
-    "channel": null,
-    "source": "https://hurbra.se/la-liga-pa-disney-plus-2026-2027/",
-    "note": "Alla matcher i turneringen sänds här"
-   },
-   "teams": [
-    {
-     "name": "Sevilla FC",
-     "page": "lag/sevilla-fc/"
-    },
-    {
-     "name": "Santander",
-     "page": "lag/santander/"
-    }
-   ],
-   "page": "match/sevilla-fc-santander-19-dec/"
-  },
   {
    "id": "558480",
    "sport": "Fotboll",
@@ -2149,12 +2011,6 @@
    "start": "2026-12-21T01:00:00Z",
    "title": "Colorado Avalanche – Seattle Kraken",
    "swedes": [
-    {
-     "name": "Fabian Lysell",
-     "team": "Avalanche",
-     "url": "https://sv.wikipedia.org/wiki/Fabian_Lysell",
-     "page": "spelare/fabian-lysell/"
-    },
     {
      "name": "Gabriel Landeskog",
      "team": "Avalanche",
@@ -4524,21 +4380,6 @@
    "score": "3–4 efter förlängning",
    "swedes": [
     {
-     "name": "Fabian Lysell",
-     "team": "Avalanche",
-     "url": "https://sv.wikipedia.org/wiki/Fabian_Lysell",
-     "stats": {
-      "assists": 0,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": 0,
-      "points": 0,
-      "shots": 1,
-      "toi": "06:51"
-     },
-     "page": "spelare/fabian-lysell/"
-    },
-    {
      "name": "Gabriel Landeskog",
      "team": "Avalanche",
      "url": "https://sv.wikipedia.org/wiki/Gabriel_Landeskog",
@@ -4679,6 +4520,120 @@
     }
    ],
    "page": "match/vegas-golden-knights-new-york-islanders-18-dec/"
+  },
+  {
+   "id": "560695",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-19T12:30:00Z",
+   "title": "Brentford – Newcastle",
+   "score": "1–4",
+   "swedes": [
+    {
+     "name": "Anthony Elanga",
+     "team": "Newcastle",
+     "url": "https://sv.wikipedia.org/wiki/Anthony_Elanga",
+     "page": "spelare/anthony-elanga/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Brentford",
+     "page": "lag/brentford/"
+    },
+    {
+     "name": "Newcastle",
+     "page": "lag/newcastle/"
+    }
+   ],
+   "page": "match/brentford-newcastle-19-dec/"
+  },
+  {
+   "id": "562014",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2026-12-19T12:30:00Z",
+   "title": "Bristol City – Cardiff",
+   "score": "1–4",
+   "swedes": [
+    {
+     "name": "Noah Eile",
+     "team": "Bristol City",
+     "url": "https://sv.wikipedia.org/wiki/Noah_Eile",
+     "page": "spelare/noah-eile/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Bristol City",
+     "page": "lag/bristol-city/"
+    },
+    {
+     "name": "Cardiff",
+     "page": "lag/cardiff/"
+    }
+   ],
+   "page": "match/bristol-city-cardiff-19-dec/"
+  },
+  {
+   "id": "562023",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2026-12-19T12:30:00Z",
+   "title": "Swansea – Preston NE",
+   "score": "1–1",
+   "swedes": [
+    {
+     "name": "Melker Widell",
+     "team": "Swansea",
+     "url": "https://sv.wikipedia.org/wiki/Melker_Widell",
+     "page": "spelare/melker-widell/"
+    },
+    {
+     "name": "Jusef Erabi",
+     "team": "Preston NE",
+     "url": "https://sv.wikipedia.org/wiki/Jusef_Erabi",
+     "page": "spelare/jusef-erabi/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Swansea",
+     "page": "lag/swansea/"
+    },
+    {
+     "name": "Preston NE",
+     "page": "lag/preston-ne/"
+    }
+   ],
+   "page": "match/swansea-preston-ne-19-dec/"
+  },
+  {
+   "id": "564797",
+   "sport": "Fotboll",
+   "competition": "La Liga",
+   "start": "2026-12-19T13:00:00Z",
+   "title": "Sevilla FC – Santander",
+   "score": "4–0",
+   "swedes": [
+    {
+     "name": "Simon Eriksson",
+     "team": "Santander",
+     "url": null,
+     "page": "spelare/simon-eriksson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Sevilla FC",
+     "page": "lag/sevilla-fc/"
+    },
+    {
+     "name": "Santander",
+     "page": "lag/santander/"
+    }
+   ],
+   "page": "match/sevilla-fc-santander-19-dec/"
   }
  ]
 }
