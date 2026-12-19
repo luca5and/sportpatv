@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-18",
+ "fetched": "2026-12-19",
  "matches": [
   {
    "id": "558482",
@@ -393,6 +393,29 @@
    "score": null
   },
   {
+   "id": "562018",
+   "start": "2026-12-19T15:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 22,
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "home": {
+    "id": 342,
+    "name": "Derby County FC",
+    "shortName": "Derby County",
+    "tla": "DER"
+   },
+   "away": {
+    "id": 1126,
+    "name": "Lincoln City FC",
+    "shortName": "Lincoln City",
+    "tla": "LIN"
+   },
+   "score": null
+  },
+  {
    "id": "560696",
    "start": "2026-12-19T15:00:00Z",
    "status": "TIMED",
@@ -485,7 +508,7 @@
    "score": null
   },
   {
-   "id": "562018",
+   "id": "562013",
    "start": "2026-12-19T15:00:00Z",
    "status": "SCHEDULED",
    "matchday": 22,
@@ -494,16 +517,16 @@
     "name": "Championship"
    },
    "home": {
-    "id": 342,
-    "name": "Derby County FC",
-    "shortName": "Derby County",
-    "tla": "DER"
+    "id": 343,
+    "name": "Middlesbrough FC",
+    "shortName": "Middlesbrough",
+    "tla": "MID"
    },
    "away": {
-    "id": 1126,
-    "name": "Lincoln City FC",
-    "shortName": "Lincoln City",
-    "tla": "LIN"
+    "id": 325,
+    "name": "Portsmouth FC",
+    "shortName": "Portsmouth",
+    "tla": "POR"
    },
    "score": null
   },
@@ -577,29 +600,6 @@
    "score": null
   },
   {
-   "id": "562013",
-   "start": "2026-12-19T15:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 22,
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "home": {
-    "id": 343,
-    "name": "Middlesbrough FC",
-    "shortName": "Middlesbrough",
-    "tla": "MID"
-   },
-   "away": {
-    "id": 325,
-    "name": "Portsmouth FC",
-    "shortName": "Portsmouth",
-    "tla": "POR"
-   },
-   "score": null
-  },
-  {
    "id": "564791",
    "start": "2026-12-19T15:15:00Z",
    "status": "TIMED",
@@ -669,29 +669,6 @@
    "score": null
   },
   {
-   "id": "565898",
-   "start": "2026-12-19T17:30:00Z",
-   "status": "TIMED",
-   "matchday": 14,
-   "competition": {
-    "code": "BL1",
-    "name": "Bundesliga"
-   },
-   "home": {
-    "id": 721,
-    "name": "RB Leipzig",
-    "shortName": "RB Leipzig",
-    "tla": "RBL"
-   },
-   "away": {
-    "id": 4,
-    "name": "Borussia Dortmund",
-    "shortName": "Dortmund",
-    "tla": "BVB"
-   },
-   "score": null
-  },
-  {
    "id": "560700",
    "start": "2026-12-19T17:30:00Z",
    "status": "TIMED",
@@ -711,6 +688,29 @@
     "name": "Tottenham Hotspur FC",
     "shortName": "Tottenham",
     "tla": "TOT"
+   },
+   "score": null
+  },
+  {
+   "id": "565898",
+   "start": "2026-12-19T17:30:00Z",
+   "status": "TIMED",
+   "matchday": 14,
+   "competition": {
+    "code": "BL1",
+    "name": "Bundesliga"
+   },
+   "home": {
+    "id": 721,
+    "name": "RB Leipzig",
+    "shortName": "RB Leipzig",
+    "tla": "RBL"
+   },
+   "away": {
+    "id": 4,
+    "name": "Borussia Dortmund",
+    "shortName": "Dortmund",
+    "tla": "BVB"
    },
    "score": null
   },
@@ -991,29 +991,6 @@
    "score": null
   },
   {
-   "id": "560694",
-   "start": "2026-12-20T14:00:00Z",
-   "status": "TIMED",
-   "matchday": 16,
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "home": {
-    "id": 351,
-    "name": "Nottingham Forest FC",
-    "shortName": "Nottingham",
-    "tla": "NOT"
-   },
-   "away": {
-    "id": 62,
-    "name": "Everton FC",
-    "shortName": "Everton",
-    "tla": "EVE"
-   },
-   "score": null
-  },
-  {
    "id": "558487",
    "start": "2026-12-20T14:00:00Z",
    "status": "TIMED",
@@ -1033,6 +1010,29 @@
     "name": "Cagliari Calcio",
     "shortName": "Cagliari",
     "tla": "CAG"
+   },
+   "score": null
+  },
+  {
+   "id": "560694",
+   "start": "2026-12-20T14:00:00Z",
+   "status": "TIMED",
+   "matchday": 16,
+   "competition": {
+    "code": "PL",
+    "name": "Premier League"
+   },
+   "home": {
+    "id": 351,
+    "name": "Nottingham Forest FC",
+    "shortName": "Nottingham",
+    "tla": "NOT"
+   },
+   "away": {
+    "id": 62,
+    "name": "Everton FC",
+    "shortName": "Everton",
+    "tla": "EVE"
    },
    "score": null
   },
@@ -1474,29 +1474,6 @@
    "score": null
   },
   {
-   "id": "560701",
-   "start": "2026-12-21T20:00:00Z",
-   "status": "TIMED",
-   "matchday": 16,
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "home": {
-    "id": 61,
-    "name": "Chelsea FC",
-    "shortName": "Chelsea",
-    "tla": "CHE"
-   },
-   "away": {
-    "id": 58,
-    "name": "Aston Villa FC",
-    "shortName": "Aston Villa",
-    "tla": "AVL"
-   },
-   "score": null
-  },
-  {
    "id": "564788",
    "start": "2026-12-21T20:00:00Z",
    "status": "TIMED",
@@ -1516,6 +1493,29 @@
     "name": "Real Betis Balompié",
     "shortName": "Real Betis",
     "tla": "BET"
+   },
+   "score": null
+  },
+  {
+   "id": "560701",
+   "start": "2026-12-21T20:00:00Z",
+   "status": "TIMED",
+   "matchday": 16,
+   "competition": {
+    "code": "PL",
+    "name": "Premier League"
+   },
+   "home": {
+    "id": 61,
+    "name": "Chelsea FC",
+    "shortName": "Chelsea",
+    "tla": "CHE"
+   },
+   "away": {
+    "id": 58,
+    "name": "Aston Villa FC",
+    "shortName": "Aston Villa",
+    "tla": "AVL"
    },
    "score": null
   },
