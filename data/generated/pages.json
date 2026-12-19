@@ -702,7 +702,7 @@
   },
   "lag/telstar/": {
    "date": "2026-12-19",
-   "hash": "0815082b1c768a5420bc7da26a3830094af47ab2"
+   "hash": "a52cf467a7a3f8417bd51d8e8dcabd9c8d67f467"
   },
   "lag/torino/": {
    "date": "2026-11-21",
@@ -798,7 +798,7 @@
   },
   "lag/willem-ii/": {
    "date": "2026-12-19",
-   "hash": "d409f193fb561c65a486184dc5ccb85b2fdb2c5e"
+   "hash": "57a492f068c45fba7ea8cf754767e7ccb9582fb9"
   },
   "lag/winnipeg-jets/": {
    "date": "2026-12-16",
@@ -2457,8 +2457,8 @@
    "hash": "00345fd8af6c44d0cc913f7fc18ff391e7ee7971"
   },
   "match/telstar-willem-ii-18-dec/": {
-   "date": "2026-12-12",
-   "hash": "726ee4830c3059ebe2acadb8658b806bd50a9290"
+   "date": "2026-12-19",
+   "hash": "651af46a52c9a417e4cbd834cf2b4beb94f1ed4d"
   },
   "match/toronto-maple-leafs-anaheim-ducks-13-dec/": {
    "date": "2026-12-14",
@@ -2814,7 +2814,7 @@
   },
   "spelare/armin-culum/": {
    "date": "2026-12-19",
-   "hash": "fa344f6da8c6ee92303ccc047e583f078b14ca09"
+   "hash": "bc9d5902508a521a367a793c5a42026b9a441ebb"
   },
   "spelare/arvid-soderblom/": {
    "date": "2026-11-21",
@@ -28298,7 +28298,8 @@
   "telstar-willem-ii-18-dec": {
    "competition": "Eredivisie",
    "id": "558794",
-   "last_seen": "2026-12-18",
+   "last_seen": "2026-12-19",
+   "score": "2–0",
    "sport": "Fotboll",
    "start": "2026-12-18T19:00:00Z",
    "swedes": [
@@ -33350,9 +33351,9 @@
    "key": "https://en.wikipedia.org/wiki/Armin_%C4%86ulum",
    "last": {
     "competition": "Eredivisie",
-    "score": "0–0",
-    "start": "2026-12-13T13:30:00Z",
-    "title": "Willem II – Den Haag"
+    "score": "2–0",
+    "start": "2026-12-18T19:00:00Z",
+    "title": "Telstar – Willem II"
    },
    "last_seen": "2026-12-18",
    "name": "Armin Ćulum",
@@ -38221,9 +38222,9 @@
    "key": "Fotboll|Telstar",
    "last": {
     "competition": "Eredivisie",
-    "score": "1–1",
-    "start": "2026-12-04T19:00:00Z",
-    "title": "Telstar – Groningen"
+    "score": "2–0",
+    "start": "2026-12-18T19:00:00Z",
+    "title": "Telstar – Willem II"
    },
    "last_seen": "2026-12-18",
    "name": "Telstar",
@@ -38545,9 +38546,9 @@
    "key": "Fotboll|Willem II",
    "last": {
     "competition": "Eredivisie",
-    "score": "0–0",
-    "start": "2026-12-13T13:30:00Z",
-    "title": "Willem II – Den Haag"
+    "score": "2–0",
+    "start": "2026-12-18T19:00:00Z",
+    "title": "Telstar – Willem II"
    },
    "last_seen": "2026-12-18",
    "name": "Willem II",
