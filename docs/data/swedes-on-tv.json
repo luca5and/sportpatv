@@ -1,291 +1,6 @@
 {
- "generated": "2026-12-20T12:50+00:00",
+ "generated": "2026-12-20T16:17+00:00",
  "events": [
-  {
-   "id": "558484",
-   "sport": "Fotboll",
-   "competition": "Serie A",
-   "start": "2026-12-20T11:30:00Z",
-   "title": "Fiorentina – Bologna",
-   "swedes": [
-    {
-     "name": "Alieu Njie",
-     "team": "Fiorentina",
-     "url": "https://sv.wikipedia.org/wiki/Alieu_Njie",
-     "page": "spelare/alieu-njie/"
-    },
-    {
-     "name": "Emil Holm",
-     "team": "Bologna",
-     "url": "https://sv.wikipedia.org/wiki/Emil_Holm",
-     "page": "spelare/emil-holm/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "TV4 Play",
-    "channel": null,
-    "source": "https://www.sportbusiness.com/news/swedens-tv4-retains-serie-a-after-laliga-loss/",
-    "note": "Alla matcher i turneringen sänds här"
-   },
-   "teams": [
-    {
-     "name": "Fiorentina",
-     "page": "lag/fiorentina/"
-    },
-    {
-     "name": "Bologna",
-     "page": "lag/bologna/"
-    }
-   ],
-   "page": "match/fiorentina-bologna-20-dec/"
-  },
-  {
-   "id": "nhl-2026020577",
-   "sport": "Ishockey",
-   "competition": "NHL",
-   "start": "2026-12-20T13:00:00Z",
-   "title": "Chicago Blackhawks – Ottawa Senators",
-   "swedes": [
-    {
-     "name": "Anton Frondell",
-     "team": "Blackhawks",
-     "url": "https://sv.wikipedia.org/wiki/Anton_Frondell",
-     "page": "spelare/anton-frondell/"
-    },
-    {
-     "name": "André Burakovsky",
-     "team": "Senators",
-     "url": "https://sv.wikipedia.org/wiki/Andr%C3%A9_Burakovsky",
-     "page": "spelare/andre-burakovsky/"
-    },
-    {
-     "name": "Fabian Zetterlund",
-     "team": "Senators",
-     "url": "https://sv.wikipedia.org/wiki/Fabian_Zetterlund",
-     "page": "spelare/fabian-zetterlund/"
-    },
-    {
-     "name": "Linus Ullmark",
-     "team": "Senators",
-     "url": "https://sv.wikipedia.org/wiki/Linus_Ullmark",
-     "page": "spelare/linus-ullmark/"
-    },
-    {
-     "name": "Samuel Ersson",
-     "team": "Senators",
-     "url": "https://sv.wikipedia.org/wiki/Samuel_Ersson",
-     "page": "spelare/samuel-ersson/"
-    },
-    {
-     "name": "William Eklund",
-     "team": "Senators",
-     "url": "https://sv.wikipedia.org/wiki/William_Eklund",
-     "page": "spelare/william-eklund/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Disney+",
-    "channel": null,
-    "source": "https://hurbra.se/ishockey-pa-tv-vecka-51-2026/",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Chicago Blackhawks",
-     "page": "lag/chicago-blackhawks/"
-    },
-    {
-     "name": "Ottawa Senators",
-     "page": "lag/ottawa-senators/"
-    }
-   ],
-   "page": "match/chicago-blackhawks-ottawa-senators-20-dec/"
-  },
-  {
-   "id": "564795",
-   "sport": "Fotboll",
-   "competition": "La Liga",
-   "start": "2026-12-20T13:00:00Z",
-   "title": "Rayo Vallecano – Málaga",
-   "swedes": [
-    {
-     "name": "Jens Cajuste",
-     "team": "Málaga",
-     "url": "https://sv.wikipedia.org/wiki/Jens_Cajuste",
-     "page": "spelare/jens-cajuste/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Disney+",
-    "channel": null,
-    "source": "https://hurbra.se/la-liga-pa-disney-plus-2026-2027/",
-    "note": "Alla matcher i turneringen sänds här"
-   },
-   "teams": [
-    {
-     "name": "Rayo Vallecano",
-     "page": "lag/rayo-vallecano/"
-    },
-    {
-     "name": "Málaga",
-     "page": "lag/malaga/"
-    }
-   ],
-   "page": "match/rayo-vallecano-malaga-20-dec/"
-  },
-  {
-   "id": "558792",
-   "sport": "Fotboll",
-   "competition": "Eredivisie",
-   "start": "2026-12-20T13:30:00Z",
-   "title": "Cambuur – Groningen",
-   "swedes": [
-    {
-     "name": "Alvin Nordin",
-     "team": "Groningen",
-     "url": "https://sv.wikipedia.org/wiki/Alvin_Nordin",
-     "page": "spelare/alvin-nordin/"
-    },
-    {
-     "name": "Elvis van der Laan",
-     "team": "Groningen",
-     "url": "https://sv.wikipedia.org/wiki/Elvis_van_der_Laan",
-     "page": "spelare/elvis-van-der-laan/"
-    },
-    {
-     "name": "Jacob Ondrejka",
-     "team": "Groningen",
-     "url": "https://sv.wikipedia.org/wiki/Jacob_Ondrejka",
-     "page": "spelare/jacob-ondrejka/"
-    },
-    {
-     "name": "Malcolm Jeng",
-     "team": "Groningen",
-     "url": "https://sv.wikipedia.org/wiki/Malcolm_Jeng",
-     "page": "spelare/malcolm-jeng/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://cybernews.com/stream-online/how-to-watch-dutch-eredivisie-2026-27/",
-    "note": "Alla matcher i turneringen sänds här"
-   },
-   "teams": [
-    {
-     "name": "Cambuur",
-     "page": "lag/cambuur/"
-    },
-    {
-     "name": "Groningen",
-     "page": "lag/groningen/"
-    }
-   ],
-   "page": "match/cambuur-groningen-20-dec/"
-  },
-  {
-   "id": "560693",
-   "sport": "Fotboll",
-   "competition": "Premier League",
-   "start": "2026-12-20T14:00:00Z",
-   "title": "Brighton Hove – Ipswich Town",
-   "swedes": [
-    {
-     "name": "Yasin Ayari",
-     "team": "Brighton Hove",
-     "url": "https://sv.wikipedia.org/wiki/Yasin_Ayari",
-     "page": "spelare/yasin-ayari/"
-    }
-   ],
-   "tv": {
-    "status": "likely",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://hurbra.se/premier-league-prime-video-2026-2027/",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Brighton Hove",
-     "page": "lag/brighton-hove/"
-    },
-    {
-     "name": "Ipswich Town",
-     "page": "lag/ipswich-town/"
-    }
-   ],
-   "page": "match/brighton-hove-ipswich-town-20-dec/"
-  },
-  {
-   "id": "560697",
-   "sport": "Fotboll",
-   "competition": "Premier League",
-   "start": "2026-12-20T14:00:00Z",
-   "title": "Sunderland – Crystal Palace",
-   "swedes": [
-    {
-     "name": "Melker Ellborg",
-     "team": "Sunderland",
-     "url": "https://sv.wikipedia.org/wiki/Melker_Ellborg",
-     "page": "spelare/melker-ellborg/"
-    }
-   ],
-   "tv": {
-    "status": "likely",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://hurbra.se/premier-league-prime-video-2026-2027/",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Sunderland",
-     "page": "lag/sunderland/"
-    },
-    {
-     "name": "Crystal Palace",
-     "page": "lag/crystal-palace/"
-    }
-   ],
-   "page": "match/sunderland-crystal-palace-20-dec/"
-  },
-  {
-   "id": "558488",
-   "sport": "Fotboll",
-   "competition": "Serie A",
-   "start": "2026-12-20T14:00:00Z",
-   "title": "Venezia FC – Monza",
-   "swedes": [
-    {
-     "name": "Noel Törnqvist",
-     "team": "Monza",
-     "url": "https://sv.wikipedia.org/wiki/Noel_T%C3%B6rnqvist",
-     "page": "spelare/noel-tornqvist/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "TV4 Play",
-    "channel": null,
-    "source": "https://www.sportbusiness.com/news/swedens-tv4-retains-serie-a-after-laliga-loss/",
-    "note": "Alla matcher i turneringen sänds här"
-   },
-   "teams": [
-    {
-     "name": "Venezia FC",
-     "page": "lag/venezia-fc/"
-    },
-    {
-     "name": "Monza",
-     "page": "lag/monza/"
-    }
-   ],
-   "page": "match/venezia-fc-monza-20-dec/"
-  },
   {
    "id": "564794",
    "sport": "Fotboll",
@@ -1379,12 +1094,6 @@
      "team": "Blue Jackets",
      "url": "https://sv.wikipedia.org/wiki/Isac_Lundestr%C3%B6m",
      "page": "spelare/isac-lundestrom/"
-    },
-    {
-     "name": "Adam Engström",
-     "team": "Canadiens",
-     "url": "https://sv.wikipedia.org/wiki/Adam_Engstr%C3%B6m",
-     "page": "spelare/adam-engstrom/"
     },
     {
      "name": "Oliver Kapanen",
@@ -2744,12 +2453,6 @@
    "title": "Montréal Canadiens – Toronto Maple Leafs",
    "swedes": [
     {
-     "name": "Adam Engström",
-     "team": "Canadiens",
-     "url": "https://sv.wikipedia.org/wiki/Adam_Engstr%C3%B6m",
-     "page": "spelare/adam-engstrom/"
-    },
-    {
      "name": "Oliver Kapanen",
      "team": "Canadiens",
      "url": null,
@@ -3564,15 +3267,6 @@
       "toi": "23:28"
      },
      "page": "spelare/rasmus-dahlin/"
-    },
-    {
-     "name": "Adam Engstrom",
-     "team": "Canadiens",
-     "url": "https://sv.wikipedia.org/wiki/Adam_Engstr%C3%B6m",
-     "stats": {
-      "kind": "dnp"
-     },
-     "page": "spelare/adam-engstrom/"
     },
     {
      "name": "Oliver Kapanen",
@@ -4769,21 +4463,6 @@
      "page": "spelare/jonas-brodin/"
     },
     {
-     "name": "Adam Engstrom",
-     "team": "Canadiens",
-     "url": "https://sv.wikipedia.org/wiki/Adam_Engstr%C3%B6m",
-     "stats": {
-      "assists": 0,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": 1,
-      "points": 0,
-      "shots": 0,
-      "toi": "07:52"
-     },
-     "page": "spelare/adam-engstrom/"
-    },
-    {
      "name": "Oliver Kapanen",
      "team": "Canadiens",
      "url": null,
@@ -5224,6 +4903,291 @@
     }
    ],
    "page": "match/vancouver-canucks-san-jose-sharks-19-dec/"
+  },
+  {
+   "id": "558484",
+   "sport": "Fotboll",
+   "competition": "Serie A",
+   "start": "2026-12-20T11:30:00Z",
+   "title": "Fiorentina – Bologna",
+   "score": "1–3",
+   "swedes": [
+    {
+     "name": "Alieu Njie",
+     "team": "Fiorentina",
+     "url": "https://sv.wikipedia.org/wiki/Alieu_Njie",
+     "page": "spelare/alieu-njie/"
+    },
+    {
+     "name": "Emil Holm",
+     "team": "Bologna",
+     "url": "https://sv.wikipedia.org/wiki/Emil_Holm",
+     "page": "spelare/emil-holm/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Fiorentina",
+     "page": "lag/fiorentina/"
+    },
+    {
+     "name": "Bologna",
+     "page": "lag/bologna/"
+    }
+   ],
+   "page": "match/fiorentina-bologna-20-dec/"
+  },
+  {
+   "id": "nhl-2026020577",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-20T13:00:00Z",
+   "title": "Chicago Blackhawks – Ottawa Senators",
+   "score": "2–5",
+   "swedes": [
+    {
+     "name": "Anton Frondell",
+     "team": "Blackhawks",
+     "url": "https://sv.wikipedia.org/wiki/Anton_Frondell",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 0,
+      "shots": 4,
+      "toi": "19:45"
+     },
+     "page": "spelare/anton-frondell/"
+    },
+    {
+     "name": "Andre Burakovsky",
+     "team": "Senators",
+     "url": "https://sv.wikipedia.org/wiki/Andr%C3%A9_Burakovsky",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "12:30"
+     },
+     "page": "spelare/andre-burakovsky/"
+    },
+    {
+     "name": "Fabian Zetterlund",
+     "team": "Senators",
+     "url": "https://sv.wikipedia.org/wiki/Fabian_Zetterlund",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 1,
+      "shots": 1,
+      "toi": "11:03"
+     },
+     "page": "spelare/fabian-zetterlund/"
+    },
+    {
+     "name": "Linus Ullmark",
+     "team": "Senators",
+     "url": "https://sv.wikipedia.org/wiki/Linus_Ullmark",
+     "stats": {
+      "decision": "W",
+      "goalsAgainst": 2,
+      "kind": "goalie",
+      "savePctg": 0.931034,
+      "saves": 27,
+      "shotsAgainst": 29,
+      "toi": "59:53"
+     },
+     "page": "spelare/linus-ullmark/"
+    },
+    {
+     "name": "Samuel Ersson",
+     "team": "Senators",
+     "url": "https://sv.wikipedia.org/wiki/Samuel_Ersson",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/samuel-ersson/"
+    },
+    {
+     "name": "William Eklund",
+     "team": "Senators",
+     "url": "https://sv.wikipedia.org/wiki/William_Eklund",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/william-eklund/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Chicago Blackhawks",
+     "page": "lag/chicago-blackhawks/"
+    },
+    {
+     "name": "Ottawa Senators",
+     "page": "lag/ottawa-senators/"
+    }
+   ],
+   "page": "match/chicago-blackhawks-ottawa-senators-20-dec/"
+  },
+  {
+   "id": "564795",
+   "sport": "Fotboll",
+   "competition": "La Liga",
+   "start": "2026-12-20T13:00:00Z",
+   "title": "Rayo Vallecano – Málaga",
+   "score": "3–2",
+   "swedes": [
+    {
+     "name": "Jens Cajuste",
+     "team": "Málaga",
+     "url": "https://sv.wikipedia.org/wiki/Jens_Cajuste",
+     "page": "spelare/jens-cajuste/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Rayo Vallecano",
+     "page": "lag/rayo-vallecano/"
+    },
+    {
+     "name": "Málaga",
+     "page": "lag/malaga/"
+    }
+   ],
+   "page": "match/rayo-vallecano-malaga-20-dec/"
+  },
+  {
+   "id": "558792",
+   "sport": "Fotboll",
+   "competition": "Eredivisie",
+   "start": "2026-12-20T13:30:00Z",
+   "title": "Cambuur – Groningen",
+   "score": "1–2",
+   "swedes": [
+    {
+     "name": "Alvin Nordin",
+     "team": "Groningen",
+     "url": "https://sv.wikipedia.org/wiki/Alvin_Nordin",
+     "page": "spelare/alvin-nordin/"
+    },
+    {
+     "name": "Elvis Van Der Laan",
+     "team": "Groningen",
+     "url": "https://sv.wikipedia.org/wiki/Elvis_van_der_Laan",
+     "page": "spelare/elvis-van-der-laan/"
+    },
+    {
+     "name": "Jacob Ondrejka",
+     "team": "Groningen",
+     "url": "https://sv.wikipedia.org/wiki/Jacob_Ondrejka",
+     "page": "spelare/jacob-ondrejka/"
+    },
+    {
+     "name": "Malcolm Jeng",
+     "team": "Groningen",
+     "url": "https://sv.wikipedia.org/wiki/Malcolm_Jeng",
+     "page": "spelare/malcolm-jeng/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Cambuur",
+     "page": "lag/cambuur/"
+    },
+    {
+     "name": "Groningen",
+     "page": "lag/groningen/"
+    }
+   ],
+   "page": "match/cambuur-groningen-20-dec/"
+  },
+  {
+   "id": "560693",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-20T14:00:00Z",
+   "title": "Brighton Hove – Ipswich Town",
+   "score": "4–0",
+   "swedes": [
+    {
+     "name": "Yasin Ayari",
+     "team": "Brighton Hove",
+     "url": "https://sv.wikipedia.org/wiki/Yasin_Ayari",
+     "page": "spelare/yasin-ayari/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Brighton Hove",
+     "page": "lag/brighton-hove/"
+    },
+    {
+     "name": "Ipswich Town",
+     "page": "lag/ipswich-town/"
+    }
+   ],
+   "page": "match/brighton-hove-ipswich-town-20-dec/"
+  },
+  {
+   "id": "560697",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-20T14:00:00Z",
+   "title": "Sunderland – Crystal Palace",
+   "score": "2–2",
+   "swedes": [
+    {
+     "name": "Melker Ellborg",
+     "team": "Sunderland",
+     "url": "https://sv.wikipedia.org/wiki/Melker_Ellborg",
+     "page": "spelare/melker-ellborg/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Sunderland",
+     "page": "lag/sunderland/"
+    },
+    {
+     "name": "Crystal Palace",
+     "page": "lag/crystal-palace/"
+    }
+   ],
+   "page": "match/sunderland-crystal-palace-20-dec/"
+  },
+  {
+   "id": "558488",
+   "sport": "Fotboll",
+   "competition": "Serie A",
+   "start": "2026-12-20T14:00:00Z",
+   "title": "Venezia FC – Monza",
+   "score": "1–2",
+   "swedes": [
+    {
+     "name": "Noel Törnqvist",
+     "team": "Monza",
+     "url": "https://sv.wikipedia.org/wiki/Noel_T%C3%B6rnqvist",
+     "page": "spelare/noel-tornqvist/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Venezia FC",
+     "page": "lag/venezia-fc/"
+    },
+    {
+     "name": "Monza",
+     "page": "lag/monza/"
+    }
+   ],
+   "page": "match/venezia-fc-monza-20-dec/"
   }
  ]
 }
