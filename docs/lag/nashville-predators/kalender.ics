@@ -163,14 +163,13 @@ URL:https://patv.se/match/nashville-predators-seattle-kraken-15-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020561@patv.se
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;TZID=Europe/Stockholm:20261219T010000
 DTEND;TZID=Europe/Stockholm:20261219T040000
 SUMMARY:New York Rangers – Nashville Predators 1–5
-DESCRIPTION:NHL. Slutresultat 1–5. Svenskar: Anton Blidh\, Marcus Petters
- son\, Mika Zibanejad\, Adam Edstrom\, Adam Wilsby\, Filip Forsberg\, Nils 
- Hoglander. https://patv.se/match/new-york-rangers-nashville-predators-18-d
- ec/
+DESCRIPTION:NHL. Slutresultat 1–5. Svenskar: Marcus Pettersson\, Mika Zib
+ anejad\, Adam Edstrom\, Adam Wilsby\, Filip Forsberg\, Nils Hoglander. htt
+ ps://patv.se/match/new-york-rangers-nashville-predators-18-dec/
 URL:https://patv.se/match/new-york-rangers-nashville-predators-18-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -196,5 +195,18 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  s Salomonsson\, Isak Rosén\, Viggo Björck. https://patv.se/match/nashvil
  le-predators-winnipeg-jets-22-dec/
 URL:https://patv.se/match/nashville-predators-winnipeg-jets-22-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020607@patv.se
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Stockholm:20261227T010000
+DTEND;TZID=Europe/Stockholm:20261227T040000
+SUMMARY:Nashville Predators – Detroit Red Wings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils Höglander\, Albe
+ rt Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\, Viktor 
+ Arvidsson\, William Wallinder. https://patv.se/match/nashville-predators-d
+ etroit-red-wings-26-dec/
+URL:https://patv.se/match/nashville-predators-detroit-red-wings-26-dec/
 END:VEVENT
 END:VCALENDAR

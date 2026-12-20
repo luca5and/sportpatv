@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020354@patv.se
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Stockholm:20261120T010000
-DTEND;TZID=Europe/Stockholm:20261120T040000
-SUMMARY:Winnipeg Jets – New York Islanders 4–3 efter förlängning
-DESCRIPTION:NHL. Slutresultat 4–3 efter förlängning. Svenskar: Isak Ros
- en\, Viggo Björck\, Emil Heineman\, Simon Holmstrom\, Victor Eklund. http
- s://patv.se/match/winnipeg-jets-new-york-islanders-19-nov/
-URL:https://patv.se/match/winnipeg-jets-new-york-islanders-19-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020369@patv.se
 DTSTAMP:20261122T000000Z
 DTSTART;TZID=Europe/Stockholm:20261122T010000
@@ -183,13 +172,13 @@ URL:https://patv.se/match/st-louis-blues-winnipeg-jets-15-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020574@patv.se
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;TZID=Europe/Stockholm:20261220T010000
 DTEND;TZID=Europe/Stockholm:20261220T040000
-SUMMARY:Winnipeg Jets – Dallas Stars (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Elias Salomonsson\, Isak Rosén\, Viggo Björck\, Nils Lundkvist\, Os
- kar Bäck. https://patv.se/match/winnipeg-jets-dallas-stars-19-dec/
+SUMMARY:Winnipeg Jets – Dallas Stars 4–2
+DESCRIPTION:NHL. Slutresultat 4–2. Svenskar: Elias Salomonsson\, Isak Ros
+ en\, Viggo Björck\, Nils Lundkvist\, Oskar Bäck. https://patv.se/match/w
+ innipeg-jets-dallas-stars-19-dec/
 URL:https://patv.se/match/winnipeg-jets-dallas-stars-19-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -214,5 +203,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  s Salomonsson\, Isak Rosén\, Viggo Björck. https://patv.se/match/nashvil
  le-predators-winnipeg-jets-22-dec/
 URL:https://patv.se/match/nashville-predators-winnipeg-jets-22-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020608@patv.se
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Stockholm:20261227T010000
+DTEND;TZID=Europe/Stockholm:20261227T040000
+SUMMARY:Minnesota Wild – Winnipeg Jets (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Filip Gustavsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin
+ \, Elias Salomonsson\, Isak Rosén\, Viggo Björck. https://patv.se/match/
+ minnesota-wild-winnipeg-jets-26-dec/
+URL:https://patv.se/match/minnesota-wild-winnipeg-jets-26-dec/
 END:VEVENT
 END:VCALENDAR

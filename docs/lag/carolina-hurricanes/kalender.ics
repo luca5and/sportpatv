@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020352@patv.se
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Stockholm:20261120T010000
-DTEND;TZID=Europe/Stockholm:20261120T040000
-SUMMARY:Carolina Hurricanes – Montréal Canadiens 1–2 efter förlängni
- ng
-DESCRIPTION:NHL. Slutresultat 1–2 efter förlängning. Svenskar: Adam Eng
- strom\, Oliver Kapanen. https://patv.se/match/carolina-hurricanes-montreal
- -canadiens-19-nov/
-URL:https://patv.se/match/carolina-hurricanes-montreal-canadiens-19-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020359@patv.se
 DTSTAMP:20261122T000000Z
 DTSTART;TZID=Europe/Stockholm:20261121T190000
@@ -187,5 +175,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Rasmus Andersson\, Victor Olofsson\, William Karlsson. https://patv.s
  e/match/vegas-golden-knights-carolina-hurricanes-21-dec/
 URL:https://patv.se/match/vegas-golden-knights-carolina-hurricanes-21-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020606@patv.se
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Stockholm:20261227T010000
+DTEND;TZID=Europe/Stockholm:20261227T040000
+SUMMARY:Carolina Hurricanes – Pittsburgh Penguins (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elmer Söderblom\, Erik Karlsson\, Rickard Rakell. https://patv.se/ma
+ tch/carolina-hurricanes-pittsburgh-penguins-26-dec/
+URL:https://patv.se/match/carolina-hurricanes-pittsburgh-penguins-26-dec/
 END:VEVENT
 END:VCALENDAR

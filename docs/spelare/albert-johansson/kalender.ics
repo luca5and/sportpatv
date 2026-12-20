@@ -206,4 +206,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  /
 URL:https://patv.se/match/detroit-red-wings-toronto-maple-leafs-22-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020607@patv.se
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Stockholm:20261227T010000
+DTEND;TZID=Europe/Stockholm:20261227T040000
+SUMMARY:Nashville Predators – Detroit Red Wings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils Höglander\, Albe
+ rt Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\, Viktor 
+ Arvidsson\, William Wallinder. https://patv.se/match/nashville-predators-d
+ etroit-red-wings-26-dec/
+URL:https://patv.se/match/nashville-predators-detroit-red-wings-26-dec/
+END:VEVENT
 END:VCALENDAR

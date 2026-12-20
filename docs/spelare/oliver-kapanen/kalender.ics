@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020352@patv.se
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Stockholm:20261120T010000
-DTEND;TZID=Europe/Stockholm:20261120T040000
-SUMMARY:Carolina Hurricanes – Montréal Canadiens 1–2 efter förlängni
- ng
-DESCRIPTION:NHL. Slutresultat 1–2 efter förlängning. Svenskar: Adam Eng
- strom\, Oliver Kapanen. https://patv.se/match/carolina-hurricanes-montreal
- -canadiens-19-nov/
-URL:https://patv.se/match/carolina-hurricanes-montreal-canadiens-19-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020365@patv.se
 DTSTAMP:20261122T000000Z
 DTSTART;TZID=Europe/Stockholm:20261122T010000
@@ -181,14 +169,14 @@ URL:https://patv.se/match/buffalo-sabres-montreal-canadiens-18-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020573@patv.se
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;TZID=Europe/Stockholm:20261220T010000
 DTEND;TZID=Europe/Stockholm:20261220T040000
-SUMMARY:Minnesota Wild – Montréal Canadiens (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Filip Gustavsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin
- \, Adam Engström\, Oliver Kapanen. https://patv.se/match/minnesota-wild-m
- ontreal-canadiens-19-dec/
+SUMMARY:Minnesota Wild – Montréal Canadiens 3–4 efter förlängning
+DESCRIPTION:NHL. Slutresultat 3–4 efter förlängning. Svenskar: Filip Gu
+ stavsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin\, Adam Engst
+ rom\, Oliver Kapanen. https://patv.se/match/minnesota-wild-montreal-canadi
+ ens-19-dec/
 URL:https://patv.se/match/minnesota-wild-montreal-canadiens-19-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -202,5 +190,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Isac Lundeström\, Adam Engström\, Oliver Kapanen. https://patv.se/m
  atch/columbus-blue-jackets-montreal-canadiens-22-dec/
 URL:https://patv.se/match/columbus-blue-jackets-montreal-canadiens-22-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020604@patv.se
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Stockholm:20261227T010000
+DTEND;TZID=Europe/Stockholm:20261227T040000
+SUMMARY:Montréal Canadiens – Toronto Maple Leafs (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Engström\, Oliver Kapanen\, Oliver Ekman Larsson\, William Nyla
+ nder. https://patv.se/match/montreal-canadiens-toronto-maple-leafs-26-dec/
+URL:https://patv.se/match/montreal-canadiens-toronto-maple-leafs-26-dec/
 END:VEVENT
 END:VCALENDAR

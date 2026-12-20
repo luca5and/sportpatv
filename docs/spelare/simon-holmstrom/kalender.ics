@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020354@patv.se
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Stockholm:20261120T010000
-DTEND;TZID=Europe/Stockholm:20261120T040000
-SUMMARY:Winnipeg Jets – New York Islanders 4–3 efter förlängning
-DESCRIPTION:NHL. Slutresultat 4–3 efter förlängning. Svenskar: Isak Ros
- en\, Viggo Björck\, Emil Heineman\, Simon Holmstrom\, Victor Eklund. http
- s://patv.se/match/winnipeg-jets-new-york-islanders-19-nov/
-URL:https://patv.se/match/winnipeg-jets-new-york-islanders-19-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020367@patv.se
 DTSTAMP:20261122T000000Z
 DTSTART;TZID=Europe/Stockholm:20261122T010000
@@ -196,14 +185,14 @@ URL:https://patv.se/match/vegas-golden-knights-new-york-islanders-18-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020582@patv.se
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;TZID=Europe/Stockholm:20261221T010000
 DTEND;TZID=Europe/Stockholm:20261221T040000
 SUMMARY:New York Islanders – New York Rangers (Viaplay eller Disney+?)
 DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund\, A
- nton Blidh\, Marcus Pettersson\, Mika Zibanejad. https://patv.se/match/new
- -york-islanders-new-york-rangers-20-dec/
+ kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund\, M
+ arcus Pettersson\, Mika Zibanejad. https://patv.se/match/new-york-islander
+ s-new-york-rangers-20-dec/
 URL:https://patv.se/match/new-york-islanders-new-york-rangers-20-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -217,5 +206,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  lias Lindholm\, Hampus Lindholm. https://patv.se/match/new-york-islanders-
  boston-bruins-22-dec/
 URL:https://patv.se/match/new-york-islanders-boston-bruins-22-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020602@patv.se
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Stockholm:20261227T010000
+DTEND;TZID=Europe/Stockholm:20261227T040000
+SUMMARY:Boston Bruins – New York Islanders (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Lindholm\, Hampus Lindholm\, Emil Heineman\, Pierre Engvall\, S
+ imon Holmström\, Victor Eklund. https://patv.se/match/boston-bruins-new-y
+ ork-islanders-26-dec/
+URL:https://patv.se/match/boston-bruins-new-york-islanders-26-dec/
 END:VEVENT
 END:VCALENDAR

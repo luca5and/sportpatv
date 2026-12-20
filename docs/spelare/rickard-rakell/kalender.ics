@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020350@patv.se
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Stockholm:20261120T010000
-DTEND;TZID=Europe/Stockholm:20261120T040000
-SUMMARY:Pittsburgh Penguins – St. Louis Blues 2–5
-DESCRIPTION:NHL. Slutresultat 2–5. Svenskar: Elmer Soderblom\, Erik Karls
- son\, Rickard Rakell\, Calle Rosen\, Jonatan Berggren\, Philip Broberg. ht
- tps://patv.se/match/pittsburgh-penguins-st-louis-blues-19-nov/
-URL:https://patv.se/match/pittsburgh-penguins-st-louis-blues-19-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020362@patv.se
 DTSTAMP:20261122T000000Z
 DTSTART;TZID=Europe/Stockholm:20261122T000000
@@ -216,5 +205,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  asmus Dahlin. https://patv.se/match/pittsburgh-penguins-buffalo-sabres-22-
  dec/
 URL:https://patv.se/match/pittsburgh-penguins-buffalo-sabres-22-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020606@patv.se
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Stockholm:20261227T010000
+DTEND;TZID=Europe/Stockholm:20261227T040000
+SUMMARY:Carolina Hurricanes – Pittsburgh Penguins (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elmer Söderblom\, Erik Karlsson\, Rickard Rakell. https://patv.se/ma
+ tch/carolina-hurricanes-pittsburgh-penguins-26-dec/
+URL:https://patv.se/match/carolina-hurricanes-pittsburgh-penguins-26-dec/
 END:VEVENT
 END:VCALENDAR

@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020350@patv.se
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Stockholm:20261120T010000
-DTEND;TZID=Europe/Stockholm:20261120T040000
-SUMMARY:Pittsburgh Penguins – St. Louis Blues 2–5
-DESCRIPTION:NHL. Slutresultat 2–5. Svenskar: Elmer Soderblom\, Erik Karls
- son\, Rickard Rakell\, Calle Rosen\, Jonatan Berggren\, Philip Broberg. ht
- tps://patv.se/match/pittsburgh-penguins-st-louis-blues-19-nov/
-URL:https://patv.se/match/pittsburgh-penguins-st-louis-blues-19-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020368@patv.se
 DTSTAMP:20261122T000000Z
 DTSTART;TZID=Europe/Stockholm:20261122T010000
@@ -196,14 +185,13 @@ URL:https://patv.se/match/boston-bruins-st-louis-blues-17-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020571@patv.se
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;TZID=Europe/Stockholm:20261220T010000
 DTEND;TZID=Europe/Stockholm:20261220T040000
-SUMMARY:Washington Capitals – St. Louis Blues (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Rasmus Sandin\, Timothy Liljegren\, Calle Rosén\, Jonatan Berggren\,
-  Otto Stenberg\, Philip Broberg. https://patv.se/match/washington-capitals
- -st-louis-blues-19-dec/
+SUMMARY:Washington Capitals – St. Louis Blues 2–5
+DESCRIPTION:NHL. Slutresultat 2–5. Svenskar: Rasmus Sandin\, Timothy Lilj
+ egren\, Calle Rosen\, Jonatan Berggren\, Otto Stenberg\, Philip Broberg. h
+ ttps://patv.se/match/washington-capitals-st-louis-blues-19-dec/
 URL:https://patv.se/match/washington-capitals-st-louis-blues-19-dec/
 END:VEVENT
 BEGIN:VEVENT

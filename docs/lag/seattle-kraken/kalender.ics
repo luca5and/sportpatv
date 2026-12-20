@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020357@patv.se
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Stockholm:20261120T034000
-DTEND;TZID=Europe/Stockholm:20261120T064000
-SUMMARY:Seattle Kraken – Vancouver Canucks 5–1
-DESCRIPTION:NHL. Slutresultat 5–1. Svenskar: Adam Larsson\, Elias Petters
- son #25\, Elias Pettersson #40\, Jonathan Lekkerimäki\, Liam Ohgren\, Lin
- us Karlsson\, Tom Willander. https://patv.se/match/seattle-kraken-vancouve
- r-canucks-19-nov/
-URL:https://patv.se/match/seattle-kraken-vancouver-canucks-19-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020372@patv.se
 DTSTAMP:20261122T000000Z
 DTSTART;TZID=Europe/Stockholm:20261122T040000

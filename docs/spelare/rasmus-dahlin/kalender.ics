@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020351@patv.se
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Stockholm:20261120T010000
-DTEND;TZID=Europe/Stockholm:20261120T040000
-SUMMARY:Washington Capitals – Buffalo Sabres 3–6
-DESCRIPTION:NHL. Slutresultat 3–6. Svenskar: Rasmus Sandin\, Timothy Lilj
- egren\, Noah Ostlund\, Rasmus Dahlin. https://patv.se/match/washington-cap
- itals-buffalo-sabres-19-nov/
-URL:https://patv.se/match/washington-capitals-buffalo-sabres-19-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020361@patv.se
 DTSTAMP:20261122T000000Z
 DTSTART;TZID=Europe/Stockholm:20261122T000000
@@ -203,5 +192,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  asmus Dahlin. https://patv.se/match/pittsburgh-penguins-buffalo-sabres-22-
  dec/
 URL:https://patv.se/match/pittsburgh-penguins-buffalo-sabres-22-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020603@patv.se
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Stockholm:20261227T010000
+DTEND;TZID=Europe/Stockholm:20261227T040000
+SUMMARY:Buffalo Sabres – New Jersey Devils (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Noah Östlund\, Rasmus Dahlin\, Jesper Boqvist\, Jesper Bratt. https:
+ //patv.se/match/buffalo-sabres-new-jersey-devils-26-dec/
+URL:https://patv.se/match/buffalo-sabres-new-jersey-devils-26-dec/
 END:VEVENT
 END:VCALENDAR

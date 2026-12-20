@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020348@patv.se
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Stockholm:20261120T010000
-DTEND;TZID=Europe/Stockholm:20261120T040000
-SUMMARY:Ottawa Senators – Philadelphia Flyers 5–6 efter förlängning
-DESCRIPTION:NHL. Slutresultat 5–6 efter förlängning. Svenskar: Andre Bu
- rakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel Ersson\, William Ekl
- und. https://patv.se/match/ottawa-senators-philadelphia-flyers-19-nov/
-URL:https://patv.se/match/ottawa-senators-philadelphia-flyers-19-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020366@patv.se
 DTSTAMP:20261122T000000Z
 DTSTART;TZID=Europe/Stockholm:20261122T010000

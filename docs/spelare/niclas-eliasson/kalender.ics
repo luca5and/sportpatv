@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:555088@patv.se
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Stockholm:20261119T233000
-DTEND;TZID=Europe/Stockholm:20261120T013000
-SUMMARY:Vasco da Gama – Internacional 2–1
-DESCRIPTION:Brasileirão. Slutresultat 2–1. Svenskar: Niclas Eliasson. ht
- tps://patv.se/match/vasco-da-gama-internacional-19-nov/
-URL:https://patv.se/match/vasco-da-gama-internacional-19-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:555097@patv.se
 DTSTAMP:20261124T000000Z
 DTSTART;TZID=Europe/Stockholm:20261123T233000

@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020356@patv.se
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Stockholm:20261120T030000
-DTEND;TZID=Europe/Stockholm:20261120T060000
-SUMMARY:Colorado Avalanche – Anaheim Ducks 4–0
-DESCRIPTION:NHL. Slutresultat 4–0. Svenskar: Gabriel Landeskog\, Leo Carl
- sson. https://patv.se/match/colorado-avalanche-anaheim-ducks-19-nov/
-URL:https://patv.se/match/colorado-avalanche-anaheim-ducks-19-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020370@patv.se
 DTSTAMP:20261122T000000Z
 DTSTART;TZID=Europe/Stockholm:20261122T030000

@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020353@patv.se
-DTSTAMP:20261121T000000Z
-DTSTART;TZID=Europe/Stockholm:20261120T020000
-DTEND;TZID=Europe/Stockholm:20261120T050000
-SUMMARY:Chicago Blackhawks – Columbus Blue Jackets 2–4
-DESCRIPTION:NHL. Slutresultat 2–4. Svenskar: Anton Frondell\, Isac Lundes
- tröm. https://patv.se/match/chicago-blackhawks-columbus-blue-jackets-19-n
- ov/
-URL:https://patv.se/match/chicago-blackhawks-columbus-blue-jackets-19-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020360@patv.se
 DTSTAMP:20261122T000000Z
 DTSTART;TZID=Europe/Stockholm:20261121T213000

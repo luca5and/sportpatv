@@ -77,13 +77,24 @@ URL:https://patv.se/match/fulham-brentford-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:560692@patv.se
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;TZID=Europe/Stockholm:20261219T160000
 DTEND;TZID=Europe/Stockholm:20261219T180000
-SUMMARY:Leeds United – Fulham (Viaplay)
-DESCRIPTION:Premier League. TV i Sverige: Viaplay (bör sändas). Svenskar:
-  Gabriel Gudmundsson\, Hugo Larsson\, Jonah Kusi-Asare. https://patv.se/ma
- tch/leeds-united-fulham-19-dec/
+SUMMARY:Leeds United – Fulham 3–0
+DESCRIPTION:Premier League. Slutresultat 3–0. Svenskar: Gabriel Gudmundss
+ on\, Hugo Larsson\, Jonah Kusi-Asare. https://patv.se/match/leeds-united-f
+ ulham-19-dec/
 URL:https://patv.se/match/leeds-united-fulham-19-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:560708@patv.se
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Stockholm:20261226T160000
+DTEND;TZID=Europe/Stockholm:20261226T180000
+SUMMARY:Fulham – Brighton Hove (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Hugo Larsson\, Jonah Kusi-Asare\, Yasin Ayari. https:/
+ /patv.se/match/fulham-brighton-hove-26-dec/
+URL:https://patv.se/match/fulham-brighton-hove-26-dec/
 END:VEVENT
 END:VCALENDAR

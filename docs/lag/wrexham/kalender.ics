@@ -34,4 +34,14 @@ DESCRIPTION:Championship. Slutresultat 1–1. Svenskar: Noah Eile. https://
  patv.se/match/bristol-city-wrexham-24-nov/
 URL:https://patv.se/match/bristol-city-wrexham-24-nov/
 END:VEVENT
+BEGIN:VEVENT
+UID:562032@patv.se
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Stockholm:20261226T160000
+DTEND;TZID=Europe/Stockholm:20261226T180000
+SUMMARY:Stoke – Wrexham (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Svante Ingelsson
+ \, Viktor Johansson. https://patv.se/match/stoke-wrexham-26-dec/
+URL:https://patv.se/match/stoke-wrexham-26-dec/
+END:VEVENT
 END:VCALENDAR

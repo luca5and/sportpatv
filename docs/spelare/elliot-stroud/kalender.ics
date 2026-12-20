@@ -77,12 +77,23 @@ URL:https://patv.se/match/hull-city-tottenham-14-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:560696@patv.se
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;TZID=Europe/Stockholm:20261219T160000
 DTEND;TZID=Europe/Stockholm:20261219T180000
-SUMMARY:Man City – Hull City (Viaplay)
-DESCRIPTION:Premier League. TV i Sverige: Viaplay (bör sändas). Svenskar:
-  Elliot Stroud. https://patv.se/match/man-city-hull-city-19-dec/
+SUMMARY:Man City – Hull City 2–1
+DESCRIPTION:Premier League. Slutresultat 2–1. Svenskar: Elliot Stroud. ht
+ tps://patv.se/match/man-city-hull-city-19-dec/
 URL:https://patv.se/match/man-city-hull-city-19-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:560710@patv.se
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Stockholm:20261226T183000
+DTEND;TZID=Europe/Stockholm:20261226T203000
+SUMMARY:Hull City – Liverpool (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Elliot Stroud\, Alexander Isak. https://patv.se/match/
+ hull-city-liverpool-26-dec/
+URL:https://patv.se/match/hull-city-liverpool-26-dec/
 END:VEVENT
 END:VCALENDAR

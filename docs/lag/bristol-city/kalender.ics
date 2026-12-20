@@ -94,4 +94,14 @@ DESCRIPTION:Championship. Slutresultat 1–4. Svenskar: Noah Eile. https://
  patv.se/match/bristol-city-cardiff-19-dec/
 URL:https://patv.se/match/bristol-city-cardiff-19-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:562031@patv.se
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Stockholm:20261226T160000
+DTEND;TZID=Europe/Stockholm:20261226T180000
+SUMMARY:QPR – Bristol City (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Noah Eile. https
+ ://patv.se/match/qpr-bristol-city-26-dec/
+URL:https://patv.se/match/qpr-bristol-city-26-dec/
+END:VEVENT
 END:VCALENDAR

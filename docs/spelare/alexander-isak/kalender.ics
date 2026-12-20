@@ -96,13 +96,24 @@ URL:https://patv.se/match/liverpool-leeds-united-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:560700@patv.se
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;TZID=Europe/Stockholm:20261219T183000
 DTEND;TZID=Europe/Stockholm:20261219T203000
-SUMMARY:Liverpool – Tottenham (Prime Video)
-DESCRIPTION:Premier League. TV i Sverige: Prime Video. Svenskar: Alexander 
- Isak\, Dejan Kulusevski\, Lucas Bergvall. https://patv.se/match/liverpool-
- tottenham-19-dec/
+SUMMARY:Liverpool – Tottenham 2–1
+DESCRIPTION:Premier League. Slutresultat 2–1. Svenskar: Alexander Isak\, 
+ Dejan Kulusevski\, Lucas Bergvall. https://patv.se/match/liverpool-tottenh
+ am-19-dec/
 URL:https://patv.se/match/liverpool-tottenham-19-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:560710@patv.se
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Stockholm:20261226T183000
+DTEND;TZID=Europe/Stockholm:20261226T203000
+SUMMARY:Hull City – Liverpool (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Elliot Stroud\, Alexander Isak. https://patv.se/match/
+ hull-city-liverpool-26-dec/
+URL:https://patv.se/match/hull-city-liverpool-26-dec/
 END:VEVENT
 END:VCALENDAR

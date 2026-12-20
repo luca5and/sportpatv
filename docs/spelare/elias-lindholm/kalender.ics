@@ -159,13 +159,13 @@ URL:https://patv.se/match/boston-bruins-st-louis-blues-17-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020567@patv.se
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261220T000000Z
 DTSTART;TZID=Europe/Stockholm:20261219T180000
 DTEND;TZID=Europe/Stockholm:20261219T210000
-SUMMARY:New Jersey Devils – Boston Bruins (SVT Play)
-DESCRIPTION:NHL. TV i Sverige: SVT Play · SVT2. Svenskar: Jesper Boqvist\,
-  Jesper Bratt\, Elias Lindholm\, Hampus Lindholm. https://patv.se/match/ne
- w-jersey-devils-boston-bruins-19-dec/
+SUMMARY:New Jersey Devils – Boston Bruins 5–2
+DESCRIPTION:NHL. Slutresultat 5–2. Svenskar: Jesper Boqvist\, Jesper Brat
+ t\, Elias Lindholm\, Hampus Lindholm. https://patv.se/match/new-jersey-dev
+ ils-boston-bruins-19-dec/
 URL:https://patv.se/match/new-jersey-devils-boston-bruins-19-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -190,5 +190,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  lias Lindholm\, Hampus Lindholm. https://patv.se/match/new-york-islanders-
  boston-bruins-22-dec/
 URL:https://patv.se/match/new-york-islanders-boston-bruins-22-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020602@patv.se
+DTSTAMP:20261220T000000Z
+DTSTART;TZID=Europe/Stockholm:20261227T010000
+DTEND;TZID=Europe/Stockholm:20261227T040000
+SUMMARY:Boston Bruins – New York Islanders (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Lindholm\, Hampus Lindholm\, Emil Heineman\, Pierre Engvall\, S
+ imon Holmström\, Victor Eklund. https://patv.se/match/boston-bruins-new-y
+ ork-islanders-26-dec/
+URL:https://patv.se/match/boston-bruins-new-york-islanders-26-dec/
 END:VEVENT
 END:VCALENDAR
