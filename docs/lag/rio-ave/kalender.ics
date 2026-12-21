@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:567383@patv.se
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Stockholm:20261221T194500
 DTEND;TZID=Europe/Stockholm:20261221T214500
-SUMMARY:Rio Ave – SL Benfica (kanal ej klar)
-DESCRIPTION:Primeira Liga. TV i Sverige: Ej bekräftat. Svenskar: Samuel Da
- hl. https://patv.se/match/rio-ave-sl-benfica-21-dec/
+SUMMARY:Rio Ave – SL Benfica (TV4 Play)
+DESCRIPTION:Primeira Liga. TV i Sverige: TV4 Play. Svenskar: Samuel Dahl. h
+ ttps://patv.se/match/rio-ave-sl-benfica-21-dec/
 URL:https://patv.se/match/rio-ave-sl-benfica-21-dec/
 END:VEVENT
 END:VCALENDAR
