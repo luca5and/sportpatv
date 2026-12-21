@@ -160,13 +160,24 @@ URL:https://patv.se/match/colorado-avalanche-carolina-hurricanes-18-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020584@patv.se
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Stockholm:20261221T020000
 DTEND;TZID=Europe/Stockholm:20261221T050000
-SUMMARY:Colorado Avalanche – Seattle Kraken (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Gabriel Landeskog\, Adam Larsson. https://patv.se/match/colorado-aval
- anche-seattle-kraken-20-dec/
+SUMMARY:Colorado Avalanche – Seattle Kraken 5–4 efter förlängning
+DESCRIPTION:NHL. Slutresultat 5–4 efter förlängning. Svenskar: Gabriel 
+ Landeskog\, Adam Larsson. https://patv.se/match/colorado-avalanche-seattle
+ -kraken-20-dec/
 URL:https://patv.se/match/colorado-avalanche-seattle-kraken-20-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020618@patv.se
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Stockholm:20261228T020000
+DTEND;TZID=Europe/Stockholm:20261228T050000
+SUMMARY:Anaheim Ducks – Colorado Avalanche (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Wahlberg\, Leo Carlsson\, Gabriel Landeskog. https://patv.se/ma
+ tch/anaheim-ducks-colorado-avalanche-27-dec/
+URL:https://patv.se/match/anaheim-ducks-colorado-avalanche-27-dec/
 END:VEVENT
 END:VCALENDAR

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T05:56+00:00",
+ "generated": "2026-12-21T06:04+00:00",
  "events": [
   {
    "id": "567383",
@@ -2095,741 +2095,418 @@
     }
    ],
    "page": "match/san-jose-sharks-vegas-golden-knights-26-dec/"
-  }
- ],
- "results": [
+  },
   {
-   "id": "nhl-2026020560",
-   "sport": "Ishockey",
-   "competition": "NHL",
-   "start": "2026-12-18T18:00:00Z",
-   "title": "Ottawa Senators – Chicago Blackhawks",
-   "score": "1–5",
+   "id": "560704",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-27T19:00:00Z",
+   "title": "Crystal Palace – Arsenal",
    "swedes": [
     {
-     "name": "Andre Burakovsky",
-     "team": "Senators",
-     "url": "https://sv.wikipedia.org/wiki/Andr%C3%A9_Burakovsky",
-     "stats": {
-      "assists": 0,
-      "goals": 1,
-      "kind": "skater",
-      "plusMinus": 1,
-      "points": 1,
-      "shots": 2,
-      "toi": "13:36"
-     },
-     "page": "spelare/andre-burakovsky/"
+     "name": "Viktor Gyökeres",
+     "team": "Arsenal",
+     "url": "https://sv.wikipedia.org/wiki/Viktor_Gy%C3%B6keres",
+     "page": "spelare/viktor-gyokeres/"
+    }
+   ],
+   "tv": {
+    "status": "likely",
+    "service": "Viaplay",
+    "channel": null,
+    "source": "https://hurbra.se/premier-league-prime-video-2026-2027/",
+    "note": null
+   },
+   "teams": [
+    {
+     "name": "Crystal Palace",
+     "page": "lag/crystal-palace/"
     },
     {
-     "name": "Fabian Zetterlund",
-     "team": "Senators",
-     "url": "https://sv.wikipedia.org/wiki/Fabian_Zetterlund",
-     "stats": {
-      "assists": 0,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": -1,
-      "points": 0,
-      "shots": 0,
-      "toi": "13:08"
-     },
-     "page": "spelare/fabian-zetterlund/"
-    },
-    {
-     "name": "Linus Ullmark",
-     "team": "Senators",
-     "url": "https://sv.wikipedia.org/wiki/Linus_Ullmark",
-     "stats": {
-      "decision": "L",
-      "goalsAgainst": 4,
-      "kind": "goalie",
-      "savePctg": 0.862069,
-      "saves": 25,
-      "shotsAgainst": 29,
-      "toi": "59:40"
-     },
-     "page": "spelare/linus-ullmark/"
-    },
-    {
-     "name": "Samuel Ersson",
-     "team": "Senators",
-     "url": "https://sv.wikipedia.org/wiki/Samuel_Ersson",
-     "stats": {
-      "kind": "dnp"
-     },
-     "page": "spelare/samuel-ersson/"
-    },
-    {
-     "name": "William Eklund",
-     "team": "Senators",
-     "url": "https://sv.wikipedia.org/wiki/William_Eklund",
-     "stats": {
-      "kind": "dnp"
-     },
-     "page": "spelare/william-eklund/"
-    },
+     "name": "Arsenal",
+     "page": "lag/arsenal/"
+    }
+   ],
+   "page": "match/crystal-palace-arsenal-27-dec/"
+  },
+  {
+   "id": "nhl-2026020612",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-27T20:00:00Z",
+   "title": "Chicago Blackhawks – Philadelphia Flyers",
+   "swedes": [
     {
      "name": "Anton Frondell",
      "team": "Blackhawks",
      "url": "https://sv.wikipedia.org/wiki/Anton_Frondell",
-     "stats": {
-      "assists": 1,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": 0,
-      "points": 1,
-      "shots": 3,
-      "toi": "14:32"
-     },
      "page": "spelare/anton-frondell/"
     }
    ],
+   "tv": {
+    "status": "unknown",
+    "service": null,
+    "channel": null,
+    "source": null,
+    "note": "Kolla närmare matchen",
+    "label": "Viaplay eller Disney+"
+   },
    "teams": [
-    {
-     "name": "Ottawa Senators",
-     "page": "lag/ottawa-senators/"
-    },
     {
      "name": "Chicago Blackhawks",
      "page": "lag/chicago-blackhawks/"
-    }
-   ],
-   "page": "match/ottawa-senators-chicago-blackhawks-18-dec/"
-  },
-  {
-   "id": "558794",
-   "sport": "Fotboll",
-   "competition": "Eredivisie",
-   "start": "2026-12-18T19:00:00Z",
-   "title": "Telstar – Willem II",
-   "score": "2–0",
-   "swedes": [
-    {
-     "name": "Armin Ćulum",
-     "team": "Willem II",
-     "url": "https://en.wikipedia.org/wiki/Armin_%C4%86ulum",
-     "page": "spelare/armin-culum/"
-    }
-   ],
-   "teams": [
-    {
-     "name": "Telstar",
-     "page": "lag/telstar/"
     },
     {
-     "name": "Willem II",
-     "page": "lag/willem-ii/"
+     "name": "Philadelphia Flyers",
+     "page": "lag/philadelphia-flyers/"
     }
    ],
-   "page": "match/telstar-willem-ii-18-dec/"
+   "page": "match/chicago-blackhawks-philadelphia-flyers-27-dec/"
   },
   {
-   "id": "nhl-2026020561",
+   "id": "nhl-2026020614",
    "sport": "Ishockey",
    "competition": "NHL",
-   "start": "2026-12-19T00:00:00Z",
-   "title": "New York Rangers – Nashville Predators",
-   "score": "1–5",
+   "start": "2026-12-27T22:00:00Z",
+   "title": "St. Louis Blues – New York Rangers",
    "swedes": [
+    {
+     "name": "Calle Rosén",
+     "team": "Blues",
+     "url": "https://sv.wikipedia.org/wiki/Calle_Ros%C3%A9n",
+     "page": "spelare/calle-rosen/"
+    },
+    {
+     "name": "Jonatan Berggren",
+     "team": "Blues",
+     "url": "https://sv.wikipedia.org/wiki/Jonatan_Berggren",
+     "page": "spelare/jonatan-berggren/"
+    },
+    {
+     "name": "Otto Stenberg",
+     "team": "Blues",
+     "url": "https://sv.wikipedia.org/wiki/Otto_Stenberg",
+     "page": "spelare/otto-stenberg/"
+    },
+    {
+     "name": "Philip Broberg",
+     "team": "Blues",
+     "url": "https://sv.wikipedia.org/wiki/Philip_Broberg",
+     "page": "spelare/philip-broberg/"
+    },
     {
      "name": "Marcus Pettersson",
      "team": "Rangers",
      "url": "https://sv.wikipedia.org/wiki/Marcus_Pettersson",
-     "stats": {
-      "assists": 0,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": -2,
-      "points": 0,
-      "shots": 1,
-      "toi": "19:46"
-     },
      "page": "spelare/marcus-pettersson/"
     },
     {
      "name": "Mika Zibanejad",
      "team": "Rangers",
      "url": "https://sv.wikipedia.org/wiki/Mika_Zibanejad",
-     "stats": {
-      "assists": 0,
-      "goals": 1,
-      "kind": "skater",
-      "plusMinus": 0,
-      "points": 1,
-      "shots": 2,
-      "toi": "21:59"
-     },
      "page": "spelare/mika-zibanejad/"
-    },
-    {
-     "name": "Adam Edstrom",
-     "team": "Predators",
-     "url": "https://sv.wikipedia.org/wiki/Adam_Edstr%C3%B6m",
-     "stats": {
-      "assists": 1,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": 1,
-      "points": 1,
-      "shots": 2,
-      "toi": "14:55"
-     },
-     "page": "spelare/adam-edstrom/"
-    },
-    {
-     "name": "Adam Wilsby",
-     "team": "Predators",
-     "url": "https://sv.wikipedia.org/wiki/Adam_Wilsby",
-     "stats": {
-      "assists": 0,
-      "goals": 1,
-      "kind": "skater",
-      "plusMinus": 2,
-      "points": 1,
-      "shots": 2,
-      "toi": "24:10"
-     },
-     "page": "spelare/adam-wilsby/"
-    },
-    {
-     "name": "Filip Forsberg",
-     "team": "Predators",
-     "url": "https://sv.wikipedia.org/wiki/Filip_Forsberg",
-     "stats": {
-      "assists": 1,
-      "goals": 1,
-      "kind": "skater",
-      "plusMinus": 1,
-      "points": 2,
-      "shots": 3,
-      "toi": "18:40"
-     },
-     "page": "spelare/filip-forsberg/"
-    },
-    {
-     "name": "Nils Hoglander",
-     "team": "Predators",
-     "url": "https://sv.wikipedia.org/wiki/Nils_H%C3%B6glander",
-     "stats": {
-      "assists": 0,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": 0,
-      "points": 0,
-      "shots": 0,
-      "toi": "09:40"
-     },
-     "page": "spelare/nils-hoglander/"
     }
    ],
+   "tv": {
+    "status": "unknown",
+    "service": null,
+    "channel": null,
+    "source": null,
+    "note": "Kolla närmare matchen",
+    "label": "Viaplay eller Disney+"
+   },
    "teams": [
+    {
+     "name": "St. Louis Blues",
+     "page": "lag/st-louis-blues/"
+    },
     {
      "name": "New York Rangers",
      "page": "lag/new-york-rangers/"
-    },
-    {
-     "name": "Nashville Predators",
-     "page": "lag/nashville-predators/"
     }
    ],
-   "page": "match/new-york-rangers-nashville-predators-18-dec/"
+   "page": "match/st-louis-blues-new-york-rangers-27-dec/"
   },
   {
-   "id": "nhl-2026020562",
+   "id": "nhl-2026020613",
    "sport": "Ishockey",
    "competition": "NHL",
-   "start": "2026-12-19T00:00:00Z",
-   "title": "Philadelphia Flyers – Detroit Red Wings",
-   "score": "5–2",
+   "start": "2026-12-27T23:00:00Z",
+   "title": "Columbus Blue Jackets – Edmonton Oilers",
    "swedes": [
     {
-     "name": "Albert Johansson",
-     "team": "Red Wings",
-     "url": "https://sv.wikipedia.org/wiki/Albert_Johansson_(ishockeyspelare)",
-     "stats": {
-      "assists": 0,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": -1,
-      "points": 0,
-      "shots": 0,
-      "toi": "19:08"
-     },
-     "page": "spelare/albert-johansson/"
+     "name": "Isac Lundeström",
+     "team": "Blue Jackets",
+     "url": "https://sv.wikipedia.org/wiki/Isac_Lundestr%C3%B6m",
+     "page": "spelare/isac-lundestrom/"
     },
     {
-     "name": "Anton Johansson",
-     "team": "Red Wings",
-     "url": null,
-     "stats": {
-      "assists": 0,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": 0,
-      "points": 0,
-      "shots": 2,
-      "toi": "15:15"
-     },
-     "page": "spelare/anton-johansson/"
+     "name": "Filip Hållander",
+     "team": "Oilers",
+     "url": "https://sv.wikipedia.org/wiki/Filip_H%C3%A5llander",
+     "page": "spelare/filip-hallander/"
     },
     {
-     "name": "Lucas Raymond",
-     "team": "Red Wings",
-     "url": "https://sv.wikipedia.org/wiki/Lucas_Raymond",
-     "stats": {
-      "assists": 0,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": -2,
-      "points": 0,
-      "shots": 2,
-      "toi": "16:48"
-     },
-     "page": "spelare/lucas-raymond/"
+     "name": "Mattias Ekholm",
+     "team": "Oilers",
+     "url": "https://sv.wikipedia.org/wiki/Mattias_Ekholm",
+     "page": "spelare/mattias-ekholm/"
     },
     {
-     "name": "Simon Edvinsson",
-     "team": "Red Wings",
-     "url": "https://sv.wikipedia.org/wiki/Simon_Edvinsson",
-     "stats": {
-      "assists": 0,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": 1,
-      "points": 0,
-      "shots": 1,
-      "toi": "23:54"
-     },
-     "page": "spelare/simon-edvinsson/"
-    },
-    {
-     "name": "Viktor Arvidsson",
-     "team": "Red Wings",
-     "url": "https://sv.wikipedia.org/wiki/Viktor_Arvidsson",
-     "stats": {
-      "assists": 0,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": -2,
-      "points": 0,
-      "shots": 3,
-      "toi": "17:55"
-     },
-     "page": "spelare/viktor-arvidsson/"
-    },
-    {
-     "name": "William Wallinder",
-     "team": "Red Wings",
-     "url": "https://sv.wikipedia.org/wiki/William_Wallinder",
-     "stats": {
-      "kind": "dnp"
-     },
-     "page": "spelare/william-wallinder/"
+     "name": "Mattias Janmark",
+     "team": "Oilers",
+     "url": "https://sv.wikipedia.org/wiki/Mattias_Janmark",
+     "page": "spelare/mattias-janmark/"
     }
    ],
+   "tv": {
+    "status": "unknown",
+    "service": null,
+    "channel": null,
+    "source": null,
+    "note": "Kolla närmare matchen",
+    "label": "Viaplay eller Disney+"
+   },
    "teams": [
     {
-     "name": "Philadelphia Flyers",
-     "page": "lag/philadelphia-flyers/"
+     "name": "Columbus Blue Jackets",
+     "page": "lag/columbus-blue-jackets/"
     },
     {
-     "name": "Detroit Red Wings",
-     "page": "lag/detroit-red-wings/"
+     "name": "Edmonton Oilers",
+     "page": "lag/edmonton-oilers/"
     }
    ],
-   "page": "match/philadelphia-flyers-detroit-red-wings-18-dec/"
+   "page": "match/columbus-blue-jackets-edmonton-oilers-27-dec/"
   },
   {
-   "id": "nhl-2026020563",
+   "id": "nhl-2026020615",
    "sport": "Ishockey",
    "competition": "NHL",
-   "start": "2026-12-19T00:00:00Z",
-   "title": "Pittsburgh Penguins – Seattle Kraken",
-   "score": "5–4 efter förlängning",
+   "start": "2026-12-28T00:00:00Z",
+   "title": "Montréal Canadiens – Dallas Stars",
    "swedes": [
-    {
-     "name": "Elmer Soderblom",
-     "team": "Penguins",
-     "url": "https://sv.wikipedia.org/wiki/Elmer_S%C3%B6derblom",
-     "stats": {
-      "assists": 1,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": 0,
-      "points": 1,
-      "shots": 0,
-      "toi": "11:18"
-     },
-     "page": "spelare/elmer-soderblom/"
-    },
-    {
-     "name": "Erik Karlsson",
-     "team": "Penguins",
-     "url": null,
-     "stats": {
-      "assists": 1,
-      "goals": 2,
-      "kind": "skater",
-      "plusMinus": 3,
-      "points": 3,
-      "shots": 7,
-      "toi": "21:14"
-     },
-     "page": "spelare/erik-karlsson/"
-    },
-    {
-     "name": "Rickard Rakell",
-     "team": "Penguins",
-     "url": "https://sv.wikipedia.org/wiki/Rickard_Rakell",
-     "stats": {
-      "kind": "dnp"
-     },
-     "page": "spelare/rickard-rakell/"
-    },
-    {
-     "name": "Adam Larsson",
-     "team": "Kraken",
-     "url": null,
-     "stats": {
-      "assists": 0,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": -2,
-      "points": 0,
-      "shots": 2,
-      "toi": "17:12"
-     },
-     "page": "spelare/adam-larsson/"
-    }
-   ],
-   "teams": [
-    {
-     "name": "Pittsburgh Penguins",
-     "page": "lag/pittsburgh-penguins/"
-    },
-    {
-     "name": "Seattle Kraken",
-     "page": "lag/seattle-kraken/"
-    }
-   ],
-   "page": "match/pittsburgh-penguins-seattle-kraken-18-dec/"
-  },
-  {
-   "id": "nhl-2026020559",
-   "sport": "Ishockey",
-   "competition": "NHL",
-   "start": "2026-12-19T00:30:00Z",
-   "title": "Buffalo Sabres – Montréal Canadiens",
-   "score": "4–3 efter förlängning",
-   "swedes": [
-    {
-     "name": "Noah Ostlund",
-     "team": "Sabres",
-     "url": "https://sv.wikipedia.org/wiki/Noah_%C3%96stlund",
-     "stats": {
-      "kind": "dnp"
-     },
-     "page": "spelare/noah-ostlund/"
-    },
-    {
-     "name": "Rasmus Dahlin",
-     "team": "Sabres",
-     "url": "https://sv.wikipedia.org/wiki/Rasmus_Dahlin",
-     "stats": {
-      "assists": 3,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": -1,
-      "points": 3,
-      "shots": 4,
-      "toi": "23:28"
-     },
-     "page": "spelare/rasmus-dahlin/"
-    },
     {
      "name": "Oliver Kapanen",
      "team": "Canadiens",
      "url": null,
-     "stats": {
-      "assists": 0,
-      "goals": 1,
-      "kind": "skater",
-      "plusMinus": 0,
-      "points": 1,
-      "shots": 3,
-      "toi": "10:41"
-     },
      "page": "spelare/oliver-kapanen/"
+    },
+    {
+     "name": "Nils Lundkvist",
+     "team": "Stars",
+     "url": "https://sv.wikipedia.org/wiki/Nils_Lundkvist",
+     "page": "spelare/nils-lundkvist/"
+    },
+    {
+     "name": "Oskar Bäck",
+     "team": "Stars",
+     "url": "https://sv.wikipedia.org/wiki/Oskar_B%C3%A4ck",
+     "page": "spelare/oskar-back/"
     }
    ],
+   "tv": {
+    "status": "unknown",
+    "service": null,
+    "channel": null,
+    "source": null,
+    "note": "Kolla närmare matchen",
+    "label": "Viaplay eller Disney+"
+   },
    "teams": [
-    {
-     "name": "Buffalo Sabres",
-     "page": "lag/buffalo-sabres/"
-    },
     {
      "name": "Montréal Canadiens",
      "page": "lag/montreal-canadiens/"
+    },
+    {
+     "name": "Dallas Stars",
+     "page": "lag/dallas-stars/"
     }
    ],
-   "page": "match/buffalo-sabres-montreal-canadiens-18-dec/"
+   "page": "match/montreal-canadiens-dallas-stars-27-dec/"
   },
   {
-   "id": "nhl-2026020564",
+   "id": "nhl-2026020616",
    "sport": "Ishockey",
    "competition": "NHL",
-   "start": "2026-12-19T01:00:00Z",
-   "title": "Minnesota Wild – Anaheim Ducks",
-   "score": "3–2",
+   "start": "2026-12-28T00:00:00Z",
+   "title": "New Jersey Devils – Boston Bruins",
    "swedes": [
     {
-     "name": "Filip Gustavsson",
-     "team": "Wild",
-     "url": "https://sv.wikipedia.org/wiki/Filip_Gustavsson",
-     "stats": {
-      "decision": "W",
-      "goalsAgainst": 2,
-      "kind": "goalie",
-      "savePctg": 0.909091,
-      "saves": 20,
-      "shotsAgainst": 22,
-      "toi": "60:00"
-     },
-     "page": "spelare/filip-gustavsson/"
+     "name": "Jesper Boqvist",
+     "team": "Devils",
+     "url": "https://sv.wikipedia.org/wiki/Jesper_Boqvist",
+     "page": "spelare/jesper-boqvist/"
     },
     {
-     "name": "Jesper Wallstedt",
-     "team": "Wild",
-     "url": "https://sv.wikipedia.org/wiki/Jesper_Wallstedt",
-     "stats": {
-      "kind": "dnp"
-     },
-     "page": "spelare/jesper-wallstedt/"
+     "name": "Jesper Bratt",
+     "team": "Devils",
+     "url": "https://sv.wikipedia.org/wiki/Jesper_Bratt",
+     "page": "spelare/jesper-bratt/"
     },
     {
-     "name": "Joel Eriksson Ek",
-     "team": "Wild",
-     "url": "https://sv.wikipedia.org/wiki/Joel_Eriksson_Ek",
-     "stats": {
-      "assists": 0,
-      "goals": 1,
-      "kind": "skater",
-      "plusMinus": -1,
-      "points": 1,
-      "shots": 2,
-      "toi": "18:25"
-     },
-     "page": "spelare/joel-eriksson-ek/"
+     "name": "Elias Lindholm",
+     "team": "Bruins",
+     "url": "https://sv.wikipedia.org/wiki/Elias_Lindholm",
+     "page": "spelare/elias-lindholm/"
     },
     {
-     "name": "Jonas Brodin",
-     "team": "Wild",
-     "url": "https://sv.wikipedia.org/wiki/Jonas_Brodin",
-     "stats": {
-      "assists": 0,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": 0,
-      "points": 0,
-      "shots": 0,
-      "toi": "17:41"
-     },
-     "page": "spelare/jonas-brodin/"
-    },
-    {
-     "name": "Anton Wahlberg",
-     "team": "Ducks",
-     "url": "https://sv.wikipedia.org/wiki/Anton_Wahlberg_(ishockeyspelare)",
-     "stats": {
-      "assists": 0,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": 0,
-      "points": 0,
-      "shots": 0,
-      "toi": "13:06"
-     },
-     "page": "spelare/anton-wahlberg/"
-    },
-    {
-     "name": "Leo Carlsson",
-     "team": "Ducks",
-     "url": "https://sv.wikipedia.org/wiki/Leo_Carlsson",
-     "stats": {
-      "assists": 0,
-      "goals": 1,
-      "kind": "skater",
-      "plusMinus": 0,
-      "points": 1,
-      "shots": 2,
-      "toi": "20:21"
-     },
-     "page": "spelare/leo-carlsson/"
+     "name": "Hampus Lindholm",
+     "team": "Bruins",
+     "url": "https://sv.wikipedia.org/wiki/Hampus_Lindholm",
+     "page": "spelare/hampus-lindholm/"
     }
    ],
+   "tv": {
+    "status": "unknown",
+    "service": null,
+    "channel": null,
+    "source": null,
+    "note": "Kolla närmare matchen",
+    "label": "Viaplay eller Disney+"
+   },
    "teams": [
     {
-     "name": "Minnesota Wild",
-     "page": "lag/minnesota-wild/"
+     "name": "New Jersey Devils",
+     "page": "lag/new-jersey-devils/"
     },
     {
-     "name": "Anaheim Ducks",
-     "page": "lag/anaheim-ducks/"
+     "name": "Boston Bruins",
+     "page": "lag/boston-bruins/"
     }
    ],
-   "page": "match/minnesota-wild-anaheim-ducks-18-dec/"
+   "page": "match/new-jersey-devils-boston-bruins-27-dec/"
   },
   {
-   "id": "nhl-2026020565",
+   "id": "nhl-2026020617",
    "sport": "Ishockey",
    "competition": "NHL",
-   "start": "2026-12-19T02:00:00Z",
-   "title": "Colorado Avalanche – Carolina Hurricanes",
-   "score": "3–4 efter förlängning",
+   "start": "2026-12-28T00:00:00Z",
+   "title": "New York Islanders – Ottawa Senators",
    "swedes": [
-    {
-     "name": "Gabriel Landeskog",
-     "team": "Avalanche",
-     "url": "https://sv.wikipedia.org/wiki/Gabriel_Landeskog",
-     "stats": {
-      "assists": 1,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": -2,
-      "points": 1,
-      "shots": 2,
-      "toi": "19:00"
-     },
-     "page": "spelare/gabriel-landeskog/"
-    }
-   ],
-   "teams": [
-    {
-     "name": "Colorado Avalanche",
-     "page": "lag/colorado-avalanche/"
-    },
-    {
-     "name": "Carolina Hurricanes",
-     "page": "lag/carolina-hurricanes/"
-    }
-   ],
-   "page": "match/colorado-avalanche-carolina-hurricanes-18-dec/"
-  },
-  {
-   "id": "nhl-2026020566",
-   "sport": "Ishockey",
-   "competition": "NHL",
-   "start": "2026-12-19T03:00:00Z",
-   "title": "Vegas Golden Knights – New York Islanders",
-   "score": "2–3 efter förlängning",
-   "swedes": [
-    {
-     "name": "Rasmus Andersson",
-     "team": "Golden Knights",
-     "url": null,
-     "stats": {
-      "assists": 0,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": 1,
-      "points": 0,
-      "shots": 0,
-      "toi": "20:51"
-     },
-     "page": "spelare/rasmus-andersson/"
-    },
-    {
-     "name": "Victor Olofsson",
-     "team": "Golden Knights",
-     "url": "https://sv.wikipedia.org/wiki/Victor_Olofsson",
-     "stats": {
-      "kind": "dnp"
-     },
-     "page": "spelare/victor-olofsson/"
-    },
-    {
-     "name": "William Karlsson",
-     "team": "Golden Knights",
-     "url": "https://sv.wikipedia.org/wiki/William_Karlsson",
-     "stats": {
-      "assists": 1,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": 1,
-      "points": 1,
-      "shots": 1,
-      "toi": "18:11"
-     },
-     "page": "spelare/william-karlsson/"
-    },
     {
      "name": "Emil Heineman",
      "team": "Islanders",
      "url": "https://sv.wikipedia.org/wiki/Emil_Heineman",
-     "stats": {
-      "assists": 0,
-      "goals": 1,
-      "kind": "skater",
-      "plusMinus": 0,
-      "points": 1,
-      "shots": 4,
-      "toi": "19:59"
-     },
      "page": "spelare/emil-heineman/"
     },
     {
      "name": "Pierre Engvall",
      "team": "Islanders",
      "url": "https://sv.wikipedia.org/wiki/Pierre_Engvall",
-     "stats": {
-      "kind": "dnp"
-     },
      "page": "spelare/pierre-engvall/"
     },
     {
-     "name": "Simon Holmstrom",
+     "name": "Simon Holmström",
      "team": "Islanders",
      "url": "https://sv.wikipedia.org/wiki/Simon_Holmstr%C3%B6m",
-     "stats": {
-      "assists": 0,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": -1,
-      "points": 0,
-      "shots": 2,
-      "toi": "20:32"
-     },
      "page": "spelare/simon-holmstrom/"
     },
     {
      "name": "Victor Eklund",
      "team": "Islanders",
      "url": "https://sv.wikipedia.org/wiki/Victor_Eklund",
-     "stats": {
-      "assists": 1,
-      "goals": 0,
-      "kind": "skater",
-      "plusMinus": 0,
-      "points": 1,
-      "shots": 0,
-      "toi": "15:15"
-     },
      "page": "spelare/victor-eklund/"
+    },
+    {
+     "name": "André Burakovsky",
+     "team": "Senators",
+     "url": "https://sv.wikipedia.org/wiki/Andr%C3%A9_Burakovsky",
+     "page": "spelare/andre-burakovsky/"
+    },
+    {
+     "name": "Fabian Zetterlund",
+     "team": "Senators",
+     "url": "https://sv.wikipedia.org/wiki/Fabian_Zetterlund",
+     "page": "spelare/fabian-zetterlund/"
+    },
+    {
+     "name": "Linus Ullmark",
+     "team": "Senators",
+     "url": "https://sv.wikipedia.org/wiki/Linus_Ullmark",
+     "page": "spelare/linus-ullmark/"
+    },
+    {
+     "name": "Samuel Ersson",
+     "team": "Senators",
+     "url": "https://sv.wikipedia.org/wiki/Samuel_Ersson",
+     "page": "spelare/samuel-ersson/"
+    },
+    {
+     "name": "William Eklund",
+     "team": "Senators",
+     "url": "https://sv.wikipedia.org/wiki/William_Eklund",
+     "page": "spelare/william-eklund/"
     }
    ],
+   "tv": {
+    "status": "unknown",
+    "service": null,
+    "channel": null,
+    "source": null,
+    "note": "Kolla närmare matchen",
+    "label": "Viaplay eller Disney+"
+   },
    "teams": [
-    {
-     "name": "Vegas Golden Knights",
-     "page": "lag/vegas-golden-knights/"
-    },
     {
      "name": "New York Islanders",
      "page": "lag/new-york-islanders/"
+    },
+    {
+     "name": "Ottawa Senators",
+     "page": "lag/ottawa-senators/"
     }
    ],
-   "page": "match/vegas-golden-knights-new-york-islanders-18-dec/"
+   "page": "match/new-york-islanders-ottawa-senators-27-dec/"
   },
+  {
+   "id": "nhl-2026020618",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-28T01:00:00Z",
+   "title": "Anaheim Ducks – Colorado Avalanche",
+   "swedes": [
+    {
+     "name": "Anton Wahlberg",
+     "team": "Ducks",
+     "url": "https://sv.wikipedia.org/wiki/Anton_Wahlberg_(ishockeyspelare)",
+     "page": "spelare/anton-wahlberg/"
+    },
+    {
+     "name": "Leo Carlsson",
+     "team": "Ducks",
+     "url": "https://sv.wikipedia.org/wiki/Leo_Carlsson",
+     "page": "spelare/leo-carlsson/"
+    },
+    {
+     "name": "Gabriel Landeskog",
+     "team": "Avalanche",
+     "url": "https://sv.wikipedia.org/wiki/Gabriel_Landeskog",
+     "page": "spelare/gabriel-landeskog/"
+    }
+   ],
+   "tv": {
+    "status": "unknown",
+    "service": null,
+    "channel": null,
+    "source": null,
+    "note": "Kolla närmare matchen",
+    "label": "Viaplay eller Disney+"
+   },
+   "teams": [
+    {
+     "name": "Anaheim Ducks",
+     "page": "lag/anaheim-ducks/"
+    },
+    {
+     "name": "Colorado Avalanche",
+     "page": "lag/colorado-avalanche/"
+    }
+   ],
+   "page": "match/anaheim-ducks-colorado-avalanche-27-dec/"
+  }
+ ],
+ "results": [
   {
    "id": "560695",
    "sport": "Fotboll",
@@ -4467,6 +4144,942 @@
     }
    ],
    "page": "match/venezia-fc-monza-20-dec/"
+  },
+  {
+   "id": "564794",
+   "sport": "Fotboll",
+   "competition": "La Liga",
+   "start": "2026-12-20T15:15:00Z",
+   "title": "Celta – Atleti",
+   "score": "0–2",
+   "swedes": [
+    {
+     "name": "Carl Starfelt",
+     "team": "Celta",
+     "url": "https://sv.wikipedia.org/wiki/Carl_Starfelt",
+     "page": "spelare/carl-starfelt/"
+    },
+    {
+     "name": "Williot Swedberg",
+     "team": "Celta",
+     "url": "https://sv.wikipedia.org/wiki/Williot_Swedberg",
+     "page": "spelare/williot-swedberg/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Celta",
+     "page": "lag/celta/"
+    },
+    {
+     "name": "Atleti",
+     "page": "lag/atleti/"
+    }
+   ],
+   "page": "match/celta-atleti-20-dec/"
+  },
+  {
+   "id": "558796",
+   "sport": "Fotboll",
+   "competition": "Eredivisie",
+   "start": "2026-12-20T15:45:00Z",
+   "title": "Go Ahead – Ajax",
+   "score": "0–0",
+   "swedes": [
+    {
+     "name": "Victor Edvardsen",
+     "team": "Go Ahead",
+     "url": "https://sv.wikipedia.org/wiki/Victor_Edvardsen",
+     "page": "spelare/victor-edvardsen/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Go Ahead",
+     "page": "lag/go-ahead/"
+    },
+    {
+     "name": "Ajax",
+     "page": "lag/ajax/"
+    }
+   ],
+   "page": "match/go-ahead-ajax-20-dec/"
+  },
+  {
+   "id": "560699",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-20T16:30:00Z",
+   "title": "Arsenal – Man United",
+   "score": "3–2",
+   "swedes": [
+    {
+     "name": "Viktor Gyökeres",
+     "team": "Arsenal",
+     "url": "https://sv.wikipedia.org/wiki/Viktor_Gy%C3%B6keres",
+     "page": "spelare/viktor-gyokeres/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Arsenal",
+     "page": "lag/arsenal/"
+    },
+    {
+     "name": "Man United",
+     "page": "lag/man-united/"
+    }
+   ],
+   "page": "match/arsenal-man-united-20-dec/"
+  },
+  {
+   "id": "558485",
+   "sport": "Fotboll",
+   "competition": "Serie A",
+   "start": "2026-12-20T17:00:00Z",
+   "title": "Genoa – Udinese",
+   "score": "0–2",
+   "swedes": [
+    {
+     "name": "Jesper Karlström",
+     "team": "Udinese",
+     "url": "https://sv.wikipedia.org/wiki/Jesper_Karlstr%C3%B6m",
+     "page": "spelare/jesper-karlstrom/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Genoa",
+     "page": "lag/genoa/"
+    },
+    {
+     "name": "Udinese",
+     "page": "lag/udinese/"
+    }
+   ],
+   "page": "match/genoa-udinese-20-dec/"
+  },
+  {
+   "id": "nhl-2026020576",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-20T18:00:00Z",
+   "title": "Boston Bruins – Philadelphia Flyers",
+   "score": "1–4",
+   "swedes": [
+    {
+     "name": "Elias Lindholm",
+     "team": "Bruins",
+     "url": "https://sv.wikipedia.org/wiki/Elias_Lindholm",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/elias-lindholm/"
+    },
+    {
+     "name": "Hampus Lindholm",
+     "team": "Bruins",
+     "url": "https://sv.wikipedia.org/wiki/Hampus_Lindholm",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/hampus-lindholm/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Boston Bruins",
+     "page": "lag/boston-bruins/"
+    },
+    {
+     "name": "Philadelphia Flyers",
+     "page": "lag/philadelphia-flyers/"
+    }
+   ],
+   "page": "match/boston-bruins-philadelphia-flyers-20-dec/"
+  },
+  {
+   "id": "565893",
+   "sport": "Fotboll",
+   "competition": "Bundesliga",
+   "start": "2026-12-20T18:30:00Z",
+   "title": "Schalke – M'gladbach",
+   "score": "2–1",
+   "swedes": [
+    {
+     "name": "Hugo Bolin",
+     "team": "M'gladbach",
+     "url": "https://sv.wikipedia.org/wiki/Hugo_Bolin",
+     "page": "spelare/hugo-bolin/"
+    },
+    {
+     "name": "Isac Lidberg",
+     "team": "M'gladbach",
+     "url": "https://sv.wikipedia.org/wiki/Isac_Lidberg",
+     "page": "spelare/isac-lidberg/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Schalke",
+     "page": "lag/schalke/"
+    },
+    {
+     "name": "M'gladbach",
+     "page": "lag/m-gladbach/"
+    }
+   ],
+   "page": "match/schalke-m-gladbach-20-dec/"
+  },
+  {
+   "id": "558483",
+   "sport": "Fotboll",
+   "competition": "Serie A",
+   "start": "2026-12-20T19:45:00Z",
+   "title": "Atalanta – Napoli",
+   "score": "2–2",
+   "swedes": [
+    {
+     "name": "Isak Hien",
+     "team": "Atalanta",
+     "url": "https://sv.wikipedia.org/wiki/Isak_Hien",
+     "page": "spelare/isak-hien/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Atalanta",
+     "page": "lag/atalanta/"
+    },
+    {
+     "name": "Napoli",
+     "page": "lag/napoli/"
+    }
+   ],
+   "page": "match/atalanta-napoli-20-dec/"
+  },
+  {
+   "id": "567389",
+   "sport": "Fotboll",
+   "competition": "Primeira Liga",
+   "start": "2026-12-20T20:30:00Z",
+   "title": "Santa Clara – Vitória SC",
+   "score": "1–1",
+   "swedes": [
+    {
+     "name": "Victor Andersson",
+     "team": "Vitória SC",
+     "url": "https://sv.wikipedia.org/wiki/Victor_Andersson_(fotbollsspelare)",
+     "page": "spelare/victor-andersson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Santa Clara",
+     "page": "lag/santa-clara/"
+    },
+    {
+     "name": "Vitória SC",
+     "page": "lag/vitoria-sc/"
+    }
+   ],
+   "page": "match/santa-clara-vitoria-sc-20-dec/"
+  },
+  {
+   "id": "nhl-2026020578",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-20T22:00:00Z",
+   "title": "Detroit Red Wings – Tampa Bay Lightning",
+   "score": "4–1",
+   "swedes": [
+    {
+     "name": "Albert Johansson",
+     "team": "Red Wings",
+     "url": "https://sv.wikipedia.org/wiki/Albert_Johansson_(ishockeyspelare)",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "18:26"
+     },
+     "page": "spelare/albert-johansson/"
+    },
+    {
+     "name": "Anton Johansson",
+     "team": "Red Wings",
+     "url": null,
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 0,
+      "shots": 1,
+      "toi": "13:07"
+     },
+     "page": "spelare/anton-johansson/"
+    },
+    {
+     "name": "Lucas Raymond",
+     "team": "Red Wings",
+     "url": "https://sv.wikipedia.org/wiki/Lucas_Raymond",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 1,
+      "shots": 4,
+      "toi": "19:32"
+     },
+     "page": "spelare/lucas-raymond/"
+    },
+    {
+     "name": "Simon Edvinsson",
+     "team": "Red Wings",
+     "url": "https://sv.wikipedia.org/wiki/Simon_Edvinsson",
+     "stats": {
+      "assists": 0,
+      "goals": 1,
+      "kind": "skater",
+      "plusMinus": 2,
+      "points": 1,
+      "shots": 4,
+      "toi": "26:29"
+     },
+     "page": "spelare/simon-edvinsson/"
+    },
+    {
+     "name": "Viktor Arvidsson",
+     "team": "Red Wings",
+     "url": "https://sv.wikipedia.org/wiki/Viktor_Arvidsson",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "18:26"
+     },
+     "page": "spelare/viktor-arvidsson/"
+    },
+    {
+     "name": "William Wallinder",
+     "team": "Red Wings",
+     "url": "https://sv.wikipedia.org/wiki/William_Wallinder",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 0,
+      "shots": 1,
+      "toi": "11:24"
+     },
+     "page": "spelare/william-wallinder/"
+    },
+    {
+     "name": "Dennis Hildeby",
+     "team": "Lightning",
+     "url": "https://sv.wikipedia.org/wiki/Dennis_Hildeby",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/dennis-hildeby/"
+    },
+    {
+     "name": "Pontus Holmberg",
+     "team": "Lightning",
+     "url": "https://sv.wikipedia.org/wiki/Pontus_Holmberg",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/pontus-holmberg/"
+    },
+    {
+     "name": "Victor Hedman",
+     "team": "Lightning",
+     "url": "https://sv.wikipedia.org/wiki/Victor_Hedman",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "11:23"
+     },
+     "page": "spelare/victor-hedman/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Detroit Red Wings",
+     "page": "lag/detroit-red-wings/"
+    },
+    {
+     "name": "Tampa Bay Lightning",
+     "page": "lag/tampa-bay-lightning/"
+    }
+   ],
+   "page": "match/detroit-red-wings-tampa-bay-lightning-20-dec/"
+  },
+  {
+   "id": "nhl-2026020580",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-20T22:00:00Z",
+   "title": "Winnipeg Jets – Dallas Stars",
+   "score": "3–5",
+   "swedes": [
+    {
+     "name": "Elias Salomonsson",
+     "team": "Jets",
+     "url": "https://sv.wikipedia.org/wiki/Elias_Salomonsson",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 2,
+      "toi": "12:01"
+     },
+     "page": "spelare/elias-salomonsson/"
+    },
+    {
+     "name": "Isak Rosen",
+     "team": "Jets",
+     "url": "https://sv.wikipedia.org/wiki/Isak_Ros%C3%A9n",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "04:39"
+     },
+     "page": "spelare/isak-rosen/"
+    },
+    {
+     "name": "Viggo Björck",
+     "team": "Jets",
+     "url": "https://sv.wikipedia.org/wiki/Viggo_Bj%C3%B6rck",
+     "stats": {
+      "assists": 0,
+      "goals": 1,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 1,
+      "shots": 2,
+      "toi": "15:56"
+     },
+     "page": "spelare/viggo-bjorck/"
+    },
+    {
+     "name": "Nils Lundkvist",
+     "team": "Stars",
+     "url": "https://sv.wikipedia.org/wiki/Nils_Lundkvist",
+     "stats": {
+      "assists": 2,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 2,
+      "points": 2,
+      "shots": 1,
+      "toi": "16:10"
+     },
+     "page": "spelare/nils-lundkvist/"
+    },
+    {
+     "name": "Oskar Bäck",
+     "team": "Stars",
+     "url": "https://sv.wikipedia.org/wiki/Oskar_B%C3%A4ck",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 2,
+      "points": 1,
+      "shots": 0,
+      "toi": "11:59"
+     },
+     "page": "spelare/oskar-back/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Winnipeg Jets",
+     "page": "lag/winnipeg-jets/"
+    },
+    {
+     "name": "Dallas Stars",
+     "page": "lag/dallas-stars/"
+    }
+   ],
+   "page": "match/winnipeg-jets-dallas-stars-20-dec/"
+  },
+  {
+   "id": "nhl-2026020579",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-20T23:00:00Z",
+   "title": "Buffalo Sabres – Los Angeles Kings",
+   "score": "5–2",
+   "swedes": [
+    {
+     "name": "Noah Ostlund",
+     "team": "Sabres",
+     "url": "https://sv.wikipedia.org/wiki/Noah_%C3%96stlund",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/noah-ostlund/"
+    },
+    {
+     "name": "Rasmus Dahlin",
+     "team": "Sabres",
+     "url": "https://sv.wikipedia.org/wiki/Rasmus_Dahlin",
+     "stats": {
+      "assists": 0,
+      "goals": 1,
+      "kind": "skater",
+      "plusMinus": 2,
+      "points": 1,
+      "shots": 4,
+      "toi": "23:48"
+     },
+     "page": "spelare/rasmus-dahlin/"
+    },
+    {
+     "name": "Adrian Kempe",
+     "team": "Kings",
+     "url": "https://sv.wikipedia.org/wiki/Adrian_Kempe",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -3,
+      "points": 0,
+      "shots": 4,
+      "toi": "17:59"
+     },
+     "page": "spelare/adrian-kempe/"
+    },
+    {
+     "name": "Andre Lee",
+     "team": "Kings",
+     "url": "https://sv.wikipedia.org/wiki/Andre_Lee",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "10:37"
+     },
+     "page": "spelare/andre-lee/"
+    },
+    {
+     "name": "Anton Forsberg",
+     "team": "Kings",
+     "url": "https://sv.wikipedia.org/wiki/Anton_Forsberg",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/anton-forsberg/"
+    },
+    {
+     "name": "Erik Gustafsson",
+     "team": "Kings",
+     "url": null,
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 1,
+      "shots": 0,
+      "toi": "20:52"
+     },
+     "page": "spelare/erik-gustafsson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Buffalo Sabres",
+     "page": "lag/buffalo-sabres/"
+    },
+    {
+     "name": "Los Angeles Kings",
+     "page": "lag/los-angeles-kings/"
+    }
+   ],
+   "page": "match/buffalo-sabres-los-angeles-kings-20-dec/"
+  },
+  {
+   "id": "nhl-2026020583",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-21T00:00:00Z",
+   "title": "Edmonton Oilers – Anaheim Ducks",
+   "score": "3–2",
+   "swedes": [
+    {
+     "name": "Filip Hallander",
+     "team": "Oilers",
+     "url": "https://sv.wikipedia.org/wiki/Filip_H%C3%A5llander",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/filip-hallander/"
+    },
+    {
+     "name": "Mattias Ekholm",
+     "team": "Oilers",
+     "url": "https://sv.wikipedia.org/wiki/Mattias_Ekholm",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 1,
+      "shots": 1,
+      "toi": "19:30"
+     },
+     "page": "spelare/mattias-ekholm/"
+    },
+    {
+     "name": "Mattias Janmark",
+     "team": "Oilers",
+     "url": "https://sv.wikipedia.org/wiki/Mattias_Janmark",
+     "stats": {
+      "kind": "dnp"
+     },
+     "page": "spelare/mattias-janmark/"
+    },
+    {
+     "name": "Anton Wahlberg",
+     "team": "Ducks",
+     "url": "https://sv.wikipedia.org/wiki/Anton_Wahlberg_(ishockeyspelare)",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "08:17"
+     },
+     "page": "spelare/anton-wahlberg/"
+    },
+    {
+     "name": "Leo Carlsson",
+     "team": "Ducks",
+     "url": "https://sv.wikipedia.org/wiki/Leo_Carlsson",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 1,
+      "shots": 5,
+      "toi": "25:09"
+     },
+     "page": "spelare/leo-carlsson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Edmonton Oilers",
+     "page": "lag/edmonton-oilers/"
+    },
+    {
+     "name": "Anaheim Ducks",
+     "page": "lag/anaheim-ducks/"
+    }
+   ],
+   "page": "match/edmonton-oilers-anaheim-ducks-20-dec/"
+  },
+  {
+   "id": "nhl-2026020581",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-21T00:00:00Z",
+   "title": "New Jersey Devils – Nashville Predators",
+   "score": "2–3",
+   "swedes": [
+    {
+     "name": "Jesper Boqvist",
+     "team": "Devils",
+     "url": "https://sv.wikipedia.org/wiki/Jesper_Boqvist",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 0,
+      "toi": "06:33"
+     },
+     "page": "spelare/jesper-boqvist/"
+    },
+    {
+     "name": "Jesper Bratt",
+     "team": "Devils",
+     "url": "https://sv.wikipedia.org/wiki/Jesper_Bratt",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -2,
+      "points": 0,
+      "shots": 0,
+      "toi": "12:57"
+     },
+     "page": "spelare/jesper-bratt/"
+    },
+    {
+     "name": "Adam Edstrom",
+     "team": "Predators",
+     "url": "https://sv.wikipedia.org/wiki/Adam_Edstr%C3%B6m",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 0,
+      "shots": 1,
+      "toi": "12:48"
+     },
+     "page": "spelare/adam-edstrom/"
+    },
+    {
+     "name": "Adam Wilsby",
+     "team": "Predators",
+     "url": "https://sv.wikipedia.org/wiki/Adam_Wilsby",
+     "stats": {
+      "assists": 0,
+      "goals": 1,
+      "kind": "skater",
+      "plusMinus": 2,
+      "points": 1,
+      "shots": 1,
+      "toi": "21:11"
+     },
+     "page": "spelare/adam-wilsby/"
+    },
+    {
+     "name": "Filip Forsberg",
+     "team": "Predators",
+     "url": "https://sv.wikipedia.org/wiki/Filip_Forsberg",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 2,
+      "points": 1,
+      "shots": 2,
+      "toi": "23:02"
+     },
+     "page": "spelare/filip-forsberg/"
+    },
+    {
+     "name": "Nils Hoglander",
+     "team": "Predators",
+     "url": "https://sv.wikipedia.org/wiki/Nils_H%C3%B6glander",
+     "stats": {
+      "assists": 0,
+      "goals": 1,
+      "kind": "skater",
+      "plusMinus": 2,
+      "points": 1,
+      "shots": 2,
+      "toi": "12:48"
+     },
+     "page": "spelare/nils-hoglander/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "New Jersey Devils",
+     "page": "lag/new-jersey-devils/"
+    },
+    {
+     "name": "Nashville Predators",
+     "page": "lag/nashville-predators/"
+    }
+   ],
+   "page": "match/new-jersey-devils-nashville-predators-20-dec/"
+  },
+  {
+   "id": "nhl-2026020582",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-21T00:00:00Z",
+   "title": "New York Islanders – New York Rangers",
+   "score": "4–3 efter förlängning",
+   "swedes": [
+    {
+     "name": "Emil Heineman",
+     "team": "Islanders",
+     "url": "https://sv.wikipedia.org/wiki/Emil_Heineman",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 0,
+      "shots": 2,
+      "toi": "19:09"
+     },
+     "page": "spelare/emil-heineman/"
+    },
+    {
+     "name": "Pierre Engvall",
+     "team": "Islanders",
+     "url": "https://sv.wikipedia.org/wiki/Pierre_Engvall",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "09:34"
+     },
+     "page": "spelare/pierre-engvall/"
+    },
+    {
+     "name": "Simon Holmstrom",
+     "team": "Islanders",
+     "url": "https://sv.wikipedia.org/wiki/Simon_Holmstr%C3%B6m",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 1,
+      "shots": 2,
+      "toi": "20:07"
+     },
+     "page": "spelare/simon-holmstrom/"
+    },
+    {
+     "name": "Victor Eklund",
+     "team": "Islanders",
+     "url": "https://sv.wikipedia.org/wiki/Victor_Eklund",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 1,
+      "shots": 1,
+      "toi": "16:35"
+     },
+     "page": "spelare/victor-eklund/"
+    },
+    {
+     "name": "Marcus Pettersson",
+     "team": "Rangers",
+     "url": "https://sv.wikipedia.org/wiki/Marcus_Pettersson",
+     "stats": {
+      "assists": 1,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": -1,
+      "points": 1,
+      "shots": 0,
+      "toi": "20:55"
+     },
+     "page": "spelare/marcus-pettersson/"
+    },
+    {
+     "name": "Mika Zibanejad",
+     "team": "Rangers",
+     "url": "https://sv.wikipedia.org/wiki/Mika_Zibanejad",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 4,
+      "toi": "22:40"
+     },
+     "page": "spelare/mika-zibanejad/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "New York Islanders",
+     "page": "lag/new-york-islanders/"
+    },
+    {
+     "name": "New York Rangers",
+     "page": "lag/new-york-rangers/"
+    }
+   ],
+   "page": "match/new-york-islanders-new-york-rangers-20-dec/"
+  },
+  {
+   "id": "nhl-2026020584",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2026-12-21T01:00:00Z",
+   "title": "Colorado Avalanche – Seattle Kraken",
+   "score": "5–4 efter förlängning",
+   "swedes": [
+    {
+     "name": "Gabriel Landeskog",
+     "team": "Avalanche",
+     "url": "https://sv.wikipedia.org/wiki/Gabriel_Landeskog",
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 1,
+      "points": 0,
+      "shots": 1,
+      "toi": "18:55"
+     },
+     "page": "spelare/gabriel-landeskog/"
+    },
+    {
+     "name": "Adam Larsson",
+     "team": "Kraken",
+     "url": null,
+     "stats": {
+      "assists": 0,
+      "goals": 0,
+      "kind": "skater",
+      "plusMinus": 0,
+      "points": 0,
+      "shots": 1,
+      "toi": "18:43"
+     },
+     "page": "spelare/adam-larsson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Colorado Avalanche",
+     "page": "lag/colorado-avalanche/"
+    },
+    {
+     "name": "Seattle Kraken",
+     "page": "lag/seattle-kraken/"
+    }
+   ],
+   "page": "match/colorado-avalanche-seattle-kraken-20-dec/"
   }
  ]
 }

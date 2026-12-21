@@ -213,4 +213,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  /match/washington-capitals-columbus-blue-jackets-26-dec/
 URL:https://patv.se/match/washington-capitals-columbus-blue-jackets-26-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020613@patv.se
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Stockholm:20261228T000000
+DTEND;TZID=Europe/Stockholm:20261228T030000
+SUMMARY:Columbus Blue Jackets – Edmonton Oilers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Isac Lundeström\, Filip Hållander\, Mattias Ekholm\, Mattias Janmar
+ k. https://patv.se/match/columbus-blue-jackets-edmonton-oilers-27-dec/
+URL:https://patv.se/match/columbus-blue-jackets-edmonton-oilers-27-dec/
+END:VEVENT
 END:VCALENDAR

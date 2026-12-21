@@ -179,14 +179,13 @@ URL:https://patv.se/match/minnesota-wild-anaheim-ducks-18-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020583@patv.se
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Stockholm:20261221T010000
 DTEND;TZID=Europe/Stockholm:20261221T040000
-SUMMARY:Edmonton Oilers – Anaheim Ducks (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Filip Hållander\, Mattias Ekholm\, Mattias Janmark\, Anton Wahlberg\
- , Leo Carlsson. https://patv.se/match/edmonton-oilers-anaheim-ducks-20-dec
- /
+SUMMARY:Edmonton Oilers – Anaheim Ducks 3–2
+DESCRIPTION:NHL. Slutresultat 3–2. Svenskar: Filip Hallander\, Mattias Ek
+ holm\, Mattias Janmark\, Anton Wahlberg\, Leo Carlsson. https://patv.se/ma
+ tch/edmonton-oilers-anaheim-ducks-20-dec/
 URL:https://patv.se/match/edmonton-oilers-anaheim-ducks-20-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -200,5 +199,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  William Karlsson. https://patv.se/match/anaheim-ducks-vegas-golden-knights
  -22-dec/
 URL:https://patv.se/match/anaheim-ducks-vegas-golden-knights-22-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020618@patv.se
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Stockholm:20261228T020000
+DTEND;TZID=Europe/Stockholm:20261228T050000
+SUMMARY:Anaheim Ducks – Colorado Avalanche (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Wahlberg\, Leo Carlsson\, Gabriel Landeskog. https://patv.se/ma
+ tch/anaheim-ducks-colorado-avalanche-27-dec/
+URL:https://patv.se/match/anaheim-ducks-colorado-avalanche-27-dec/
 END:VEVENT
 END:VCALENDAR

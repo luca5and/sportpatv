@@ -177,4 +177,15 @@ DESCRIPTION:NHL. Slutresultat 2–5. Svenskar: Anton Frondell\, Andre Burak
  . https://patv.se/match/chicago-blackhawks-ottawa-senators-20-dec/
 URL:https://patv.se/match/chicago-blackhawks-ottawa-senators-20-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020612@patv.se
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Stockholm:20261227T210000
+DTEND;TZID=Europe/Stockholm:20261228T000000
+SUMMARY:Chicago Blackhawks – Philadelphia Flyers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Frondell. https://patv.se/match/chicago-blackhawks-philadelphia
+ -flyers-27-dec/
+URL:https://patv.se/match/chicago-blackhawks-philadelphia-flyers-27-dec/
+END:VEVENT
 END:VCALENDAR

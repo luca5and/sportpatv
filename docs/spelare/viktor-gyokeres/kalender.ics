@@ -97,12 +97,22 @@ URL:https://patv.se/match/arsenal-bournemouth-13-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:560699@patv.se
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Stockholm:20261220T173000
 DTEND;TZID=Europe/Stockholm:20261220T193000
-SUMMARY:Arsenal – Man United (Viaplay)
-DESCRIPTION:Premier League. TV i Sverige: Viaplay (bör sändas). Svenskar:
-  Viktor Gyökeres. https://patv.se/match/arsenal-man-united-20-dec/
+SUMMARY:Arsenal – Man United 3–2
+DESCRIPTION:Premier League. Slutresultat 3–2. Svenskar: Viktor Gyökeres.
+  https://patv.se/match/arsenal-man-united-20-dec/
 URL:https://patv.se/match/arsenal-man-united-20-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:560704@patv.se
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Stockholm:20261227T200000
+DTEND;TZID=Europe/Stockholm:20261227T220000
+SUMMARY:Crystal Palace – Arsenal (Viaplay)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay (bör sändas). Svenskar:
+  Viktor Gyökeres. https://patv.se/match/crystal-palace-arsenal-27-dec/
+URL:https://patv.se/match/crystal-palace-arsenal-27-dec/
 END:VEVENT
 END:VCALENDAR

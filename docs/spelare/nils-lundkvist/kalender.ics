@@ -156,13 +156,13 @@ URL:https://patv.se/match/winnipeg-jets-dallas-stars-19-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020580@patv.se
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261221T000000Z
 DTSTART;TZID=Europe/Stockholm:20261220T230000
 DTEND;TZID=Europe/Stockholm:20261221T020000
-SUMMARY:Winnipeg Jets – Dallas Stars (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Elias Salomonsson\, Isak Rosén\, Viggo Björck\, Nils Lundkvist\, Os
- kar Bäck. https://patv.se/match/winnipeg-jets-dallas-stars-20-dec/
+SUMMARY:Winnipeg Jets – Dallas Stars 3–5
+DESCRIPTION:NHL. Slutresultat 3–5. Svenskar: Elias Salomonsson\, Isak Ros
+ en\, Viggo Björck\, Nils Lundkvist\, Oskar Bäck. https://patv.se/match/w
+ innipeg-jets-dallas-stars-20-dec/
 URL:https://patv.se/match/winnipeg-jets-dallas-stars-20-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -175,5 +175,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Nils Lundkvist\, Oskar Bäck\, Andreas Englund\, Mikael Backlund. htt
  ps://patv.se/match/dallas-stars-calgary-flames-22-dec/
 URL:https://patv.se/match/dallas-stars-calgary-flames-22-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020615@patv.se
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Stockholm:20261228T010000
+DTEND;TZID=Europe/Stockholm:20261228T040000
+SUMMARY:Montréal Canadiens – Dallas Stars (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Oliver Kapanen\, Nils Lundkvist\, Oskar Bäck. https://patv.se/match/
+ montreal-canadiens-dallas-stars-27-dec/
+URL:https://patv.se/match/montreal-canadiens-dallas-stars-27-dec/
 END:VEVENT
 END:VCALENDAR

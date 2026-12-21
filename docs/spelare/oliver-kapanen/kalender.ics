@@ -202,4 +202,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  v.se/match/montreal-canadiens-toronto-maple-leafs-26-dec/
 URL:https://patv.se/match/montreal-canadiens-toronto-maple-leafs-26-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020615@patv.se
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=Europe/Stockholm:20261228T010000
+DTEND;TZID=Europe/Stockholm:20261228T040000
+SUMMARY:Montréal Canadiens – Dallas Stars (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Oliver Kapanen\, Nils Lundkvist\, Oskar Bäck. https://patv.se/match/
+ montreal-canadiens-dallas-stars-27-dec/
+URL:https://patv.se/match/montreal-canadiens-dallas-stars-27-dec/
+END:VEVENT
 END:VCALENDAR
