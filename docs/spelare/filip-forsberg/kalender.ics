@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020362@patv.se
-DTSTAMP:20261122T000000Z
-DTSTART;TZID=Europe/Stockholm:20261122T000000
-DTEND;TZID=Europe/Stockholm:20261122T030000
-SUMMARY:Nashville Predators – Pittsburgh Penguins 4–3
-DESCRIPTION:NHL. Slutresultat 4–3. Svenskar: Adam Edstrom\, Adam Wilsby\,
-  Filip Forsberg\, Nils Hoglander\, Elmer Soderblom\, Erik Karlsson\, Ricka
- rd Rakell. https://patv.se/match/nashville-predators-pittsburgh-penguins-2
- 1-nov/
-URL:https://patv.se/match/nashville-predators-pittsburgh-penguins-21-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020395@patv.se
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Europe/Stockholm:20261126T020000
@@ -207,5 +195,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  Arvidsson\, William Wallinder. https://patv.se/match/nashville-predators-d
  etroit-red-wings-26-dec/
 URL:https://patv.se/match/nashville-predators-detroit-red-wings-26-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020621@patv.se
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Stockholm:20261229T010000
+DTEND;TZID=Europe/Stockholm:20261229T040000
+SUMMARY:Florida Panthers – Nashville Predators (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Gustav Forsling\, Jacob Markström\, Adam Edström\, Adam Wilsby\, Fi
+ lip Forsberg\, Nils Höglander. https://patv.se/match/florida-panthers-nas
+ hville-predators-28-dec/
+URL:https://patv.se/match/florida-panthers-nashville-predators-28-dec/
 END:VEVENT
 END:VCALENDAR

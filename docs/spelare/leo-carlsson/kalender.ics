@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020370@patv.se
-DTSTAMP:20261122T000000Z
-DTSTART;TZID=Europe/Stockholm:20261122T030000
-DTEND;TZID=Europe/Stockholm:20261122T060000
-SUMMARY:Utah Mammoth – Anaheim Ducks 3–2
-DESCRIPTION:NHL. Slutresultat 3–2. Svenskar: Kevin Stenlund\, Leo Carlsso
- n. https://patv.se/match/utah-mammoth-anaheim-ducks-21-nov/
-URL:https://patv.se/match/utah-mammoth-anaheim-ducks-21-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020383@patv.se
 DTSTAMP:20261124T000000Z
 DTSTART;TZID=Europe/Stockholm:20261124T034000

@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:560642@patv.se
-DTSTAMP:20261122T000000Z
-DTSTART;TZID=Europe/Stockholm:20261121T160000
-DTEND;TZID=Europe/Stockholm:20261121T180000
-SUMMARY:Chelsea – Leeds United 1–4
-DESCRIPTION:Premier League. Slutresultat 1–4. Svenskar: Gabriel Gudmundss
- on. https://patv.se/match/chelsea-leeds-united-21-nov/
-URL:https://patv.se/match/chelsea-leeds-united-21-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:560652@patv.se
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261128T160000

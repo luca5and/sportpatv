@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020370@patv.se
-DTSTAMP:20261122T000000Z
-DTSTART;TZID=Europe/Stockholm:20261122T030000
-DTEND;TZID=Europe/Stockholm:20261122T060000
-SUMMARY:Utah Mammoth – Anaheim Ducks 3–2
-DESCRIPTION:NHL. Slutresultat 3–2. Svenskar: Kevin Stenlund\, Leo Carlsso
- n. https://patv.se/match/utah-mammoth-anaheim-ducks-21-nov/
-URL:https://patv.se/match/utah-mammoth-anaheim-ducks-21-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020382@patv.se
 DTSTAMP:20261124T000000Z
 DTSTART;TZID=Europe/Stockholm:20261124T013000
@@ -187,14 +177,14 @@ URL:https://patv.se/match/edmonton-oilers-utah-mammoth-19-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020588@patv.se
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261222T000000Z
 DTSTART;TZID=Europe/Stockholm:20261222T030000
 DTEND;TZID=Europe/Stockholm:20261222T060000
-SUMMARY:Vancouver Canucks – Utah Mammoth (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Elias Pettersson #25\, Elias Pettersson #40\, Jonathan Lekkerimäki\,
-  Liam Öhgren\, Linus Karlsson\, Tom Willander\, Kevin Stenlund. https://p
- atv.se/match/vancouver-canucks-utah-mammoth-21-dec/
+SUMMARY:Vancouver Canucks – Utah Mammoth 5–1
+DESCRIPTION:NHL. Slutresultat 5–1. Svenskar: Elias Pettersson #25\, Elias
+  Pettersson #40\, Jonathan Lekkerimäki\, Liam Ohgren\, Linus Karlsson\, T
+ om Willander\, Kevin Stenlund. https://patv.se/match/vancouver-canucks-uta
+ h-mammoth-21-dec/
 URL:https://patv.se/match/vancouver-canucks-utah-mammoth-21-dec/
 END:VEVENT
 BEGIN:VEVENT

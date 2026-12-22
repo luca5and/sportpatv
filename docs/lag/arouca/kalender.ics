@@ -34,4 +34,14 @@ DESCRIPTION:Primeira Liga. Slutresultat 3–2. Svenskar: Gustaf Lagerbielke
  . https://patv.se/match/braga-arouca-5-dec/
 URL:https://patv.se/match/braga-arouca-5-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:567398@patv.se
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Stockholm:20261228T194500
+DTEND;TZID=Europe/Stockholm:20261228T214500
+SUMMARY:Gil Vicente – Arouca (kanal ej klar)
+DESCRIPTION:Primeira Liga. TV i Sverige: Ej bekräftat. Svenskar: André Pi
+ cornell. https://patv.se/match/gil-vicente-arouca-28-dec/
+URL:https://patv.se/match/gil-vicente-arouca-28-dec/
+END:VEVENT
 END:VCALENDAR

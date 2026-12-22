@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020359@patv.se
-DTSTAMP:20261122T000000Z
-DTSTART;TZID=Europe/Stockholm:20261121T190000
-DTEND;TZID=Europe/Stockholm:20261121T220000
-SUMMARY:Carolina Hurricanes – Edmonton Oilers 7–4
-DESCRIPTION:NHL. Slutresultat 7–4. Svenskar: Filip Hallander\, Mattias Ek
- holm\, Mattias Janmark. https://patv.se/match/carolina-hurricanes-edmonton
- -oilers-21-nov/
-URL:https://patv.se/match/carolina-hurricanes-edmonton-oilers-21-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020375@patv.se
 DTSTAMP:20261123T000000Z
 DTSTART;TZID=Europe/Stockholm:20261123T010000
@@ -202,5 +191,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Isac Lundeström\, Filip Hållander\, Mattias Ekholm\, Mattias Janmar
  k. https://patv.se/match/columbus-blue-jackets-edmonton-oilers-27-dec/
 URL:https://patv.se/match/columbus-blue-jackets-edmonton-oilers-27-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020622@patv.se
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Stockholm:20261229T010000
+DTEND;TZID=Europe/Stockholm:20261229T040000
+SUMMARY:Washington Capitals – Edmonton Oilers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Rasmus Sandin\, Timothy Liljegren\, Filip Hållander\, Mattias Ekholm
+ \, Mattias Janmark. https://patv.se/match/washington-capitals-edmonton-oil
+ ers-28-dec/
+URL:https://patv.se/match/washington-capitals-edmonton-oilers-28-dec/
 END:VEVENT
 END:VCALENDAR

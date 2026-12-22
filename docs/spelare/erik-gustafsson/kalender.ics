@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020366@patv.se
-DTSTAMP:20261122T000000Z
-DTSTART;TZID=Europe/Stockholm:20261122T010000
-DTEND;TZID=Europe/Stockholm:20261122T040000
-SUMMARY:Ottawa Senators – Los Angeles Kings 4–2
-DESCRIPTION:NHL. Slutresultat 4–2. Svenskar: Andre Burakovsky\, Fabian Ze
- tterlund\, Linus Ullmark\, Samuel Ersson\, William Eklund\, Adrian Kempe\,
-  Andre Lee\, Anton Forsberg\, Erik Gustafsson. https://patv.se/match/ottaw
- a-senators-los-angeles-kings-21-nov/
-URL:https://patv.se/match/ottawa-senators-los-angeles-kings-21-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020379@patv.se
 DTSTAMP:20261124T000000Z
 DTSTART;TZID=Europe/Stockholm:20261124T013000
@@ -206,5 +194,18 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Adrian Kempe\, Andre Lee\, Anton Forsberg\, Erik Gustafsson\, Kevin S
  tenlund. https://patv.se/match/los-angeles-kings-utah-mammoth-26-dec/
 URL:https://patv.se/match/los-angeles-kings-utah-mammoth-26-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020625@patv.se
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Stockholm:20261229T033000
+DTEND;TZID=Europe/Stockholm:20261229T063000
+SUMMARY:Vancouver Canucks – Los Angeles Kings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Pettersson #25\, Elias Pettersson #40\, Jonathan Lekkerimäki\,
+  Liam Öhgren\, Linus Karlsson\, Tom Willander\, Adrian Kempe\, Andre Lee\
+ , Anton Forsberg\, Erik Gustafsson. https://patv.se/match/vancouver-canuck
+ s-los-angeles-kings-28-dec/
+URL:https://patv.se/match/vancouver-canucks-los-angeles-kings-28-dec/
 END:VEVENT
 END:VCALENDAR

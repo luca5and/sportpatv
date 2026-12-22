@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020367@patv.se
-DTSTAMP:20261122T000000Z
-DTSTART;TZID=Europe/Stockholm:20261122T010000
-DTEND;TZID=Europe/Stockholm:20261122T040000
-SUMMARY:Detroit Red Wings – New York Islanders 2–3
-DESCRIPTION:NHL. Slutresultat 2–3. Svenskar: Albert Johansson\, Andreas E
- nglund\, Anton Johansson\, Lucas Raymond\, Viktor Arvidsson\, William Wall
- inder\, Emil Heineman\, Simon Holmstrom\, Victor Eklund. https://patv.se/m
- atch/detroit-red-wings-new-york-islanders-21-nov/
-URL:https://patv.se/match/detroit-red-wings-new-york-islanders-21-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020394@patv.se
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Europe/Stockholm:20261126T013000
@@ -217,5 +205,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  Arvidsson\, William Wallinder. https://patv.se/match/nashville-predators-d
  etroit-red-wings-26-dec/
 URL:https://patv.se/match/nashville-predators-detroit-red-wings-26-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020620@patv.se
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Stockholm:20261229T010000
+DTEND;TZID=Europe/Stockholm:20261229T040000
+SUMMARY:Buffalo Sabres – Detroit Red Wings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Noah Östlund\, Rasmus Dahlin\, Albert Johansson\, Anton Johansson\, 
+ Lucas Raymond\, Simon Edvinsson\, Viktor Arvidsson\, William Wallinder. ht
+ tps://patv.se/match/buffalo-sabres-detroit-red-wings-28-dec/
+URL:https://patv.se/match/buffalo-sabres-detroit-red-wings-28-dec/
 END:VEVENT
 END:VCALENDAR

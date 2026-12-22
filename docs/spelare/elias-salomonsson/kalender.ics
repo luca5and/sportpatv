@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020369@patv.se
-DTSTAMP:20261122T000000Z
-DTSTART;TZID=Europe/Stockholm:20261122T010000
-DTEND;TZID=Europe/Stockholm:20261122T040000
-SUMMARY:Winnipeg Jets – Vegas Golden Knights 4–5 efter straffar
-DESCRIPTION:NHL. Slutresultat 4–5 efter straffar. Svenskar: Elias Salomon
- sson\, Isak Rosen\, Viggo Björck\, Rasmus Andersson\, Victor Olofsson\, W
- illiam Karlsson. https://patv.se/match/winnipeg-jets-vegas-golden-knights-
- 21-nov/
-URL:https://patv.se/match/winnipeg-jets-vegas-golden-knights-21-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020382@patv.se
 DTSTAMP:20261124T000000Z
 DTSTART;TZID=Europe/Stockholm:20261124T013000
@@ -215,5 +203,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  \, Elias Salomonsson\, Isak Rosén\, Viggo Björck. https://patv.se/match/
  minnesota-wild-winnipeg-jets-26-dec/
 URL:https://patv.se/match/minnesota-wild-winnipeg-jets-26-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020624@patv.se
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=Europe/Stockholm:20261229T010000
+DTEND;TZID=Europe/Stockholm:20261229T040000
+SUMMARY:Winnipeg Jets – San Jose Sharks (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Salomonsson\, Isak Rosén\, Viggo Björck\, Alexander Wennberg\
+ , Ivar Stenberg. https://patv.se/match/winnipeg-jets-san-jose-sharks-28-de
+ c/
+URL:https://patv.se/match/winnipeg-jets-san-jose-sharks-28-dec/
 END:VEVENT
 END:VCALENDAR

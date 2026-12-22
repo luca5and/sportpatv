@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020363@patv.se
-DTSTAMP:20261122T000000Z
-DTSTART;TZID=Europe/Stockholm:20261122T010000
-DTEND;TZID=Europe/Stockholm:20261122T040000
-SUMMARY:Boston Bruins – Washington Capitals 7–5
-DESCRIPTION:NHL. Slutresultat 7–5. Svenskar: Elias Lindholm\, Hampus Lind
- holm\, Rasmus Sandin\, Timothy Liljegren. https://patv.se/match/boston-bru
- ins-washington-capitals-21-nov/
-URL:https://patv.se/match/boston-bruins-washington-capitals-21-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020386@patv.se
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Europe/Stockholm:20261126T010000

@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020368@patv.se
-DTSTAMP:20261122T000000Z
-DTSTART;TZID=Europe/Stockholm:20261122T010000
-DTEND;TZID=Europe/Stockholm:20261122T040000
-SUMMARY:St. Louis Blues – New Jersey Devils 9–6
-DESCRIPTION:NHL. Slutresultat 9–6. Svenskar: Calle Rosen\, Jonatan Berggr
- en\, Philip Broberg\, Jesper Boqvist\, Jesper Bratt. https://patv.se/match
- /st-louis-blues-new-jersey-devils-21-nov/
-URL:https://patv.se/match/st-louis-blues-new-jersey-devils-21-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020378@patv.se
 DTSTAMP:20261124T000000Z
 DTSTART;TZID=Europe/Stockholm:20261124T010000

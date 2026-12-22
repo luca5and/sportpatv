@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:560648@patv.se
-DTSTAMP:20261122T000000Z
-DTSTART;TZID=Europe/Stockholm:20261121T160000
-DTEND;TZID=Europe/Stockholm:20261121T180000
-SUMMARY:Tottenham – Ipswich Town 2–0
-DESCRIPTION:Premier League. Slutresultat 2–0. Svenskar: Dejan Kulusevski\
- , Lucas Bergvall. https://patv.se/match/tottenham-ipswich-town-21-nov/
-URL:https://patv.se/match/tottenham-ipswich-town-21-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:560660@patv.se
 DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T150500
