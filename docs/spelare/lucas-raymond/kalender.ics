@@ -182,15 +182,14 @@ URL:https://patv.se/match/detroit-red-wings-tampa-bay-lightning-20-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020595@patv.se
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T010000
 DTEND;TZID=Europe/Stockholm:20261223T040000
-SUMMARY:Detroit Red Wings – Toronto Maple Leafs (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Albert Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\
- , Viktor Arvidsson\, William Wallinder\, Oliver Ekman Larsson\, William Ny
- lander. https://patv.se/match/detroit-red-wings-toronto-maple-leafs-22-dec
- /
+SUMMARY:Detroit Red Wings – Toronto Maple Leafs 6–3
+DESCRIPTION:NHL. Slutresultat 6–3. Svenskar: Albert Johansson\, Anton Joh
+ ansson\, Lucas Raymond\, Simon Edvinsson\, Viktor Arvidsson\, William Wall
+ inder\, Oliver Ekman-Larsson\, William Nylander. https://patv.se/match/det
+ roit-red-wings-toronto-maple-leafs-22-dec/
 URL:https://patv.se/match/detroit-red-wings-toronto-maple-leafs-22-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -217,5 +216,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  Lucas Raymond\, Simon Edvinsson\, Viktor Arvidsson\, William Wallinder. ht
  tps://patv.se/match/buffalo-sabres-detroit-red-wings-28-dec/
 URL:https://patv.se/match/buffalo-sabres-detroit-red-wings-28-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020629@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T010000
+DTEND;TZID=Europe/Stockholm:20261230T040000
+SUMMARY:New York Rangers – Detroit Red Wings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Marcus Pettersson\, Mika Zibanejad\, Albert Johansson\, Anton Johanss
+ on\, Lucas Raymond\, Simon Edvinsson\, Viktor Arvidsson\, William Wallinde
+ r. https://patv.se/match/new-york-rangers-detroit-red-wings-29-dec/
+URL:https://patv.se/match/new-york-rangers-detroit-red-wings-29-dec/
 END:VEVENT
 END:VCALENDAR

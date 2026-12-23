@@ -64,4 +64,14 @@ DESCRIPTION:Primeira Liga. Slutresultat 2–5. Svenskar: Samuel Dahl. https
  ://patv.se/match/rio-ave-sl-benfica-21-dec/
 URL:https://patv.se/match/rio-ave-sl-benfica-21-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:567397@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261229T214500
+DTEND;TZID=Europe/Stockholm:20261229T234500
+SUMMARY:SL Benfica – Sporting CP (kanal ej klar)
+DESCRIPTION:Primeira Liga. TV i Sverige: Ej bekräftat. Svenskar: Samuel Da
+ hl. https://patv.se/match/sl-benfica-sporting-cp-29-dec/
+URL:https://patv.se/match/sl-benfica-sporting-cp-29-dec/
+END:VEVENT
 END:VCALENDAR

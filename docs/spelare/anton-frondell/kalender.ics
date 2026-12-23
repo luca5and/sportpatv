@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020377@patv.se
-DTSTAMP:20261123T000000Z
-DTSTART;TZID=Europe/Stockholm:20261123T020000
-DTEND;TZID=Europe/Stockholm:20261123T050000
-SUMMARY:Vancouver Canucks – Chicago Blackhawks 3–6
-DESCRIPTION:NHL. Slutresultat 3–6. Svenskar: Elias Pettersson #25\, Elias
-  Pettersson #40\, Jonathan Lekkerimäki\, Liam Ohgren\, Linus Karlsson\, T
- om Willander\, Anton Frondell. https://patv.se/match/vancouver-canucks-chi
- cago-blackhawks-22-nov/
-URL:https://patv.se/match/vancouver-canucks-chicago-blackhawks-22-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020399@patv.se
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Europe/Stockholm:20261126T034000
@@ -176,5 +164,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Anton Frondell. https://patv.se/match/chicago-blackhawks-philadelphia
  -flyers-27-dec/
 URL:https://patv.se/match/chicago-blackhawks-philadelphia-flyers-27-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020631@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T020000
+DTEND;TZID=Europe/Stockholm:20261230T050000
+SUMMARY:Chicago Blackhawks – Vegas Golden Knights (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Frondell\, Rasmus Andersson\, Victor Olofsson\, William Karlsso
+ n. https://patv.se/match/chicago-blackhawks-vegas-golden-knights-29-dec/
+URL:https://patv.se/match/chicago-blackhawks-vegas-golden-knights-29-dec/
 END:VEVENT
 END:VCALENDAR

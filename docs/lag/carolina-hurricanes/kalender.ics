@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020373@patv.se
-DTSTAMP:20261123T000000Z
-DTSTART;TZID=Europe/Stockholm:20261122T183000
-DTEND;TZID=Europe/Stockholm:20261122T213000
-SUMMARY:New York Rangers – Carolina Hurricanes 2–5
-DESCRIPTION:NHL. Slutresultat 2–5. Svenskar: Marcus Pettersson\, Mika Zib
- anejad. https://patv.se/match/new-york-rangers-carolina-hurricanes-22-nov/
-URL:https://patv.se/match/new-york-rangers-carolina-hurricanes-22-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020388@patv.se
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Europe/Stockholm:20261126T010000
@@ -187,5 +177,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Dennis Hildeby\, Pontus Holmberg\, Victor Hedman. https://patv.se/mat
  ch/carolina-hurricanes-tampa-bay-lightning-28-dec/
 URL:https://patv.se/match/carolina-hurricanes-tampa-bay-lightning-28-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020630@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T010000
+DTEND;TZID=Europe/Stockholm:20261230T040000
+SUMMARY:Pittsburgh Penguins – Carolina Hurricanes (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elmer Söderblom\, Erik Karlsson\, Rickard Rakell. https://patv.se/ma
+ tch/pittsburgh-penguins-carolina-hurricanes-29-dec/
+URL:https://patv.se/match/pittsburgh-penguins-carolina-hurricanes-29-dec/
 END:VEVENT
 END:VCALENDAR

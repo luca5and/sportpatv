@@ -95,4 +95,14 @@ DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jusef Erabi\, Ja
  dec/
 URL:https://patv.se/match/preston-ne-derby-county-26-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:562038@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261229T204500
+DTEND;TZID=Europe/Stockholm:20261229T224500
+SUMMARY:Derby County – Sheffield Utd (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jacob Widell Zet
+ terström. https://patv.se/match/derby-county-sheffield-utd-29-dec/
+URL:https://patv.se/match/derby-county-sheffield-utd-29-dec/
+END:VEVENT
 END:VCALENDAR

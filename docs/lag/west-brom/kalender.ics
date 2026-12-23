@@ -44,4 +44,14 @@ DESCRIPTION:Championship. Slutresultat 1–0. Svenskar: Svante Ingelsson\,
  Viktor Johansson. https://patv.se/match/stoke-west-brom-12-dec/
 URL:https://patv.se/match/stoke-west-brom-12-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:562037@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261229T204500
+DTEND;TZID=Europe/Stockholm:20261229T224500
+SUMMARY:West Brom – Preston NE (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jusef Erabi. htt
+ ps://patv.se/match/west-brom-preston-ne-29-dec/
+URL:https://patv.se/match/west-brom-preston-ne-29-dec/
+END:VEVENT
 END:VCALENDAR

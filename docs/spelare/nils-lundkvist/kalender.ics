@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020376@patv.se
-DTSTAMP:20261123T000000Z
-DTSTART;TZID=Europe/Stockholm:20261123T010000
-DTEND;TZID=Europe/Stockholm:20261123T040000
-SUMMARY:Dallas Stars – Pittsburgh Penguins 1–0
-DESCRIPTION:NHL. Slutresultat 1–0. Svenskar: Nils Lundkvist\, Oskar Bäck
- \, Elmer Soderblom\, Erik Karlsson\, Rickard Rakell. https://patv.se/match
- /dallas-stars-pittsburgh-penguins-22-nov/
-URL:https://patv.se/match/dallas-stars-pittsburgh-penguins-22-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020395@patv.se
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Europe/Stockholm:20261126T020000
@@ -167,13 +156,13 @@ URL:https://patv.se/match/winnipeg-jets-dallas-stars-20-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020597@patv.se
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T020000
 DTEND;TZID=Europe/Stockholm:20261223T050000
-SUMMARY:Dallas Stars – Calgary Flames (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Nils Lundkvist\, Oskar Bäck\, Andreas Englund\, Mikael Backlund. htt
- ps://patv.se/match/dallas-stars-calgary-flames-22-dec/
+SUMMARY:Dallas Stars – Calgary Flames 5–2
+DESCRIPTION:NHL. Slutresultat 5–2. Svenskar: Nils Lundkvist\, Oskar Bäck
+ \, Andreas Englund\, Mikael Backlund. https://patv.se/match/dallas-stars-c
+ algary-flames-22-dec/
 URL:https://patv.se/match/dallas-stars-calgary-flames-22-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -186,5 +175,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Oliver Kapanen\, Nils Lundkvist\, Oskar Bäck. https://patv.se/match/
  montreal-canadiens-dallas-stars-27-dec/
 URL:https://patv.se/match/montreal-canadiens-dallas-stars-27-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020627@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T010000
+DTEND;TZID=Europe/Stockholm:20261230T040000
+SUMMARY:Ottawa Senators – Dallas Stars (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: André Burakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel Ersson
+ \, William Eklund\, Nils Lundkvist\, Oskar Bäck. https://patv.se/match/ot
+ tawa-senators-dallas-stars-29-dec/
+URL:https://patv.se/match/ottawa-senators-dallas-stars-29-dec/
 END:VEVENT
 END:VCALENDAR

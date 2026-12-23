@@ -170,14 +170,14 @@ URL:https://patv.se/match/minnesota-wild-montreal-canadiens-19-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020594@patv.se
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T010000
 DTEND;TZID=Europe/Stockholm:20261223T040000
-SUMMARY:Columbus Blue Jackets – Montréal Canadiens (Viaplay eller Disney
- +?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Isac Lundeström\, Oliver Kapanen. https://patv.se/match/columbus-blu
- e-jackets-montreal-canadiens-22-dec/
+SUMMARY:Columbus Blue Jackets – Montréal Canadiens 4–3 efter förläng
+ ning
+DESCRIPTION:NHL. Slutresultat 4–3 efter förlängning. Svenskar: Isac Lun
+ deström\, Oliver Kapanen. https://patv.se/match/columbus-blue-jackets-mon
+ treal-canadiens-22-dec/
 URL:https://patv.se/match/columbus-blue-jackets-montreal-canadiens-22-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -202,5 +202,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Oliver Kapanen\, Nils Lundkvist\, Oskar Bäck. https://patv.se/match/
  montreal-canadiens-dallas-stars-27-dec/
 URL:https://patv.se/match/montreal-canadiens-dallas-stars-27-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020626@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T010000
+DTEND;TZID=Europe/Stockholm:20261230T040000
+SUMMARY:Montréal Canadiens – Columbus Blue Jackets (Viaplay eller Disney
+ +?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Oliver Kapanen\, Isac Lundeström. https://patv.se/match/montreal-can
+ adiens-columbus-blue-jackets-29-dec/
+URL:https://patv.se/match/montreal-canadiens-columbus-blue-jackets-29-dec/
 END:VEVENT
 END:VCALENDAR

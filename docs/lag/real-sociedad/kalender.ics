@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:564750@patv.se
-DTSTAMP:20261123T000000Z
-DTSTART;TZID=Europe/Stockholm:20261122T161500
-DTEND;TZID=Europe/Stockholm:20261122T181500
-SUMMARY:Santander – Real Sociedad 3–2
-DESCRIPTION:La Liga. Slutresultat 3–2. Svenskar: Simon Eriksson. https://
- patv.se/match/santander-real-sociedad-22-nov/
-URL:https://patv.se/match/santander-real-sociedad-22-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:564793@patv.se
 DTSTAMP:20261220T000000Z
 DTSTART;TZID=Europe/Stockholm:20261219T210000

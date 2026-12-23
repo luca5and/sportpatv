@@ -164,14 +164,13 @@ URL:https://patv.se/match/vegas-golden-knights-carolina-hurricanes-21-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020600@patv.se
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T033000
 DTEND;TZID=Europe/Stockholm:20261223T063000
-SUMMARY:Anaheim Ducks – Vegas Golden Knights (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Anton Wahlberg\, Leo Carlsson\, Rasmus Andersson\, Victor Olofsson\, 
- William Karlsson. https://patv.se/match/anaheim-ducks-vegas-golden-knights
- -22-dec/
+SUMMARY:Anaheim Ducks – Vegas Golden Knights 3–1
+DESCRIPTION:NHL. Slutresultat 3–1. Svenskar: Anton Wahlberg\, Leo Carlsso
+ n\, Rasmus Andersson\, Victor Olofsson\, William Karlsson. https://patv.se
+ /match/anaheim-ducks-vegas-golden-knights-22-dec/
 URL:https://patv.se/match/anaheim-ducks-vegas-golden-knights-22-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -197,5 +196,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  \, Rasmus Andersson\, Victor Olofsson\, William Karlsson. https://patv.se/
  match/minnesota-wild-vegas-golden-knights-28-dec/
 URL:https://patv.se/match/minnesota-wild-vegas-golden-knights-28-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020631@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T020000
+DTEND;TZID=Europe/Stockholm:20261230T050000
+SUMMARY:Chicago Blackhawks – Vegas Golden Knights (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Frondell\, Rasmus Andersson\, Victor Olofsson\, William Karlsso
+ n. https://patv.se/match/chicago-blackhawks-vegas-golden-knights-29-dec/
+URL:https://patv.se/match/chicago-blackhawks-vegas-golden-knights-29-dec/
 END:VEVENT
 END:VCALENDAR

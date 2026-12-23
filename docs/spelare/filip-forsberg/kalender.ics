@@ -173,14 +173,14 @@ URL:https://patv.se/match/new-jersey-devils-nashville-predators-20-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020596@patv.se
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T020000
 DTEND;TZID=Europe/Stockholm:20261223T050000
-SUMMARY:Nashville Predators – Winnipeg Jets (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils Höglander\, Elia
- s Salomonsson\, Isak Rosén\, Viggo Björck. https://patv.se/match/nashvil
- le-predators-winnipeg-jets-22-dec/
+SUMMARY:Nashville Predators – Winnipeg Jets 2–3 efter straffar
+DESCRIPTION:NHL. Slutresultat 2–3 efter straffar. Svenskar: Adam Edstrom\
+ , Adam Wilsby\, Filip Forsberg\, Nils Hoglander\, Elias Salomonsson\, Isak
+  Rosen\, Viggo Björck. https://patv.se/match/nashville-predators-winnipeg
+ -jets-22-dec/
 URL:https://patv.se/match/nashville-predators-winnipeg-jets-22-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -207,5 +207,18 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  lip Forsberg\, Nils Höglander. https://patv.se/match/florida-panthers-nas
  hville-predators-28-dec/
 URL:https://patv.se/match/florida-panthers-nashville-predators-28-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020628@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T010000
+DTEND;TZID=Europe/Stockholm:20261230T040000
+SUMMARY:Tampa Bay Lightning – Nashville Predators (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Dennis Hildeby\, Pontus Holmberg\, Victor Hedman\, Adam Edström\, Ad
+ am Wilsby\, Filip Forsberg\, Nils Höglander. https://patv.se/match/tampa-
+ bay-lightning-nashville-predators-29-dec/
+URL:https://patv.se/match/tampa-bay-lightning-nashville-predators-29-dec/
 END:VEVENT
 END:VCALENDAR

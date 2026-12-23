@@ -184,14 +184,14 @@ URL:https://patv.se/match/florida-panthers-st-louis-blues-21-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020590@patv.se
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T010000
 DTEND;TZID=Europe/Stockholm:20261223T040000
-SUMMARY:Tampa Bay Lightning – St. Louis Blues (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Dennis Hildeby\, Pontus Holmberg\, Victor Hedman\, Jonatan Berggren\,
-  Otto Stenberg\, Philip Broberg. https://patv.se/match/tampa-bay-lightning
- -st-louis-blues-22-dec/
+SUMMARY:Tampa Bay Lightning – St. Louis Blues 1–2 efter straffar
+DESCRIPTION:NHL. Slutresultat 1–2 efter straffar. Svenskar: Dennis Hildeb
+ y\, Pontus Holmberg\, Victor Hedman\, Jonatan Berggren\, Otto Stenberg\, P
+ hilip Broberg. https://patv.se/match/tampa-bay-lightning-st-louis-blues-22
+ -dec/
 URL:https://patv.se/match/tampa-bay-lightning-st-louis-blues-22-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -205,5 +205,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  \, Mika Zibanejad. https://patv.se/match/st-louis-blues-new-york-rangers-2
  7-dec/
 URL:https://patv.se/match/st-louis-blues-new-york-rangers-27-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020633@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T030000
+DTEND;TZID=Europe/Stockholm:20261230T060000
+SUMMARY:Colorado Avalanche – St. Louis Blues (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Gabriel Landeskog\, Jonatan Berggren\, Otto Stenberg\, Philip Broberg
+ . https://patv.se/match/colorado-avalanche-st-louis-blues-29-dec/
+URL:https://patv.se/match/colorado-avalanche-st-louis-blues-29-dec/
 END:VEVENT
 END:VCALENDAR

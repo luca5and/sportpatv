@@ -90,4 +90,15 @@ DESCRIPTION:Premier League. TV i Sverige: Viaplay (bör sändas). Svenskar:
  mouth-26-dec/
 URL:https://patv.se/match/tottenham-bournemouth-26-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:560719@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261229T203000
+DTEND;TZID=Europe/Stockholm:20261229T223000
+SUMMARY:Tottenham – Brighton Hove (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Dejan Kulusevski\, Lucas Bergvall\, Yasin Ayari. https
+ ://patv.se/match/tottenham-brighton-hove-29-dec/
+URL:https://patv.se/match/tottenham-brighton-hove-29-dec/
+END:VEVENT
 END:VCALENDAR

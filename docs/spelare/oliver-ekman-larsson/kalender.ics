@@ -175,15 +175,14 @@ URL:https://patv.se/match/toronto-maple-leafs-washington-capitals-21-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020595@patv.se
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T010000
 DTEND;TZID=Europe/Stockholm:20261223T040000
-SUMMARY:Detroit Red Wings – Toronto Maple Leafs (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Albert Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\
- , Viktor Arvidsson\, William Wallinder\, Oliver Ekman Larsson\, William Ny
- lander. https://patv.se/match/detroit-red-wings-toronto-maple-leafs-22-dec
- /
+SUMMARY:Detroit Red Wings – Toronto Maple Leafs 6–3
+DESCRIPTION:NHL. Slutresultat 6–3. Svenskar: Albert Johansson\, Anton Joh
+ ansson\, Lucas Raymond\, Simon Edvinsson\, Viktor Arvidsson\, William Wall
+ inder\, Oliver Ekman-Larsson\, William Nylander. https://patv.se/match/det
+ roit-red-wings-toronto-maple-leafs-22-dec/
 URL:https://patv.se/match/detroit-red-wings-toronto-maple-leafs-22-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -197,5 +196,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Oliver Kapanen\, Oliver Ekman Larsson\, William Nylander. https://pat
  v.se/match/montreal-canadiens-toronto-maple-leafs-26-dec/
 URL:https://patv.se/match/montreal-canadiens-toronto-maple-leafs-26-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020636@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T040000
+DTEND;TZID=Europe/Stockholm:20261230T070000
+SUMMARY:Anaheim Ducks – Toronto Maple Leafs (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Wahlberg\, Leo Carlsson\, Oliver Ekman Larsson\, William Nyland
+ er. https://patv.se/match/anaheim-ducks-toronto-maple-leafs-29-dec/
+URL:https://patv.se/match/anaheim-ducks-toronto-maple-leafs-29-dec/
 END:VEVENT
 END:VCALENDAR

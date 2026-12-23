@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:560646@patv.se
-DTSTAMP:20261123T000000Z
-DTSTART;TZID=Europe/Stockholm:20261122T150000
-DTEND;TZID=Europe/Stockholm:20261122T170000
-SUMMARY:Hull City – Brighton Hove 2–0
-DESCRIPTION:Premier League. Slutresultat 2–0. Svenskar: Elliot Stroud\, Y
- asin Ayari. https://patv.se/match/hull-city-brighton-hove-22-nov/
-URL:https://patv.se/match/hull-city-brighton-hove-22-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:560661@patv.se
 DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T150500
@@ -95,5 +85,16 @@ DESCRIPTION:Premier League. TV i Sverige: Viaplay (bör sändas). Svenskar:
   Elliot Stroud\, Alexander Isak. https://patv.se/match/hull-city-liverpool
  -26-dec/
 URL:https://patv.se/match/hull-city-liverpool-26-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:560716@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261229T203000
+DTEND;TZID=Europe/Stockholm:20261229T223000
+SUMMARY:Hull City – Leeds United (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Elliot Stroud\, Gabriel Gudmundsson. https://patv.se/m
+ atch/hull-city-leeds-united-29-dec/
+URL:https://patv.se/match/hull-city-leeds-united-29-dec/
 END:VEVENT
 END:VCALENDAR

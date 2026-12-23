@@ -198,4 +198,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  tenlund. https://patv.se/match/los-angeles-kings-utah-mammoth-26-dec/
 URL:https://patv.se/match/los-angeles-kings-utah-mammoth-26-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020634@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T030000
+DTEND;TZID=Europe/Stockholm:20261230T060000
+SUMMARY:Utah Mammoth – New Jersey Devils (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Kevin Stenlund\, Jesper Boqvist\, Jesper Bratt. https://patv.se/match
+ /utah-mammoth-new-jersey-devils-29-dec/
+URL:https://patv.se/match/utah-mammoth-new-jersey-devils-29-dec/
+END:VEVENT
 END:VCALENDAR

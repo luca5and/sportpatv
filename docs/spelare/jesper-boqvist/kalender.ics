@@ -182,13 +182,13 @@ URL:https://patv.se/match/new-jersey-devils-nashville-predators-20-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020592@patv.se
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T010000
 DTEND;TZID=Europe/Stockholm:20261223T040000
-SUMMARY:New York Rangers – New Jersey Devils (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Marcus Pettersson\, Mika Zibanejad\, Jesper Boqvist\, Jesper Bratt. h
- ttps://patv.se/match/new-york-rangers-new-jersey-devils-22-dec/
+SUMMARY:New York Rangers – New Jersey Devils 3–2
+DESCRIPTION:NHL. Slutresultat 3–2. Svenskar: Marcus Pettersson\, Mika Zib
+ anejad\, Jesper Boqvist\, Jesper Bratt. https://patv.se/match/new-york-ran
+ gers-new-jersey-devils-22-dec/
 URL:https://patv.se/match/new-york-rangers-new-jersey-devils-22-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -212,5 +212,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Jesper Boqvist\, Jesper Bratt\, Elias Lindholm\, Hampus Lindholm. htt
  ps://patv.se/match/new-jersey-devils-boston-bruins-27-dec/
 URL:https://patv.se/match/new-jersey-devils-boston-bruins-27-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020634@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T030000
+DTEND;TZID=Europe/Stockholm:20261230T060000
+SUMMARY:Utah Mammoth – New Jersey Devils (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Kevin Stenlund\, Jesper Boqvist\, Jesper Bratt. https://patv.se/match
+ /utah-mammoth-new-jersey-devils-29-dec/
+URL:https://patv.se/match/utah-mammoth-new-jersey-devils-29-dec/
 END:VEVENT
 END:VCALENDAR

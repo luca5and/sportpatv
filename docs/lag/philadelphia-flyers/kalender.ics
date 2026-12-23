@@ -179,4 +179,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  -flyers-27-dec/
 URL:https://patv.se/match/chicago-blackhawks-philadelphia-flyers-27-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020635@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T034000
+DTEND;TZID=Europe/Stockholm:20261230T064000
+SUMMARY:Seattle Kraken – Philadelphia Flyers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Larsson. https://patv.se/match/seattle-kraken-philadelphia-flyer
+ s-29-dec/
+URL:https://patv.se/match/seattle-kraken-philadelphia-flyers-29-dec/
+END:VEVENT
 END:VCALENDAR

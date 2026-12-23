@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:564749@patv.se
-DTSTAMP:20261123T000000Z
-DTSTART;TZID=Europe/Stockholm:20261122T140000
-DTEND;TZID=Europe/Stockholm:20261122T160000
-SUMMARY:Barça – Villarreal 3–2
-DESCRIPTION:La Liga. Slutresultat 3–2. Svenskar: Roony Bardghji. https://
- patv.se/match/barca-villarreal-22-nov/
-URL:https://patv.se/match/barca-villarreal-22-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:564758@patv.se
 DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T183000

@@ -182,13 +182,13 @@ URL:https://patv.se/match/vancouver-canucks-san-jose-sharks-19-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020599@patv.se
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261223T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T034000
 DTEND;TZID=Europe/Stockholm:20261223T064000
-SUMMARY:Seattle Kraken – San Jose Sharks (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adam Larsson\, Alexander Wennberg\, Ivar Stenberg. https://patv.se/ma
- tch/seattle-kraken-san-jose-sharks-22-dec/
+SUMMARY:Seattle Kraken – San Jose Sharks 2–5
+DESCRIPTION:NHL. Slutresultat 2–5. Svenskar: Adam Larsson\, Alexander Wen
+ nberg\, Ivar Stenberg. https://patv.se/match/seattle-kraken-san-jose-shark
+ s-22-dec/
 URL:https://patv.se/match/seattle-kraken-san-jose-sharks-22-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -214,5 +214,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  , Ivar Stenberg. https://patv.se/match/winnipeg-jets-san-jose-sharks-28-de
  c/
 URL:https://patv.se/match/winnipeg-jets-san-jose-sharks-28-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020632@patv.se
+DTSTAMP:20261223T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T020000
+DTEND;TZID=Europe/Stockholm:20261230T050000
+SUMMARY:Calgary Flames – San Jose Sharks (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Andreas Englund\, Mikael Backlund\, Alexander Wennberg\, Ivar Stenber
+ g. https://patv.se/match/calgary-flames-san-jose-sharks-29-dec/
+URL:https://patv.se/match/calgary-flames-san-jose-sharks-29-dec/
 END:VEVENT
 END:VCALENDAR
