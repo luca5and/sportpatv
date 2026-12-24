@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020382@patv.se
-DTSTAMP:20261124T000000Z
-DTSTART;TZID=Europe/Stockholm:20261124T013000
-DTEND;TZID=Europe/Stockholm:20261124T043000
-SUMMARY:Winnipeg Jets – Utah Mammoth 4–2
-DESCRIPTION:NHL. Slutresultat 4–2. Svenskar: Elias Salomonsson\, Isak Ros
- en\, Viggo Björck\, Kevin Stenlund. https://patv.se/match/winnipeg-jets-u
- tah-mammoth-23-nov/
-URL:https://patv.se/match/winnipeg-jets-utah-mammoth-23-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020396@patv.se
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Europe/Stockholm:20261126T020000

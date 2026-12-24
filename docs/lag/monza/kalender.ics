@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:558519@patv.se
-DTSTAMP:20261124T000000Z
-DTSTART;TZID=Europe/Stockholm:20261123T204500
-DTEND;TZID=Europe/Stockholm:20261123T224500
-SUMMARY:Monza – Fiorentina 3–0
-DESCRIPTION:Serie A. Slutresultat 3–0. Svenskar: Noel Törnqvist\, Alieu 
- Njie. https://patv.se/match/monza-fiorentina-23-nov/
-URL:https://patv.se/match/monza-fiorentina-23-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:558512@patv.se
 DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T180000

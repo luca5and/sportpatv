@@ -192,4 +192,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  tps://patv.se/match/buffalo-sabres-detroit-red-wings-28-dec/
 URL:https://patv.se/match/buffalo-sabres-detroit-red-wings-28-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020638@patv.se
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Stockholm:20261231T010000
+DTEND;TZID=Europe/Stockholm:20261231T040000
+SUMMARY:Florida Panthers – Buffalo Sabres (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Gustav Forsling\, Jacob Markström\, Noah Östlund\, Rasmus Dahlin. h
+ ttps://patv.se/match/florida-panthers-buffalo-sabres-30-dec/
+URL:https://patv.se/match/florida-panthers-buffalo-sabres-30-dec/
+END:VEVENT
 END:VCALENDAR

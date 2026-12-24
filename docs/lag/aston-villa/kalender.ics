@@ -106,4 +106,15 @@ DESCRIPTION:Premier League. TV i Sverige: Prime Video. Svenskar: Victor Nil
  eds-united-26-dec/
 URL:https://patv.se/match/aston-villa-leeds-united-26-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:560714@patv.se
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T211500
+DTEND;TZID=Europe/Stockholm:20261230T231500
+SUMMARY:Aston Villa – Liverpool (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Victor Nilsson Lindelöf\, Alexander Isak. https://pat
+ v.se/match/aston-villa-liverpool-30-dec/
+URL:https://patv.se/match/aston-villa-liverpool-30-dec/
+END:VEVENT
 END:VCALENDAR

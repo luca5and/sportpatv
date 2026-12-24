@@ -54,4 +54,15 @@ DESCRIPTION:Premier League. Slutresultat 2–2. Svenskar: Melker Ellborg. h
  ttps://patv.se/match/sunderland-nottingham-13-dec/
 URL:https://patv.se/match/sunderland-nottingham-13-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:560715@patv.se
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T203000
+DTEND;TZID=Europe/Stockholm:20261230T223000
+SUMMARY:Newcastle – Nottingham (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Anthony Elanga. https://patv.se/match/newcastle-nottin
+ gham-30-dec/
+URL:https://patv.se/match/newcastle-nottingham-30-dec/
+END:VEVENT
 END:VCALENDAR

@@ -24,14 +24,4 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:555097@patv.se
-DTSTAMP:20261124T000000Z
-DTSTART;TZID=Europe/Stockholm:20261123T233000
-DTEND;TZID=Europe/Stockholm:20261124T013000
-SUMMARY:Internacional – Vitória 2–5
-DESCRIPTION:Brasileirão. Slutresultat 2–5. Svenskar: Niclas Eliasson. ht
- tps://patv.se/match/internacional-vitoria-23-nov/
-URL:https://patv.se/match/internacional-vitoria-23-nov/
-END:VEVENT
 END:VCALENDAR

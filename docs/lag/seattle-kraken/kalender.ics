@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020383@patv.se
-DTSTAMP:20261124T000000Z
-DTSTART;TZID=Europe/Stockholm:20261124T034000
-DTEND;TZID=Europe/Stockholm:20261124T064000
-SUMMARY:Seattle Kraken – Anaheim Ducks 3–2
-DESCRIPTION:NHL. Slutresultat 3–2. Svenskar: Adam Larsson\, Leo Carlsson.
-  https://patv.se/match/seattle-kraken-anaheim-ducks-23-nov/
-URL:https://patv.se/match/seattle-kraken-anaheim-ducks-23-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020399@patv.se
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Europe/Stockholm:20261126T034000
@@ -205,5 +195,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Adam Larsson. https://patv.se/match/seattle-kraken-philadelphia-flyer
  s-29-dec/
 URL:https://patv.se/match/seattle-kraken-philadelphia-flyers-29-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020640@patv.se
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Stockholm:20261231T033000
+DTEND;TZID=Europe/Stockholm:20261231T063000
+SUMMARY:Vancouver Canucks – Seattle Kraken (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Pettersson #25\, Elias Pettersson #40\, Jonathan Lekkerimäki\,
+  Liam Öhgren\, Linus Karlsson\, Tom Willander\, Adam Larsson. https://pat
+ v.se/match/vancouver-canucks-seattle-kraken-30-dec/
+URL:https://patv.se/match/vancouver-canucks-seattle-kraken-30-dec/
 END:VEVENT
 END:VCALENDAR

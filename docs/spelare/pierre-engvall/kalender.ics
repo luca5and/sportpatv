@@ -174,4 +174,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ec/
 URL:https://patv.se/match/new-york-islanders-ottawa-senators-27-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020637@patv.se
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T220000
+DTEND;TZID=Europe/Stockholm:20261231T010000
+SUMMARY:New York Islanders – Washington Capitals (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund\, R
+ asmus Sandin\, Timothy Liljegren. https://patv.se/match/new-york-islanders
+ -washington-capitals-30-dec/
+URL:https://patv.se/match/new-york-islanders-washington-capitals-30-dec/
+END:VEVENT
 END:VCALENDAR

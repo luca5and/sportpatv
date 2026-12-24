@@ -192,4 +192,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  ers-28-dec/
 URL:https://patv.se/match/washington-capitals-edmonton-oilers-28-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020639@patv.se
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Stockholm:20261231T013000
+DTEND;TZID=Europe/Stockholm:20261231T043000
+SUMMARY:Boston Bruins – Edmonton Oilers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Lindholm\, Hampus Lindholm\, Filip Hållander\, Mattias Ekholm\
+ , Mattias Janmark. https://patv.se/match/boston-bruins-edmonton-oilers-30-
+ dec/
+URL:https://patv.se/match/boston-bruins-edmonton-oilers-30-dec/
+END:VEVENT
 END:VCALENDAR

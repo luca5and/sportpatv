@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020381@patv.se
-DTSTAMP:20261124T000000Z
-DTSTART;TZID=Europe/Stockholm:20261124T013000
-DTEND;TZID=Europe/Stockholm:20261124T043000
-SUMMARY:New York Islanders – Toronto Maple Leafs 2–4
-DESCRIPTION:NHL. Slutresultat 2–4. Svenskar: Emil Heineman\, Simon Holmst
- rom\, Victor Eklund\, Oliver Ekman-Larsson\, William Nylander. https://pat
- v.se/match/new-york-islanders-toronto-maple-leafs-23-nov/
-URL:https://patv.se/match/new-york-islanders-toronto-maple-leafs-23-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020390@patv.se
 DTSTAMP:20261126T000000Z
 DTSTART;TZID=Europe/Stockholm:20261126T010000
@@ -218,5 +207,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  liam Eklund. https://patv.se/match/new-york-islanders-ottawa-senators-27-d
  ec/
 URL:https://patv.se/match/new-york-islanders-ottawa-senators-27-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020637@patv.se
+DTSTAMP:20261224T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T220000
+DTEND;TZID=Europe/Stockholm:20261231T010000
+SUMMARY:New York Islanders – Washington Capitals (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Emil Heineman\, Pierre Engvall\, Simon Holmström\, Victor Eklund\, R
+ asmus Sandin\, Timothy Liljegren. https://patv.se/match/new-york-islanders
+ -washington-capitals-30-dec/
+URL:https://patv.se/match/new-york-islanders-washington-capitals-30-dec/
 END:VEVENT
 END:VCALENDAR
