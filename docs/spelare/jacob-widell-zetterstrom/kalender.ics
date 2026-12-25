@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:561957@patv.se
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Stockholm:20261124T210000
-DTEND;TZID=Europe/Stockholm:20261124T230000
-SUMMARY:Wolverhampton – Derby County 3–0
-DESCRIPTION:Championship. Slutresultat 3–0. Svenskar: Jacob Widell Zetter
- ström. https://patv.se/match/wolverhampton-derby-county-24-nov/
-URL:https://patv.se/match/wolverhampton-derby-county-24-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:561971@patv.se
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261128T160000

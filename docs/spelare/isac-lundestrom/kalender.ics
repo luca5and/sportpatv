@@ -214,4 +214,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  adiens-columbus-blue-jackets-29-dec/
 URL:https://patv.se/match/montreal-canadiens-columbus-blue-jackets-29-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020645@patv.se
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Stockholm:20261231T200000
+DTEND;TZID=Europe/Stockholm:20261231T230000
+SUMMARY:Columbus Blue Jackets – Washington Capitals (Viaplay eller Disney
+ +?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Isac Lundeström\, Rasmus Sandin\, Timothy Liljegren. https://patv.se
+ /match/columbus-blue-jackets-washington-capitals-31-dec/
+URL:https://patv.se/match/columbus-blue-jackets-washington-capitals-31-dec/
+END:VEVENT
 END:VCALENDAR

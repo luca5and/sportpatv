@@ -168,4 +168,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  r. https://patv.se/match/new-york-rangers-detroit-red-wings-29-dec/
 URL:https://patv.se/match/new-york-rangers-detroit-red-wings-29-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020643@patv.se
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Stockholm:20261231T200000
+DTEND;TZID=Europe/Stockholm:20261231T230000
+SUMMARY:Detroit Red Wings – Carolina Hurricanes (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Albert Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\
+ , Viktor Arvidsson\, William Wallinder. https://patv.se/match/detroit-red-
+ wings-carolina-hurricanes-31-dec/
+URL:https://patv.se/match/detroit-red-wings-carolina-hurricanes-31-dec/
+END:VEVENT
 END:VCALENDAR

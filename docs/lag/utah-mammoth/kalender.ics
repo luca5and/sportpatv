@@ -198,4 +198,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  /utah-mammoth-new-jersey-devils-29-dec/
 URL:https://patv.se/match/utah-mammoth-new-jersey-devils-29-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020647@patv.se
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Stockholm:20270101T000000
+DTEND;TZID=Europe/Stockholm:20270101T030000
+SUMMARY:Utah Mammoth – Colorado Avalanche (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Kevin Stenlund\, Gabriel Landeskog. https://patv.se/match/utah-mammot
+ h-colorado-avalanche-31-dec/
+URL:https://patv.se/match/utah-mammoth-colorado-avalanche-31-dec/
+END:VEVENT
 END:VCALENDAR

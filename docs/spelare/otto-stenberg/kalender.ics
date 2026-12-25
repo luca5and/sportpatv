@@ -217,4 +217,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  . https://patv.se/match/colorado-avalanche-st-louis-blues-29-dec/
 URL:https://patv.se/match/colorado-avalanche-st-louis-blues-29-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020646@patv.se
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Stockholm:20261231T210000
+DTEND;TZID=Europe/Stockholm:20270101T000000
+SUMMARY:Vegas Golden Knights – St. Louis Blues (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Rasmus Andersson\, Victor Olofsson\, William Karlsson\, Jonatan Bergg
+ ren\, Otto Stenberg\, Philip Broberg. https://patv.se/match/vegas-golden-k
+ nights-st-louis-blues-31-dec/
+URL:https://patv.se/match/vegas-golden-knights-st-louis-blues-31-dec/
+END:VEVENT
 END:VCALENDAR

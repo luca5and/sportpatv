@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020385@patv.se
-DTSTAMP:20261125T000000Z
-DTSTART;TZID=Europe/Stockholm:20261125T020000
-DTEND;TZID=Europe/Stockholm:20261125T050000
-SUMMARY:Edmonton Oilers – Vegas Golden Knights 3–5
-DESCRIPTION:NHL. Slutresultat 3–5. Svenskar: Filip Hallander\, Mattias Ek
- holm\, Mattias Janmark\, Rasmus Andersson\, Victor Olofsson\, William Karl
- sson. https://patv.se/match/edmonton-oilers-vegas-golden-knights-24-nov/
-URL:https://patv.se/match/edmonton-oilers-vegas-golden-knights-24-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020410@patv.se
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Stockholm:20261127T220000
@@ -208,5 +197,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Anton Frondell\, Rasmus Andersson\, Victor Olofsson\, William Karlsso
  n. https://patv.se/match/chicago-blackhawks-vegas-golden-knights-29-dec/
 URL:https://patv.se/match/chicago-blackhawks-vegas-golden-knights-29-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020646@patv.se
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=Europe/Stockholm:20261231T210000
+DTEND;TZID=Europe/Stockholm:20270101T000000
+SUMMARY:Vegas Golden Knights – St. Louis Blues (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Rasmus Andersson\, Victor Olofsson\, William Karlsson\, Jonatan Bergg
+ ren\, Otto Stenberg\, Philip Broberg. https://patv.se/match/vegas-golden-k
+ nights-st-louis-blues-31-dec/
+URL:https://patv.se/match/vegas-golden-knights-st-louis-blues-31-dec/
 END:VEVENT
 END:VCALENDAR
