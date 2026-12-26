@@ -116,8 +116,9 @@ def tv_status(match_id, competition_code, rights, confirmations, round_count=0, 
             return {"status": "none", "service": None, "channel": None, "source": conf.get("source"),
                     "note": "Sänds inte i Sverige"}
         status = "likely" if conf.get("single_source") else "confirmed"
+        note = "Troligt – en källa, ej dubbelkontrollerat" if status == "likely" else None
         return {"status": status, "service": conf.get("service"), "channel": conf.get("channel"),
-                "source": conf.get("source"), "note": None}
+                "source": conf.get("source"), "note": note}
     r = rights.get(competition_code) or {}
     services = r.get("services") or []
     coverage = r.get("coverage")

@@ -58,7 +58,7 @@
       return el("span", { class: "badge confirmed", title: tv.note || "Bekräftad för den här matchen" }, [label]);
     }
     if (tv.status === "likely") {
-      return el("span", { class: "badge likely", title: "Slutsats från omgångens övriga sändningar – ej kontrollerad" }, [tv.service]);
+      return el("span", { class: "badge likely", title: tv.note || "Troligt – slutsats från omgångens övriga sändningar eller en enda källa, ej dubbelkontrollerat" }, [tv.service]);
     }
     if (tv.status === "none") {
       return el("span", { class: "badge none" }, ["Sänds inte i Sverige"]);
