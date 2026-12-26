@@ -1,267 +1,6 @@
 {
- "generated": "2026-12-26T17:23+00:00",
+ "generated": "2026-12-26T17:26+00:00",
  "events": [
-  {
-   "id": "560705",
-   "sport": "Fotboll",
-   "competition": "Premier League",
-   "start": "2026-12-26T15:00:00Z",
-   "title": "Everton – Sunderland",
-   "swedes": [
-    {
-     "name": "Melker Ellborg",
-     "team": "Sunderland",
-     "url": "https://sv.wikipedia.org/wiki/Melker_Ellborg",
-     "page": "spelare/melker-ellborg/"
-    }
-   ],
-   "tv": {
-    "status": "likely",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://hurbra.se/premier-league-prime-video-2026-2027/",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Everton",
-     "page": "lag/everton/"
-    },
-    {
-     "name": "Sunderland",
-     "page": "lag/sunderland/"
-    }
-   ],
-   "page": "match/everton-sunderland-26-dec/"
-  },
-  {
-   "id": "560708",
-   "sport": "Fotboll",
-   "competition": "Premier League",
-   "start": "2026-12-26T15:00:00Z",
-   "title": "Fulham – Brighton Hove",
-   "swedes": [
-    {
-     "name": "Hugo Larsson",
-     "team": "Fulham",
-     "url": "https://sv.wikipedia.org/wiki/Hugo_Larsson_(fotbollsspelare)",
-     "page": "spelare/hugo-larsson/"
-    },
-    {
-     "name": "Jonah Kusi-Asare",
-     "team": "Fulham",
-     "url": "https://sv.wikipedia.org/wiki/Jonah_Kusi-Asare",
-     "page": "spelare/jonah-kusi-asare/"
-    },
-    {
-     "name": "Yasin Ayari",
-     "team": "Brighton Hove",
-     "url": "https://sv.wikipedia.org/wiki/Yasin_Ayari",
-     "page": "spelare/yasin-ayari/"
-    }
-   ],
-   "tv": {
-    "status": "likely",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://hurbra.se/premier-league-prime-video-2026-2027/",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Fulham",
-     "page": "lag/fulham/"
-    },
-    {
-     "name": "Brighton Hove",
-     "page": "lag/brighton-hove/"
-    }
-   ],
-   "page": "match/fulham-brighton-hove-26-dec/"
-  },
-  {
-   "id": "562035",
-   "sport": "Fotboll",
-   "competition": "Championship",
-   "start": "2026-12-26T15:00:00Z",
-   "title": "Preston NE – Derby County",
-   "swedes": [
-    {
-     "name": "Jusef Erabi",
-     "team": "Preston NE",
-     "url": "https://sv.wikipedia.org/wiki/Jusef_Erabi",
-     "page": "spelare/jusef-erabi/"
-    },
-    {
-     "name": "Jacob Widell Zetterström",
-     "team": "Derby County",
-     "url": "https://sv.wikipedia.org/wiki/Jacob_Widell_Zetterstr%C3%B6m",
-     "page": "spelare/jacob-widell-zetterstrom/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://www.sportbusiness.com/geography/sweden/",
-    "note": "Alla matcher i turneringen sänds här"
-   },
-   "teams": [
-    {
-     "name": "Preston NE",
-     "page": "lag/preston-ne/"
-    },
-    {
-     "name": "Derby County",
-     "page": "lag/derby-county/"
-    }
-   ],
-   "page": "match/preston-ne-derby-county-26-dec/"
-  },
-  {
-   "id": "562031",
-   "sport": "Fotboll",
-   "competition": "Championship",
-   "start": "2026-12-26T15:00:00Z",
-   "title": "QPR – Bristol City",
-   "swedes": [
-    {
-     "name": "Noah Eile",
-     "team": "Bristol City",
-     "url": "https://sv.wikipedia.org/wiki/Noah_Eile",
-     "page": "spelare/noah-eile/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://www.sportbusiness.com/geography/sweden/",
-    "note": "Alla matcher i turneringen sänds här"
-   },
-   "teams": [
-    {
-     "name": "QPR",
-     "page": "lag/qpr/"
-    },
-    {
-     "name": "Bristol City",
-     "page": "lag/bristol-city/"
-    }
-   ],
-   "page": "match/qpr-bristol-city-26-dec/"
-  },
-  {
-   "id": "562032",
-   "sport": "Fotboll",
-   "competition": "Championship",
-   "start": "2026-12-26T15:00:00Z",
-   "title": "Stoke – Wrexham",
-   "swedes": [
-    {
-     "name": "Svante Ingelsson",
-     "team": "Stoke",
-     "url": "https://sv.wikipedia.org/wiki/Svante_Ingelsson",
-     "page": "spelare/svante-ingelsson/"
-    },
-    {
-     "name": "Viktor Johansson",
-     "team": "Stoke",
-     "url": "https://sv.wikipedia.org/wiki/Viktor_Johansson_(fotbollsspelare)",
-     "page": "spelare/viktor-johansson/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://www.sportbusiness.com/geography/sweden/",
-    "note": "Alla matcher i turneringen sänds här"
-   },
-   "teams": [
-    {
-     "name": "Stoke",
-     "page": "lag/stoke/"
-    },
-    {
-     "name": "Wrexham",
-     "page": "lag/wrexham/"
-    }
-   ],
-   "page": "match/stoke-wrexham-26-dec/"
-  },
-  {
-   "id": "560709",
-   "sport": "Fotboll",
-   "competition": "Premier League",
-   "start": "2026-12-26T15:00:00Z",
-   "title": "Tottenham – Bournemouth",
-   "swedes": [
-    {
-     "name": "Dejan Kulusevski",
-     "team": "Tottenham",
-     "url": "https://sv.wikipedia.org/wiki/Dejan_Kulusevski",
-     "page": "spelare/dejan-kulusevski/"
-    },
-    {
-     "name": "Lucas Bergvall",
-     "team": "Tottenham",
-     "url": "https://sv.wikipedia.org/wiki/Lucas_Bergvall",
-     "page": "spelare/lucas-bergvall/"
-    }
-   ],
-   "tv": {
-    "status": "likely",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://hurbra.se/premier-league-prime-video-2026-2027/",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Tottenham",
-     "page": "lag/tottenham/"
-    },
-    {
-     "name": "Bournemouth",
-     "page": "lag/bournemouth/"
-    }
-   ],
-   "page": "match/tottenham-bournemouth-26-dec/"
-  },
-  {
-   "id": "562030",
-   "sport": "Fotboll",
-   "competition": "Championship",
-   "start": "2026-12-26T15:00:00Z",
-   "title": "Wolverhampton – Swansea",
-   "swedes": [
-    {
-     "name": "Melker Widell",
-     "team": "Swansea",
-     "url": "https://sv.wikipedia.org/wiki/Melker_Widell",
-     "page": "spelare/melker-widell/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://www.sportbusiness.com/geography/sweden/",
-    "note": "Alla matcher i turneringen sänds här"
-   },
-   "teams": [
-    {
-     "name": "Wolverhampton",
-     "page": "lag/wolverhampton/"
-    },
-    {
-     "name": "Swansea",
-     "page": "lag/swansea/"
-    }
-   ],
-   "page": "match/wolverhampton-swansea-26-dec/"
-  },
   {
    "id": "560710",
    "sport": "Fotboll",
@@ -4308,6 +4047,225 @@
     }
    ],
    "page": "match/bolton-burnley-26-dec/"
+  },
+  {
+   "id": "560705",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-26T15:00:00Z",
+   "title": "Everton – Sunderland",
+   "score": "0–2",
+   "swedes": [
+    {
+     "name": "Melker Ellborg",
+     "team": "Sunderland",
+     "url": "https://sv.wikipedia.org/wiki/Melker_Ellborg",
+     "page": "spelare/melker-ellborg/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Everton",
+     "page": "lag/everton/"
+    },
+    {
+     "name": "Sunderland",
+     "page": "lag/sunderland/"
+    }
+   ],
+   "page": "match/everton-sunderland-26-dec/"
+  },
+  {
+   "id": "560708",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-26T15:00:00Z",
+   "title": "Fulham – Brighton Hove",
+   "score": "0–4",
+   "swedes": [
+    {
+     "name": "Hugo Larsson",
+     "team": "Fulham",
+     "url": "https://sv.wikipedia.org/wiki/Hugo_Larsson_(fotbollsspelare)",
+     "page": "spelare/hugo-larsson/"
+    },
+    {
+     "name": "Jonah Kusi-Asare",
+     "team": "Fulham",
+     "url": "https://sv.wikipedia.org/wiki/Jonah_Kusi-Asare",
+     "page": "spelare/jonah-kusi-asare/"
+    },
+    {
+     "name": "Yasin Ayari",
+     "team": "Brighton Hove",
+     "url": "https://sv.wikipedia.org/wiki/Yasin_Ayari",
+     "page": "spelare/yasin-ayari/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Fulham",
+     "page": "lag/fulham/"
+    },
+    {
+     "name": "Brighton Hove",
+     "page": "lag/brighton-hove/"
+    }
+   ],
+   "page": "match/fulham-brighton-hove-26-dec/"
+  },
+  {
+   "id": "562035",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2026-12-26T15:00:00Z",
+   "title": "Preston NE – Derby County",
+   "score": "1–1",
+   "swedes": [
+    {
+     "name": "Jusef Erabi",
+     "team": "Preston NE",
+     "url": "https://sv.wikipedia.org/wiki/Jusef_Erabi",
+     "page": "spelare/jusef-erabi/"
+    },
+    {
+     "name": "Jacob Widell Zetterström",
+     "team": "Derby County",
+     "url": "https://sv.wikipedia.org/wiki/Jacob_Widell_Zetterstr%C3%B6m",
+     "page": "spelare/jacob-widell-zetterstrom/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Preston NE",
+     "page": "lag/preston-ne/"
+    },
+    {
+     "name": "Derby County",
+     "page": "lag/derby-county/"
+    }
+   ],
+   "page": "match/preston-ne-derby-county-26-dec/"
+  },
+  {
+   "id": "562031",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2026-12-26T15:00:00Z",
+   "title": "QPR – Bristol City",
+   "score": "1–1",
+   "swedes": [
+    {
+     "name": "Noah Eile",
+     "team": "Bristol City",
+     "url": "https://sv.wikipedia.org/wiki/Noah_Eile",
+     "page": "spelare/noah-eile/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "QPR",
+     "page": "lag/qpr/"
+    },
+    {
+     "name": "Bristol City",
+     "page": "lag/bristol-city/"
+    }
+   ],
+   "page": "match/qpr-bristol-city-26-dec/"
+  },
+  {
+   "id": "562032",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2026-12-26T15:00:00Z",
+   "title": "Stoke – Wrexham",
+   "score": "1–2",
+   "swedes": [
+    {
+     "name": "Svante Ingelsson",
+     "team": "Stoke",
+     "url": "https://sv.wikipedia.org/wiki/Svante_Ingelsson",
+     "page": "spelare/svante-ingelsson/"
+    },
+    {
+     "name": "Viktor Johansson",
+     "team": "Stoke",
+     "url": "https://sv.wikipedia.org/wiki/Viktor_Johansson_(fotbollsspelare)",
+     "page": "spelare/viktor-johansson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Stoke",
+     "page": "lag/stoke/"
+    },
+    {
+     "name": "Wrexham",
+     "page": "lag/wrexham/"
+    }
+   ],
+   "page": "match/stoke-wrexham-26-dec/"
+  },
+  {
+   "id": "560709",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-26T15:00:00Z",
+   "title": "Tottenham – Bournemouth",
+   "score": "1–0",
+   "swedes": [
+    {
+     "name": "Dejan Kulusevski",
+     "team": "Tottenham",
+     "url": "https://sv.wikipedia.org/wiki/Dejan_Kulusevski",
+     "page": "spelare/dejan-kulusevski/"
+    },
+    {
+     "name": "Lucas Bergvall",
+     "team": "Tottenham",
+     "url": "https://sv.wikipedia.org/wiki/Lucas_Bergvall",
+     "page": "spelare/lucas-bergvall/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Tottenham",
+     "page": "lag/tottenham/"
+    },
+    {
+     "name": "Bournemouth",
+     "page": "lag/bournemouth/"
+    }
+   ],
+   "page": "match/tottenham-bournemouth-26-dec/"
+  },
+  {
+   "id": "562030",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2026-12-26T15:00:00Z",
+   "title": "Wolverhampton – Swansea",
+   "score": "2–2",
+   "swedes": [
+    {
+     "name": "Melker Widell",
+     "team": "Swansea",
+     "url": "https://sv.wikipedia.org/wiki/Melker_Widell",
+     "page": "spelare/melker-widell/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Wolverhampton",
+     "page": "lag/wolverhampton/"
+    },
+    {
+     "name": "Swansea",
+     "page": "lag/swansea/"
+    }
+   ],
+   "page": "match/wolverhampton-swansea-26-dec/"
   }
  ]
 }

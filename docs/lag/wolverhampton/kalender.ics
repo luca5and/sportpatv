@@ -26,12 +26,12 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:562030@patv.se
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;TZID=Europe/Stockholm:20261226T160000
 DTEND;TZID=Europe/Stockholm:20261226T180000
-SUMMARY:Wolverhampton – Swansea (Viaplay)
-DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Melker Widell. h
- ttps://patv.se/match/wolverhampton-swansea-26-dec/
+SUMMARY:Wolverhampton – Swansea 2–2
+DESCRIPTION:Championship. Slutresultat 2–2. Svenskar: Melker Widell. http
+ s://patv.se/match/wolverhampton-swansea-26-dec/
 URL:https://patv.se/match/wolverhampton-swansea-26-dec/
 END:VEVENT
 END:VCALENDAR
