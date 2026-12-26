@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//patv.se//Svenskar på TV//SV
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:David Gustafsson på TV – påTV
+X-WR-TIMEZONE:Europe/Stockholm
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:Europe/Stockholm
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:nhl-2026020606@patv.se
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Stockholm:20261227T010000
+DTEND;TZID=Europe/Stockholm:20261227T040000
+SUMMARY:Carolina Hurricanes – Pittsburgh Penguins (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: David Gustafsson\, Elmer Söderblom\, Erik Karlsson\, Rickard Rakell.
+  https://patv.se/match/carolina-hurricanes-pittsburgh-penguins-26-dec/
+URL:https://patv.se/match/carolina-hurricanes-pittsburgh-penguins-26-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020630@patv.se
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T010000
+DTEND;TZID=Europe/Stockholm:20261230T040000
+SUMMARY:Pittsburgh Penguins – Carolina Hurricanes (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: David Gustafsson\, Elmer Söderblom\, Erik Karlsson\, Rickard Rakell.
+  https://patv.se/match/pittsburgh-penguins-carolina-hurricanes-29-dec/
+URL:https://patv.se/match/pittsburgh-penguins-carolina-hurricanes-29-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020642@patv.se
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Stockholm:20261231T200000
+DTEND;TZID=Europe/Stockholm:20261231T230000
+SUMMARY:Ottawa Senators – Pittsburgh Penguins (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: André Burakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel Ersson
+ \, William Eklund\, David Gustafsson\, Elmer Söderblom\, Erik Karlsson\, 
+ Rickard Rakell. https://patv.se/match/ottawa-senators-pittsburgh-penguins-
+ 31-dec/
+URL:https://patv.se/match/ottawa-senators-pittsburgh-penguins-31-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020654@patv.se
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Stockholm:20270102T000000
+DTEND;TZID=Europe/Stockholm:20270102T030000
+SUMMARY:Pittsburgh Penguins – Minnesota Wild (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: David Gustafsson\, Elmer Söderblom\, Erik Karlsson\, Rickard Rakell\
+ , Filip Gustavsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin. h
+ ttps://patv.se/match/pittsburgh-penguins-minnesota-wild-1-jan/
+URL:https://patv.se/match/pittsburgh-penguins-minnesota-wild-1-jan/
+END:VEVENT
+END:VCALENDAR

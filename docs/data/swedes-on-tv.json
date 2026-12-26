@@ -1,78 +1,6 @@
 {
- "generated": "2026-12-26T13:42+00:00",
+ "generated": "2026-12-26T16:57+00:00",
  "events": [
-  {
-   "id": "560702",
-   "sport": "Fotboll",
-   "competition": "Premier League",
-   "start": "2026-12-26T12:30:00Z",
-   "title": "Aston Villa – Leeds United",
-   "swedes": [
-    {
-     "name": "Victor Nilsson Lindelöf",
-     "team": "Aston Villa",
-     "url": "https://sv.wikipedia.org/wiki/Victor_Nilsson_Lindel%C3%B6f",
-     "page": "spelare/victor-nilsson-lindelof/"
-    },
-    {
-     "name": "Gabriel Gudmundsson",
-     "team": "Leeds United",
-     "url": "https://sv.wikipedia.org/wiki/Gabriel_Gudmundsson",
-     "page": "spelare/gabriel-gudmundsson/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Prime Video",
-    "channel": null,
-    "source": "https://hurbra.se/boxing-day-premier-league-2026/",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Aston Villa",
-     "page": "lag/aston-villa/"
-    },
-    {
-     "name": "Leeds United",
-     "page": "lag/leeds-united/"
-    }
-   ],
-   "page": "match/aston-villa-leeds-united-26-dec/"
-  },
-  {
-   "id": "562025",
-   "sport": "Fotboll",
-   "competition": "Championship",
-   "start": "2026-12-26T12:30:00Z",
-   "title": "Bolton – Burnley",
-   "swedes": [
-    {
-     "name": "Hjalmar Ekdal",
-     "team": "Burnley",
-     "url": "https://sv.wikipedia.org/wiki/Hjalmar_Ekdal",
-     "page": "spelare/hjalmar-ekdal/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://www.sportbusiness.com/geography/sweden/",
-    "note": "Alla matcher i turneringen sänds här"
-   },
-   "teams": [
-    {
-     "name": "Bolton",
-     "page": "lag/bolton/"
-    },
-    {
-     "name": "Burnley",
-     "page": "lag/burnley/"
-    }
-   ],
-   "page": "match/bolton-burnley-26-dec/"
-  },
   {
    "id": "560705",
    "sport": "Fotboll",
@@ -587,6 +515,12 @@
    "start": "2026-12-27T00:00:00Z",
    "title": "Carolina Hurricanes – Pittsburgh Penguins",
    "swedes": [
+    {
+     "name": "David Gustafsson",
+     "team": "Penguins",
+     "url": "https://sv.wikipedia.org/wiki/David_Gustafsson",
+     "page": "spelare/david-gustafsson/"
+    },
     {
      "name": "Elmer Söderblom",
      "team": "Penguins",
@@ -2490,6 +2424,12 @@
    "title": "Pittsburgh Penguins – Carolina Hurricanes",
    "swedes": [
     {
+     "name": "David Gustafsson",
+     "team": "Penguins",
+     "url": "https://sv.wikipedia.org/wiki/David_Gustafsson",
+     "page": "spelare/david-gustafsson/"
+    },
+    {
      "name": "Elmer Söderblom",
      "team": "Penguins",
      "url": "https://sv.wikipedia.org/wiki/Elmer_S%C3%B6derblom",
@@ -3496,6 +3436,12 @@
      "page": "spelare/william-eklund/"
     },
     {
+     "name": "David Gustafsson",
+     "team": "Penguins",
+     "url": "https://sv.wikipedia.org/wiki/David_Gustafsson",
+     "page": "spelare/david-gustafsson/"
+    },
+    {
      "name": "Elmer Söderblom",
      "team": "Penguins",
      "url": "https://sv.wikipedia.org/wiki/Elmer_S%C3%B6derblom",
@@ -4248,6 +4194,12 @@
    "title": "Pittsburgh Penguins – Minnesota Wild",
    "swedes": [
     {
+     "name": "David Gustafsson",
+     "team": "Penguins",
+     "url": "https://sv.wikipedia.org/wiki/David_Gustafsson",
+     "page": "spelare/david-gustafsson/"
+    },
+    {
      "name": "Elmer Söderblom",
      "team": "Penguins",
      "url": "https://sv.wikipedia.org/wiki/Elmer_S%C3%B6derblom",
@@ -4311,5 +4263,66 @@
    "page": "match/pittsburgh-penguins-minnesota-wild-1-jan/"
   }
  ],
- "results": []
+ "results": [
+  {
+   "id": "560702",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-26T12:30:00Z",
+   "title": "Aston Villa – Leeds United",
+   "score": "2–0",
+   "swedes": [
+    {
+     "name": "Victor Nilsson-Lindelöf",
+     "team": "Aston Villa",
+     "url": "https://sv.wikipedia.org/wiki/Victor_Nilsson_Lindel%C3%B6f",
+     "page": "spelare/victor-nilsson-lindelof/"
+    },
+    {
+     "name": "Gabriel Gudmundsson",
+     "team": "Leeds United",
+     "url": "https://sv.wikipedia.org/wiki/Gabriel_Gudmundsson",
+     "page": "spelare/gabriel-gudmundsson/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Aston Villa",
+     "page": "lag/aston-villa/"
+    },
+    {
+     "name": "Leeds United",
+     "page": "lag/leeds-united/"
+    }
+   ],
+   "page": "match/aston-villa-leeds-united-26-dec/"
+  },
+  {
+   "id": "562025",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2026-12-26T12:30:00Z",
+   "title": "Bolton – Burnley",
+   "score": "2–1",
+   "swedes": [
+    {
+     "name": "Hjalmar Ekdal",
+     "team": "Burnley",
+     "url": "https://sv.wikipedia.org/wiki/Hjalmar_Ekdal",
+     "page": "spelare/hjalmar-ekdal/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Bolton",
+     "page": "lag/bolton/"
+    },
+    {
+     "name": "Burnley",
+     "page": "lag/burnley/"
+    }
+   ],
+   "page": "match/bolton-burnley-26-dec/"
+  }
+ ]
 }
