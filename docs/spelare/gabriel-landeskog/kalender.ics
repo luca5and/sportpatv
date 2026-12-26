@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020397@patv.se
-DTSTAMP:20261126T000000Z
-DTSTART;TZID=Europe/Stockholm:20261126T033000
-DTEND;TZID=Europe/Stockholm:20261126T063000
-SUMMARY:Colorado Avalanche – Montréal Canadiens 6–0
-DESCRIPTION:NHL. Slutresultat 6–0. Svenskar: Gabriel Landeskog\, Adam Eng
- strom\, Oliver Kapanen. https://patv.se/match/colorado-avalanche-montreal-
- canadiens-25-nov/
-URL:https://patv.se/match/colorado-avalanche-montreal-canadiens-25-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020408@patv.se
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Stockholm:20261127T220000

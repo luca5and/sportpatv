@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:561962@patv.se
-DTSTAMP:20261126T000000Z
-DTSTART;TZID=Europe/Stockholm:20261125T210000
-DTEND;TZID=Europe/Stockholm:20261125T230000
-SUMMARY:Stoke – Millwall 2–1
-DESCRIPTION:Championship. Slutresultat 2–1. Svenskar: Svante Ingelsson\, 
- Viktor Johansson. https://patv.se/match/stoke-millwall-25-nov/
-URL:https://patv.se/match/stoke-millwall-25-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:561974@patv.se
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261128T160000
@@ -105,5 +95,15 @@ DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Noah Eile\, Svan
  te Ingelsson\, Viktor Johansson. https://patv.se/match/bristol-city-stoke-
  29-dec/
 URL:https://patv.se/match/bristol-city-stoke-29-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:562055@patv.se
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Stockholm:20270101T160000
+DTEND;TZID=Europe/Stockholm:20270101T180000
+SUMMARY:West Brom – Stoke (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Svante Ingelsson
+ \, Viktor Johansson. https://patv.se/match/west-brom-stoke-1-jan/
+URL:https://patv.se/match/west-brom-stoke-1-jan/
 END:VEVENT
 END:VCALENDAR

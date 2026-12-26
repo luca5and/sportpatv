@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020390@patv.se
-DTSTAMP:20261126T000000Z
-DTSTART;TZID=Europe/Stockholm:20261126T010000
-DTEND;TZID=Europe/Stockholm:20261126T040000
-SUMMARY:New York Islanders – St. Louis Blues 3–2 efter straffar
-DESCRIPTION:NHL. Slutresultat 3–2 efter straffar. Svenskar: Emil Heineman
- \, Simon Holmstrom\, Victor Eklund\, Calle Rosen\, Jonatan Berggren\, Otto
-  Stenberg\, Philip Broberg. https://patv.se/match/new-york-islanders-st-lo
- uis-blues-25-nov/
-URL:https://patv.se/match/new-york-islanders-st-louis-blues-25-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020403@patv.se
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Stockholm:20261127T200000

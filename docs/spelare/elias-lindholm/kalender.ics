@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020386@patv.se
-DTSTAMP:20261126T000000Z
-DTSTART;TZID=Europe/Stockholm:20261126T010000
-DTEND;TZID=Europe/Stockholm:20261126T040000
-SUMMARY:Boston Bruins – Winnipeg Jets 2–4
-DESCRIPTION:NHL. Slutresultat 2–4. Svenskar: Elias Lindholm\, Hampus Lind
- holm\, Elias Salomonsson\, Isak Rosen\, Viggo Björck. https://patv.se/mat
- ch/boston-bruins-winnipeg-jets-25-nov/
-URL:https://patv.se/match/boston-bruins-winnipeg-jets-25-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020400@patv.se
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Stockholm:20261127T190000
@@ -212,5 +201,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  , Mattias Janmark. https://patv.se/match/boston-bruins-edmonton-oilers-30-
  dec/
 URL:https://patv.se/match/boston-bruins-edmonton-oilers-30-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020651@patv.se
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Stockholm:20270101T210000
+DTEND;TZID=Europe/Stockholm:20270102T000000
+SUMMARY:Chicago Blackhawks – Boston Bruins (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Frondell\, Elias Lindholm\, Hampus Lindholm. https://patv.se/ma
+ tch/chicago-blackhawks-boston-bruins-1-jan/
+URL:https://patv.se/match/chicago-blackhawks-boston-bruins-1-jan/
 END:VEVENT
 END:VCALENDAR

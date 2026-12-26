@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020389@patv.se
-DTSTAMP:20261126T000000Z
-DTSTART;TZID=Europe/Stockholm:20261126T010000
-DTEND;TZID=Europe/Stockholm:20261126T040000
-SUMMARY:Florida Panthers – Ottawa Senators 5–3
-DESCRIPTION:NHL. Slutresultat 5–3. Svenskar: Gustav Forsling\, Jacob Mark
- strom\, Andre Burakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel Erss
- on\, William Eklund. https://patv.se/match/florida-panthers-ottawa-senator
- s-25-nov/
-URL:https://patv.se/match/florida-panthers-ottawa-senators-25-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020406@patv.se
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Stockholm:20261127T210000
@@ -203,5 +191,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Gustav Forsling\, Jacob Markström\, Noah Östlund\, Rasmus Dahlin. h
  ttps://patv.se/match/florida-panthers-buffalo-sabres-30-dec/
 URL:https://patv.se/match/florida-panthers-buffalo-sabres-30-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020650@patv.se
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Stockholm:20270101T200000
+DTEND;TZID=Europe/Stockholm:20270101T230000
+SUMMARY:Nashville Predators – Florida Panthers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils Höglander\, Gust
+ av Forsling\, Jacob Markström. https://patv.se/match/nashville-predators-
+ florida-panthers-1-jan/
+URL:https://patv.se/match/nashville-predators-florida-panthers-1-jan/
 END:VEVENT
 END:VCALENDAR

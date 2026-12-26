@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020392@patv.se
-DTSTAMP:20261126T000000Z
-DTSTART;TZID=Europe/Stockholm:20261126T010000
-DTEND;TZID=Europe/Stockholm:20261126T040000
-SUMMARY:Washington Capitals – Philadelphia Flyers 7–3
-DESCRIPTION:NHL. Slutresultat 7–3. Svenskar: Rasmus Sandin\, Timothy Lilj
- egren. https://patv.se/match/washington-capitals-philadelphia-flyers-25-no
- v/
-URL:https://patv.se/match/washington-capitals-philadelphia-flyers-25-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020405@patv.se
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Stockholm:20261127T210000
@@ -189,5 +178,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Adam Larsson. https://patv.se/match/seattle-kraken-philadelphia-flyer
  s-29-dec/
 URL:https://patv.se/match/seattle-kraken-philadelphia-flyers-29-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020653@patv.se
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Stockholm:20270101T220000
+DTEND;TZID=Europe/Stockholm:20270102T010000
+SUMMARY:San Jose Sharks – Philadelphia Flyers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Alexander Wennberg\, Ivar Stenberg. https://patv.se/match/san-jose-sh
+ arks-philadelphia-flyers-1-jan/
+URL:https://patv.se/match/san-jose-sharks-philadelphia-flyers-1-jan/
 END:VEVENT
 END:VCALENDAR

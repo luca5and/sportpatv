@@ -44,4 +44,14 @@ DESCRIPTION:Championship. Slutresultat 2–0. Svenskar: Noah Eile. https://
  patv.se/match/west-ham-bristol-city-12-dec/
 URL:https://patv.se/match/west-ham-bristol-city-12-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:562060@patv.se
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Stockholm:20270101T160000
+DTEND;TZID=Europe/Stockholm:20270101T180000
+SUMMARY:Bristol City – West Ham (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Noah Eile. https
+ ://patv.se/match/bristol-city-west-ham-1-jan/
+URL:https://patv.se/match/bristol-city-west-ham-1-jan/
+END:VEVENT
 END:VCALENDAR

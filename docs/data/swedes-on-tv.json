@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T17:55+00:00",
+ "generated": "2026-12-26T10:01+00:00",
  "events": [
   {
    "id": "560702",
@@ -3799,6 +3799,516 @@
     }
    ],
    "page": "match/dallas-stars-new-york-rangers-31-dec/"
+  },
+  {
+   "id": "562060",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2027-01-01T15:00:00Z",
+   "title": "Bristol City – West Ham",
+   "swedes": [
+    {
+     "name": "Noah Eile",
+     "team": "Bristol City",
+     "url": "https://sv.wikipedia.org/wiki/Noah_Eile",
+     "page": "spelare/noah-eile/"
+    }
+   ],
+   "tv": {
+    "status": "confirmed",
+    "service": "Viaplay",
+    "channel": null,
+    "source": "https://www.sportbusiness.com/geography/sweden/",
+    "note": "Alla matcher i turneringen sänds här"
+   },
+   "teams": [
+    {
+     "name": "Bristol City",
+     "page": "lag/bristol-city/"
+    },
+    {
+     "name": "West Ham",
+     "page": "lag/west-ham/"
+    }
+   ],
+   "page": "match/bristol-city-west-ham-1-jan/"
+  },
+  {
+   "id": "562053",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2027-01-01T15:00:00Z",
+   "title": "Derby County – Blackburn",
+   "swedes": [
+    {
+     "name": "Jacob Widell Zetterström",
+     "team": "Derby County",
+     "url": "https://sv.wikipedia.org/wiki/Jacob_Widell_Zetterstr%C3%B6m",
+     "page": "spelare/jacob-widell-zetterstrom/"
+    }
+   ],
+   "tv": {
+    "status": "confirmed",
+    "service": "Viaplay",
+    "channel": null,
+    "source": "https://www.sportbusiness.com/geography/sweden/",
+    "note": "Alla matcher i turneringen sänds här"
+   },
+   "teams": [
+    {
+     "name": "Derby County",
+     "page": "lag/derby-county/"
+    },
+    {
+     "name": "Blackburn",
+     "page": "lag/blackburn/"
+    }
+   ],
+   "page": "match/derby-county-blackburn-1-jan/"
+  },
+  {
+   "id": "562049",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2027-01-01T15:00:00Z",
+   "title": "Middlesbrough – Preston NE",
+   "swedes": [
+    {
+     "name": "Jusef Erabi",
+     "team": "Preston NE",
+     "url": "https://sv.wikipedia.org/wiki/Jusef_Erabi",
+     "page": "spelare/jusef-erabi/"
+    }
+   ],
+   "tv": {
+    "status": "confirmed",
+    "service": "Viaplay",
+    "channel": null,
+    "source": "https://www.sportbusiness.com/geography/sweden/",
+    "note": "Alla matcher i turneringen sänds här"
+   },
+   "teams": [
+    {
+     "name": "Middlesbrough",
+     "page": "lag/middlesbrough/"
+    },
+    {
+     "name": "Preston NE",
+     "page": "lag/preston-ne/"
+    }
+   ],
+   "page": "match/middlesbrough-preston-ne-1-jan/"
+  },
+  {
+   "id": "562057",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2027-01-01T15:00:00Z",
+   "title": "Swansea – Charlton",
+   "swedes": [
+    {
+     "name": "Melker Widell",
+     "team": "Swansea",
+     "url": "https://sv.wikipedia.org/wiki/Melker_Widell",
+     "page": "spelare/melker-widell/"
+    }
+   ],
+   "tv": {
+    "status": "confirmed",
+    "service": "Viaplay",
+    "channel": null,
+    "source": "https://www.sportbusiness.com/geography/sweden/",
+    "note": "Alla matcher i turneringen sänds här"
+   },
+   "teams": [
+    {
+     "name": "Swansea",
+     "page": "lag/swansea/"
+    },
+    {
+     "name": "Charlton",
+     "page": "lag/charlton/"
+    }
+   ],
+   "page": "match/swansea-charlton-1-jan/"
+  },
+  {
+   "id": "562055",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2027-01-01T15:00:00Z",
+   "title": "West Brom – Stoke",
+   "swedes": [
+    {
+     "name": "Svante Ingelsson",
+     "team": "Stoke",
+     "url": "https://sv.wikipedia.org/wiki/Svante_Ingelsson",
+     "page": "spelare/svante-ingelsson/"
+    },
+    {
+     "name": "Viktor Johansson",
+     "team": "Stoke",
+     "url": "https://sv.wikipedia.org/wiki/Viktor_Johansson_(fotbollsspelare)",
+     "page": "spelare/viktor-johansson/"
+    }
+   ],
+   "tv": {
+    "status": "confirmed",
+    "service": "Viaplay",
+    "channel": null,
+    "source": "https://www.sportbusiness.com/geography/sweden/",
+    "note": "Alla matcher i turneringen sänds här"
+   },
+   "teams": [
+    {
+     "name": "West Brom",
+     "page": "lag/west-brom/"
+    },
+    {
+     "name": "Stoke",
+     "page": "lag/stoke/"
+    }
+   ],
+   "page": "match/west-brom-stoke-1-jan/"
+  },
+  {
+   "id": "562052",
+   "sport": "Fotboll",
+   "competition": "Championship",
+   "start": "2027-01-01T17:30:00Z",
+   "title": "Burnley – Sheffield Utd",
+   "swedes": [
+    {
+     "name": "Hjalmar Ekdal",
+     "team": "Burnley",
+     "url": "https://sv.wikipedia.org/wiki/Hjalmar_Ekdal",
+     "page": "spelare/hjalmar-ekdal/"
+    }
+   ],
+   "tv": {
+    "status": "confirmed",
+    "service": "Viaplay",
+    "channel": null,
+    "source": "https://www.sportbusiness.com/geography/sweden/",
+    "note": "Alla matcher i turneringen sänds här"
+   },
+   "teams": [
+    {
+     "name": "Burnley",
+     "page": "lag/burnley/"
+    },
+    {
+     "name": "Sheffield Utd",
+     "page": "lag/sheffield-utd/"
+    }
+   ],
+   "page": "match/burnley-sheffield-utd-1-jan/"
+  },
+  {
+   "id": "nhl-2026020650",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2027-01-01T19:00:00Z",
+   "title": "Nashville Predators – Florida Panthers",
+   "swedes": [
+    {
+     "name": "Adam Edström",
+     "team": "Predators",
+     "url": "https://sv.wikipedia.org/wiki/Adam_Edstr%C3%B6m",
+     "page": "spelare/adam-edstrom/"
+    },
+    {
+     "name": "Adam Wilsby",
+     "team": "Predators",
+     "url": "https://sv.wikipedia.org/wiki/Adam_Wilsby",
+     "page": "spelare/adam-wilsby/"
+    },
+    {
+     "name": "Filip Forsberg",
+     "team": "Predators",
+     "url": "https://sv.wikipedia.org/wiki/Filip_Forsberg",
+     "page": "spelare/filip-forsberg/"
+    },
+    {
+     "name": "Nils Höglander",
+     "team": "Predators",
+     "url": "https://sv.wikipedia.org/wiki/Nils_H%C3%B6glander",
+     "page": "spelare/nils-hoglander/"
+    },
+    {
+     "name": "Gustav Forsling",
+     "team": "Panthers",
+     "url": "https://sv.wikipedia.org/wiki/Gustav_Forsling",
+     "page": "spelare/gustav-forsling/"
+    },
+    {
+     "name": "Jacob Markström",
+     "team": "Panthers",
+     "url": "https://sv.wikipedia.org/wiki/Jacob_Markstr%C3%B6m",
+     "page": "spelare/jacob-markstrom/"
+    }
+   ],
+   "tv": {
+    "status": "unknown",
+    "service": null,
+    "channel": null,
+    "source": null,
+    "note": "Kolla närmare matchen",
+    "label": "Viaplay eller Disney+"
+   },
+   "teams": [
+    {
+     "name": "Nashville Predators",
+     "page": "lag/nashville-predators/"
+    },
+    {
+     "name": "Florida Panthers",
+     "page": "lag/florida-panthers/"
+    }
+   ],
+   "page": "match/nashville-predators-florida-panthers-1-jan/"
+  },
+  {
+   "id": "nhl-2026020651",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2027-01-01T20:00:00Z",
+   "title": "Chicago Blackhawks – Boston Bruins",
+   "swedes": [
+    {
+     "name": "Anton Frondell",
+     "team": "Blackhawks",
+     "url": "https://sv.wikipedia.org/wiki/Anton_Frondell",
+     "page": "spelare/anton-frondell/"
+    },
+    {
+     "name": "Elias Lindholm",
+     "team": "Bruins",
+     "url": "https://sv.wikipedia.org/wiki/Elias_Lindholm",
+     "page": "spelare/elias-lindholm/"
+    },
+    {
+     "name": "Hampus Lindholm",
+     "team": "Bruins",
+     "url": "https://sv.wikipedia.org/wiki/Hampus_Lindholm",
+     "page": "spelare/hampus-lindholm/"
+    }
+   ],
+   "tv": {
+    "status": "unknown",
+    "service": null,
+    "channel": null,
+    "source": null,
+    "note": "Kolla närmare matchen",
+    "label": "Viaplay eller Disney+"
+   },
+   "teams": [
+    {
+     "name": "Chicago Blackhawks",
+     "page": "lag/chicago-blackhawks/"
+    },
+    {
+     "name": "Boston Bruins",
+     "page": "lag/boston-bruins/"
+    }
+   ],
+   "page": "match/chicago-blackhawks-boston-bruins-1-jan/"
+  },
+  {
+   "id": "560724",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2027-01-01T20:00:00Z",
+   "title": "Leeds United – Everton",
+   "swedes": [
+    {
+     "name": "Gabriel Gudmundsson",
+     "team": "Leeds United",
+     "url": "https://sv.wikipedia.org/wiki/Gabriel_Gudmundsson",
+     "page": "spelare/gabriel-gudmundsson/"
+    }
+   ],
+   "tv": {
+    "status": "unknown",
+    "service": null,
+    "channel": null,
+    "source": null,
+    "note": "Kolla närmare matchen",
+    "label": "Viaplay eller Prime Video"
+   },
+   "teams": [
+    {
+     "name": "Leeds United",
+     "page": "lag/leeds-united/"
+    },
+    {
+     "name": "Everton",
+     "page": "lag/everton/"
+    }
+   ],
+   "page": "match/leeds-united-everton-1-jan/"
+  },
+  {
+   "id": "nhl-2026020652",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2027-01-01T21:00:00Z",
+   "title": "Anaheim Ducks – New Jersey Devils",
+   "swedes": [
+    {
+     "name": "Anton Wahlberg",
+     "team": "Ducks",
+     "url": "https://sv.wikipedia.org/wiki/Anton_Wahlberg_(ishockeyspelare)",
+     "page": "spelare/anton-wahlberg/"
+    },
+    {
+     "name": "Leo Carlsson",
+     "team": "Ducks",
+     "url": "https://sv.wikipedia.org/wiki/Leo_Carlsson",
+     "page": "spelare/leo-carlsson/"
+    },
+    {
+     "name": "Jesper Boqvist",
+     "team": "Devils",
+     "url": "https://sv.wikipedia.org/wiki/Jesper_Boqvist",
+     "page": "spelare/jesper-boqvist/"
+    },
+    {
+     "name": "Jesper Bratt",
+     "team": "Devils",
+     "url": "https://sv.wikipedia.org/wiki/Jesper_Bratt",
+     "page": "spelare/jesper-bratt/"
+    }
+   ],
+   "tv": {
+    "status": "unknown",
+    "service": null,
+    "channel": null,
+    "source": null,
+    "note": "Kolla närmare matchen",
+    "label": "Viaplay eller Disney+"
+   },
+   "teams": [
+    {
+     "name": "Anaheim Ducks",
+     "page": "lag/anaheim-ducks/"
+    },
+    {
+     "name": "New Jersey Devils",
+     "page": "lag/new-jersey-devils/"
+    }
+   ],
+   "page": "match/anaheim-ducks-new-jersey-devils-1-jan/"
+  },
+  {
+   "id": "nhl-2026020653",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2027-01-01T21:00:00Z",
+   "title": "San Jose Sharks – Philadelphia Flyers",
+   "swedes": [
+    {
+     "name": "Alexander Wennberg",
+     "team": "Sharks",
+     "url": "https://sv.wikipedia.org/wiki/Alexander_Wennberg",
+     "page": "spelare/alexander-wennberg/"
+    },
+    {
+     "name": "Ivar Stenberg",
+     "team": "Sharks",
+     "url": "https://sv.wikipedia.org/wiki/Ivar_Stenberg",
+     "page": "spelare/ivar-stenberg/"
+    }
+   ],
+   "tv": {
+    "status": "unknown",
+    "service": null,
+    "channel": null,
+    "source": null,
+    "note": "Kolla närmare matchen",
+    "label": "Viaplay eller Disney+"
+   },
+   "teams": [
+    {
+     "name": "San Jose Sharks",
+     "page": "lag/san-jose-sharks/"
+    },
+    {
+     "name": "Philadelphia Flyers",
+     "page": "lag/philadelphia-flyers/"
+    }
+   ],
+   "page": "match/san-jose-sharks-philadelphia-flyers-1-jan/"
+  },
+  {
+   "id": "nhl-2026020654",
+   "sport": "Ishockey",
+   "competition": "NHL",
+   "start": "2027-01-01T23:00:00Z",
+   "title": "Pittsburgh Penguins – Minnesota Wild",
+   "swedes": [
+    {
+     "name": "Elmer Söderblom",
+     "team": "Penguins",
+     "url": "https://sv.wikipedia.org/wiki/Elmer_S%C3%B6derblom",
+     "page": "spelare/elmer-soderblom/"
+    },
+    {
+     "name": "Erik Karlsson",
+     "team": "Penguins",
+     "url": null,
+     "page": "spelare/erik-karlsson/"
+    },
+    {
+     "name": "Rickard Rakell",
+     "team": "Penguins",
+     "url": "https://sv.wikipedia.org/wiki/Rickard_Rakell",
+     "page": "spelare/rickard-rakell/"
+    },
+    {
+     "name": "Filip Gustavsson",
+     "team": "Wild",
+     "url": "https://sv.wikipedia.org/wiki/Filip_Gustavsson",
+     "page": "spelare/filip-gustavsson/"
+    },
+    {
+     "name": "Jesper Wallstedt",
+     "team": "Wild",
+     "url": "https://sv.wikipedia.org/wiki/Jesper_Wallstedt",
+     "page": "spelare/jesper-wallstedt/"
+    },
+    {
+     "name": "Joel Eriksson Ek",
+     "team": "Wild",
+     "url": "https://sv.wikipedia.org/wiki/Joel_Eriksson_Ek",
+     "page": "spelare/joel-eriksson-ek/"
+    },
+    {
+     "name": "Jonas Brodin",
+     "team": "Wild",
+     "url": "https://sv.wikipedia.org/wiki/Jonas_Brodin",
+     "page": "spelare/jonas-brodin/"
+    }
+   ],
+   "tv": {
+    "status": "unknown",
+    "service": null,
+    "channel": null,
+    "source": null,
+    "note": "Kolla närmare matchen",
+    "label": "Viaplay eller Disney+"
+   },
+   "teams": [
+    {
+     "name": "Pittsburgh Penguins",
+     "page": "lag/pittsburgh-penguins/"
+    },
+    {
+     "name": "Minnesota Wild",
+     "page": "lag/minnesota-wild/"
+    }
+   ],
+   "page": "match/pittsburgh-penguins-minnesota-wild-1-jan/"
   }
  ],
  "results": []

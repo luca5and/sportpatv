@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020393@patv.se
-DTSTAMP:20261126T000000Z
-DTSTART;TZID=Europe/Stockholm:20261126T010000
-DTEND;TZID=Europe/Stockholm:20261126T040000
-SUMMARY:Columbus Blue Jackets – New Jersey Devils 2–3 efter straffar
-DESCRIPTION:NHL. Slutresultat 2–3 efter straffar. Svenskar: Isac Lundestr
- öm\, Jesper Boqvist\, Jesper Bratt. https://patv.se/match/columbus-blue-j
- ackets-new-jersey-devils-25-nov/
-URL:https://patv.se/match/columbus-blue-jackets-new-jersey-devils-25-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020407@patv.se
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Stockholm:20261127T210000

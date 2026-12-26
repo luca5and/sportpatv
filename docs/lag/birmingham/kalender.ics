@@ -24,14 +24,4 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:561964@patv.se
-DTSTAMP:20261126T000000Z
-DTSTART;TZID=Europe/Stockholm:20261125T204500
-DTEND;TZID=Europe/Stockholm:20261125T224500
-SUMMARY:Burnley – Birmingham 0–2
-DESCRIPTION:Championship. Slutresultat 0–2. Svenskar: Hjalmar Ekdal. http
- s://patv.se/match/burnley-birmingham-25-nov/
-URL:https://patv.se/match/burnley-birmingham-25-nov/
-END:VEVENT
 END:VCALENDAR

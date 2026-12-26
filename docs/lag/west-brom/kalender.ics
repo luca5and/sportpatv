@@ -54,4 +54,14 @@ DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jusef Erabi. htt
  ps://patv.se/match/west-brom-preston-ne-29-dec/
 URL:https://patv.se/match/west-brom-preston-ne-29-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:562055@patv.se
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Stockholm:20270101T160000
+DTEND;TZID=Europe/Stockholm:20270101T180000
+SUMMARY:West Brom – Stoke (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Svante Ingelsson
+ \, Viktor Johansson. https://patv.se/match/west-brom-stoke-1-jan/
+URL:https://patv.se/match/west-brom-stoke-1-jan/
+END:VEVENT
 END:VCALENDAR

@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020396@patv.se
-DTSTAMP:20261126T000000Z
-DTSTART;TZID=Europe/Stockholm:20261126T020000
-DTEND;TZID=Europe/Stockholm:20261126T050000
-SUMMARY:Minnesota Wild – Utah Mammoth 3–4
-DESCRIPTION:NHL. Slutresultat 3–4. Svenskar: Filip Gustavsson\, Jesper Wa
- llstedt\, Joel Eriksson Ek\, Jonas Brodin\, Kevin Stenlund. https://patv.s
- e/match/minnesota-wild-utah-mammoth-25-nov/
-URL:https://patv.se/match/minnesota-wild-utah-mammoth-25-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020402@patv.se
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Stockholm:20261127T190000

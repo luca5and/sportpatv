@@ -833,6 +833,91 @@
    "start": "2027-01-01T02:00:00Z",
    "state": "FUT",
    "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "FLA",
+    "name": "Florida Panthers",
+    "short": "Panthers"
+   },
+   "home": {
+    "abbrev": "NSH",
+    "name": "Nashville Predators",
+    "short": "Predators"
+   },
+   "id": "2026020650",
+   "score": null,
+   "start": "2027-01-01T19:00:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "BOS",
+    "name": "Boston Bruins",
+    "short": "Bruins"
+   },
+   "home": {
+    "abbrev": "CHI",
+    "name": "Chicago Blackhawks",
+    "short": "Blackhawks"
+   },
+   "id": "2026020651",
+   "score": null,
+   "start": "2027-01-01T20:00:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "NJD",
+    "name": "New Jersey Devils",
+    "short": "Devils"
+   },
+   "home": {
+    "abbrev": "ANA",
+    "name": "Anaheim Ducks",
+    "short": "Ducks"
+   },
+   "id": "2026020652",
+   "score": null,
+   "start": "2027-01-01T21:00:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "PHI",
+    "name": "Philadelphia Flyers",
+    "short": "Flyers"
+   },
+   "home": {
+    "abbrev": "SJS",
+    "name": "San Jose Sharks",
+    "short": "Sharks"
+   },
+   "id": "2026020653",
+   "score": null,
+   "start": "2027-01-01T21:00:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "MIN",
+    "name": "Minnesota Wild",
+    "short": "Wild"
+   },
+   "home": {
+    "abbrev": "PIT",
+    "name": "Pittsburgh Penguins",
+    "short": "Penguins"
+   },
+   "id": "2026020654",
+   "score": null,
+   "start": "2027-01-01T23:00:00Z",
+   "state": "FUT",
+   "type": 2
   }
  ],
  "rosters": {
@@ -5518,10 +5603,22 @@
     "name": "Nico Daws"
    },
    {
+    "born": "1998-07-28",
+    "country": "CAN",
+    "id": 8479393,
+    "name": "Noah Gregor"
+   },
+   {
     "born": "1998-11-01",
     "country": "CAN",
     "id": 8479973,
     "name": "Stuart Skinner"
+   },
+   {
+    "born": "2002-03-23",
+    "country": "CAN",
+    "id": 8482459,
+    "name": "Tyrel Bauer"
    },
    {
     "born": "2008-03-12",

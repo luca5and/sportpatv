@@ -95,4 +95,14 @@ DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jacob Widell Zet
  terström. https://patv.se/match/derby-county-sheffield-utd-29-dec/
 URL:https://patv.se/match/derby-county-sheffield-utd-29-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:562053@patv.se
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Stockholm:20270101T160000
+DTEND;TZID=Europe/Stockholm:20270101T180000
+SUMMARY:Derby County – Blackburn (Viaplay)
+DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Jacob Widell Zet
+ terström. https://patv.se/match/derby-county-blackburn-1-jan/
+URL:https://patv.se/match/derby-county-blackburn-1-jan/
+END:VEVENT
 END:VCALENDAR

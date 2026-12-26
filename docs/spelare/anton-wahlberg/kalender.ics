@@ -136,4 +136,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  er. https://patv.se/match/anaheim-ducks-toronto-maple-leafs-29-dec/
 URL:https://patv.se/match/anaheim-ducks-toronto-maple-leafs-29-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020652@patv.se
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Stockholm:20270101T220000
+DTEND;TZID=Europe/Stockholm:20270102T010000
+SUMMARY:Anaheim Ducks – New Jersey Devils (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Wahlberg\, Leo Carlsson\, Jesper Boqvist\, Jesper Bratt. https:
+ //patv.se/match/anaheim-ducks-new-jersey-devils-1-jan/
+URL:https://patv.se/match/anaheim-ducks-new-jersey-devils-1-jan/
+END:VEVENT
 END:VCALENDAR

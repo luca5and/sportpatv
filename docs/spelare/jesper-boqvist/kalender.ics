@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020393@patv.se
-DTSTAMP:20261126T000000Z
-DTSTART;TZID=Europe/Stockholm:20261126T010000
-DTEND;TZID=Europe/Stockholm:20261126T040000
-SUMMARY:Columbus Blue Jackets – New Jersey Devils 2–3 efter straffar
-DESCRIPTION:NHL. Slutresultat 2–3 efter straffar. Svenskar: Isac Lundestr
- öm\, Jesper Boqvist\, Jesper Bratt. https://patv.se/match/columbus-blue-j
- ackets-new-jersey-devils-25-nov/
-URL:https://patv.se/match/columbus-blue-jackets-new-jersey-devils-25-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020401@patv.se
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Stockholm:20261127T190000
@@ -212,5 +201,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Kevin Stenlund\, Jesper Boqvist\, Jesper Bratt. https://patv.se/match
  /utah-mammoth-new-jersey-devils-29-dec/
 URL:https://patv.se/match/utah-mammoth-new-jersey-devils-29-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020652@patv.se
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Stockholm:20270101T220000
+DTEND;TZID=Europe/Stockholm:20270102T010000
+SUMMARY:Anaheim Ducks – New Jersey Devils (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Wahlberg\, Leo Carlsson\, Jesper Boqvist\, Jesper Bratt. https:
+ //patv.se/match/anaheim-ducks-new-jersey-devils-1-jan/
+URL:https://patv.se/match/anaheim-ducks-new-jersey-devils-1-jan/
 END:VEVENT
 END:VCALENDAR

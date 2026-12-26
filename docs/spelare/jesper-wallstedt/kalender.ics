@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020396@patv.se
-DTSTAMP:20261126T000000Z
-DTSTART;TZID=Europe/Stockholm:20261126T020000
-DTEND;TZID=Europe/Stockholm:20261126T050000
-SUMMARY:Minnesota Wild – Utah Mammoth 3–4
-DESCRIPTION:NHL. Slutresultat 3–4. Svenskar: Filip Gustavsson\, Jesper Wa
- llstedt\, Joel Eriksson Ek\, Jonas Brodin\, Kevin Stenlund. https://patv.s
- e/match/minnesota-wild-utah-mammoth-25-nov/
-URL:https://patv.se/match/minnesota-wild-utah-mammoth-25-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020408@patv.se
 DTSTAMP:20261128T000000Z
 DTSTART;TZID=Europe/Stockholm:20261127T220000
@@ -195,5 +184,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  \, Rasmus Andersson\, Victor Olofsson\, William Karlsson. https://patv.se/
  match/minnesota-wild-vegas-golden-knights-28-dec/
 URL:https://patv.se/match/minnesota-wild-vegas-golden-knights-28-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020654@patv.se
+DTSTAMP:20261226T000000Z
+DTSTART;TZID=Europe/Stockholm:20270102T000000
+DTEND;TZID=Europe/Stockholm:20270102T030000
+SUMMARY:Pittsburgh Penguins – Minnesota Wild (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elmer Söderblom\, Erik Karlsson\, Rickard Rakell\, Filip Gustavsson\
+ , Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin. https://patv.se/matc
+ h/pittsburgh-penguins-minnesota-wild-1-jan/
+URL:https://patv.se/match/pittsburgh-penguins-minnesota-wild-1-jan/
 END:VEVENT
 END:VCALENDAR
