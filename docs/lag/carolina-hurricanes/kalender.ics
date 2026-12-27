@@ -145,13 +145,13 @@ URL:https://patv.se/match/vegas-golden-knights-carolina-hurricanes-21-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020606@patv.se
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;TZID=Europe/Stockholm:20261227T010000
 DTEND;TZID=Europe/Stockholm:20261227T040000
-SUMMARY:Carolina Hurricanes – Pittsburgh Penguins (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay · V Sport Live 3 (bör sändas). Sv
- enskar: David Gustafsson\, Elmer Söderblom\, Erik Karlsson\, Rickard Rake
- ll. https://patv.se/match/carolina-hurricanes-pittsburgh-penguins-26-dec/
+SUMMARY:Carolina Hurricanes – Pittsburgh Penguins 8–2
+DESCRIPTION:NHL. Slutresultat 8–2. Svenskar: David Gustafsson\, Elmer Sod
+ erblom\, Erik Karlsson\, Rickard Rakell. https://patv.se/match/carolina-hu
+ rricanes-pittsburgh-penguins-26-dec/
 URL:https://patv.se/match/carolina-hurricanes-pittsburgh-penguins-26-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -189,5 +189,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  , Viktor Arvidsson\, William Wallinder. https://patv.se/match/detroit-red-
  wings-carolina-hurricanes-31-dec/
 URL:https://patv.se/match/detroit-red-wings-carolina-hurricanes-31-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020659@patv.se
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=Europe/Stockholm:20270103T010000
+DTEND;TZID=Europe/Stockholm:20270103T040000
+SUMMARY:Carolina Hurricanes – Nashville Predators (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils Höglander. https
+ ://patv.se/match/carolina-hurricanes-nashville-predators-2-jan/
+URL:https://patv.se/match/carolina-hurricanes-nashville-predators-2-jan/
 END:VEVENT
 END:VCALENDAR

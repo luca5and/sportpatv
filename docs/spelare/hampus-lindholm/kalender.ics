@@ -169,14 +169,13 @@ URL:https://patv.se/match/new-york-islanders-boston-bruins-22-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020602@patv.se
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;TZID=Europe/Stockholm:20261227T010000
 DTEND;TZID=Europe/Stockholm:20261227T040000
-SUMMARY:Boston Bruins – New York Islanders (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay · V Sport Live 1 (bör sändas). Sv
- enskar: Elias Lindholm\, Hampus Lindholm\, Emil Heineman\, Pierre Engvall\
- , Simon Holmström\, Victor Eklund. https://patv.se/match/boston-bruins-ne
- w-york-islanders-26-dec/
+SUMMARY:Boston Bruins – New York Islanders 5–2
+DESCRIPTION:NHL. Slutresultat 5–2. Svenskar: Elias Lindholm\, Hampus Lind
+ holm\, Emil Heineman\, Pierre Engvall\, Simon Holmstrom\, Victor Eklund. h
+ ttps://patv.se/match/boston-bruins-new-york-islanders-26-dec/
 URL:https://patv.se/match/boston-bruins-new-york-islanders-26-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -212,5 +211,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Anton Frondell\, Elias Lindholm\, Hampus Lindholm. https://patv.se/ma
  tch/chicago-blackhawks-boston-bruins-1-jan/
 URL:https://patv.se/match/chicago-blackhawks-boston-bruins-1-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020660@patv.se
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=Europe/Stockholm:20270103T010000
+DTEND;TZID=Europe/Stockholm:20270103T040000
+SUMMARY:Columbus Blue Jackets – Boston Bruins (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Isac Lundeström\, Elias Lindholm\, Hampus Lindholm. https://patv.se/
+ match/columbus-blue-jackets-boston-bruins-2-jan/
+URL:https://patv.se/match/columbus-blue-jackets-boston-bruins-2-jan/
 END:VEVENT
 END:VCALENDAR

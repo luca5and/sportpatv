@@ -96,4 +96,15 @@ DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
  ://patv.se/match/tottenham-brighton-hove-29-dec/
 URL:https://patv.se/match/tottenham-brighton-hove-29-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:560730@patv.se
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=Europe/Stockholm:20270102T133000
+DTEND;TZID=Europe/Stockholm:20270102T153000
+SUMMARY:Brighton Hove – Man United (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Yasin Ayari. https://patv.se/match/brighton-hove-man-u
+ nited-2-jan/
+URL:https://patv.se/match/brighton-hove-man-united-2-jan/
+END:VEVENT
 END:VCALENDAR

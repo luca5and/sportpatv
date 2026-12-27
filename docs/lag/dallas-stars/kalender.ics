@@ -188,4 +188,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  tps://patv.se/match/dallas-stars-new-york-rangers-31-dec/
 URL:https://patv.se/match/dallas-stars-new-york-rangers-31-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020664@patv.se
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=Europe/Stockholm:20270103T020000
+DTEND;TZID=Europe/Stockholm:20270103T050000
+SUMMARY:Dallas Stars – Chicago Blackhawks (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Nils Lundkvist\, Oskar Bäck\, Anton Frondell. https://patv.se/match/
+ dallas-stars-chicago-blackhawks-2-jan/
+URL:https://patv.se/match/dallas-stars-chicago-blackhawks-2-jan/
+END:VEVENT
 END:VCALENDAR

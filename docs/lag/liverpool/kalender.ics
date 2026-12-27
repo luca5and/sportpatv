@@ -87,13 +87,12 @@ URL:https://patv.se/match/liverpool-tottenham-19-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:560710@patv.se
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;TZID=Europe/Stockholm:20261226T183000
 DTEND;TZID=Europe/Stockholm:20261226T203000
-SUMMARY:Hull City – Liverpool (Viaplay)
-DESCRIPTION:Premier League. TV i Sverige: Viaplay (bör sändas). Svenskar:
-  Elliot Stroud\, Alexander Isak. https://patv.se/match/hull-city-liverpool
- -26-dec/
+SUMMARY:Hull City – Liverpool 1–1
+DESCRIPTION:Premier League. Slutresultat 1–1. Svenskar: Elliot Stroud\, A
+ lexander Isak. https://patv.se/match/hull-city-liverpool-26-dec/
 URL:https://patv.se/match/hull-city-liverpool-26-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -106,5 +105,16 @@ DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
  räftat). Svenskar: Victor Nilsson Lindelöf\, Alexander Isak. https://pat
  v.se/match/aston-villa-liverpool-30-dec/
 URL:https://patv.se/match/aston-villa-liverpool-30-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:560727@patv.se
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=Europe/Stockholm:20270102T160000
+DTEND;TZID=Europe/Stockholm:20270102T180000
+SUMMARY:Liverpool – Coventry City (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Alexander Isak. https://patv.se/match/liverpool-covent
+ ry-city-2-jan/
+URL:https://patv.se/match/liverpool-coventry-city-2-jan/
 END:VEVENT
 END:VCALENDAR

@@ -176,13 +176,14 @@ URL:https://patv.se/match/detroit-red-wings-toronto-maple-leafs-22-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020604@patv.se
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;TZID=Europe/Stockholm:20261227T010000
 DTEND;TZID=Europe/Stockholm:20261227T040000
-SUMMARY:Montréal Canadiens – Toronto Maple Leafs (Disney+)
-DESCRIPTION:NHL. TV i Sverige: Disney+ (bör sändas). Svenskar: Oliver Kap
- anen\, Oliver Ekman Larsson\, William Nylander. https://patv.se/match/mont
- real-canadiens-toronto-maple-leafs-26-dec/
+SUMMARY:Montréal Canadiens – Toronto Maple Leafs 3–2 efter förlängni
+ ng
+DESCRIPTION:NHL. Slutresultat 3–2 efter förlängning. Svenskar: Oliver K
+ apanen\, Oliver Ekman-Larsson\, William Nylander. https://patv.se/match/mo
+ ntreal-canadiens-toronto-maple-leafs-26-dec/
 URL:https://patv.se/match/montreal-canadiens-toronto-maple-leafs-26-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -207,5 +208,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  Ekman Larsson\, William Nylander. https://patv.se/match/los-angeles-kings-
  toronto-maple-leafs-30-dec/
 URL:https://patv.se/match/los-angeles-kings-toronto-maple-leafs-30-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020663@patv.se
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=Europe/Stockholm:20270103T010000
+DTEND;TZID=Europe/Stockholm:20270103T040000
+SUMMARY:San Jose Sharks – Toronto Maple Leafs (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Alexander Wennberg\, Ivar Stenberg\, Oliver Ekman Larsson\, William N
+ ylander. https://patv.se/match/san-jose-sharks-toronto-maple-leafs-2-jan/
+URL:https://patv.se/match/san-jose-sharks-toronto-maple-leafs-2-jan/
 END:VEVENT
 END:VCALENDAR

@@ -160,13 +160,14 @@ URL:https://patv.se/match/columbus-blue-jackets-montreal-canadiens-22-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020604@patv.se
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;TZID=Europe/Stockholm:20261227T010000
 DTEND;TZID=Europe/Stockholm:20261227T040000
-SUMMARY:Montréal Canadiens – Toronto Maple Leafs (Disney+)
-DESCRIPTION:NHL. TV i Sverige: Disney+ (bör sändas). Svenskar: Oliver Kap
- anen\, Oliver Ekman Larsson\, William Nylander. https://patv.se/match/mont
- real-canadiens-toronto-maple-leafs-26-dec/
+SUMMARY:Montréal Canadiens – Toronto Maple Leafs 3–2 efter förlängni
+ ng
+DESCRIPTION:NHL. Slutresultat 3–2 efter förlängning. Svenskar: Oliver K
+ apanen\, Oliver Ekman-Larsson\, William Nylander. https://patv.se/match/mo
+ ntreal-canadiens-toronto-maple-leafs-26-dec/
 URL:https://patv.se/match/montreal-canadiens-toronto-maple-leafs-26-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -203,5 +204,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Dennis Hildeby\, Pontus Holmberg\, Victor Hedman\, Oliver Kapanen. ht
  tps://patv.se/match/tampa-bay-lightning-montreal-canadiens-31-dec/
 URL:https://patv.se/match/tampa-bay-lightning-montreal-canadiens-31-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020656@patv.se
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=Europe/Stockholm:20270102T190000
+DTEND;TZID=Europe/Stockholm:20270102T220000
+SUMMARY:Florida Panthers – Montréal Canadiens (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Gustav Forsling\, Jacob Markström\, Oliver Kapanen. https://patv.se/
+ match/florida-panthers-montreal-canadiens-2-jan/
+URL:https://patv.se/match/florida-panthers-montreal-canadiens-2-jan/
 END:VEVENT
 END:VCALENDAR

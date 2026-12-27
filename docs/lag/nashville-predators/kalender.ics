@@ -174,15 +174,14 @@ URL:https://patv.se/match/nashville-predators-winnipeg-jets-22-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020607@patv.se
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;TZID=Europe/Stockholm:20261227T010000
 DTEND;TZID=Europe/Stockholm:20261227T040000
-SUMMARY:Nashville Predators – Detroit Red Wings (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay · V Sport Extra (bör sändas). Sve
- nskar: Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils Höglander\, Al
- bert Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\, Vikto
- r Arvidsson\, William Wallinder. https://patv.se/match/nashville-predators
- -detroit-red-wings-26-dec/
+SUMMARY:Nashville Predators – Detroit Red Wings 3–1
+DESCRIPTION:NHL. Slutresultat 3–1. Svenskar: Adam Edstrom\, Adam Wilsby\,
+  Filip Forsberg\, Nils Hoglander\, Albert Johansson\, Anton Johansson\, Lu
+ cas Raymond\, Simon Edvinsson\, Viktor Arvidsson\, William Wallinder. http
+ s://patv.se/match/nashville-predators-detroit-red-wings-26-dec/
 URL:https://patv.se/match/nashville-predators-detroit-red-wings-26-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -221,5 +220,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  av Forsling\, Jacob Markström. https://patv.se/match/nashville-predators-
  florida-panthers-1-jan/
 URL:https://patv.se/match/nashville-predators-florida-panthers-1-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020659@patv.se
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=Europe/Stockholm:20270103T010000
+DTEND;TZID=Europe/Stockholm:20270103T040000
+SUMMARY:Carolina Hurricanes – Nashville Predators (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils Höglander. https
+ ://patv.se/match/carolina-hurricanes-nashville-predators-2-jan/
+URL:https://patv.se/match/carolina-hurricanes-nashville-predators-2-jan/
 END:VEVENT
 END:VCALENDAR

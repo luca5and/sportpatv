@@ -54,4 +54,14 @@ DESCRIPTION:Ligue 1. Slutresultat 1–2. Svenskar: Isak Jansson. https://pa
  tv.se/match/nice-rc-lens-12-dec/
 URL:https://patv.se/match/nice-rc-lens-12-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:559590@patv.se
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=Europe/Stockholm:20270102T210000
+DTEND;TZID=Europe/Stockholm:20270102T230000
+SUMMARY:Monaco – Nice (Viaplay)
+DESCRIPTION:Ligue 1. TV i Sverige: Viaplay. Svenskar: Isak Jansson. https:/
+ /patv.se/match/monaco-nice-2-jan/
+URL:https://patv.se/match/monaco-nice-2-jan/
+END:VEVENT
 END:VCALENDAR

@@ -44,4 +44,14 @@ DESCRIPTION:Serie A. Slutresultat 1–1. Svenskar: Adrian Lahdo. https://pa
  tv.se/match/milan-como-1907-19-dec/
 URL:https://patv.se/match/milan-como-1907-19-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558475@patv.se
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=Europe/Stockholm:20270102T204500
+DTEND;TZID=Europe/Stockholm:20270102T224500
+SUMMARY:Monza – Milan (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Noel Törnqvist. htt
+ ps://patv.se/match/monza-milan-2-jan/
+URL:https://patv.se/match/monza-milan-2-jan/
+END:VEVENT
 END:VCALENDAR

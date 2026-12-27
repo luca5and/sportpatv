@@ -175,14 +175,13 @@ URL:https://patv.se/match/tampa-bay-lightning-st-louis-blues-22-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020601@patv.se
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;TZID=Europe/Stockholm:20261227T000000
 DTEND;TZID=Europe/Stockholm:20261227T030000
-SUMMARY:Florida Panthers – Tampa Bay Lightning (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay · V Sport Vinter (bör sändas). Sv
- enskar: Gustav Forsling\, Jacob Markström\, Dennis Hildeby\, Pontus Holmb
- erg\, Victor Hedman. https://patv.se/match/florida-panthers-tampa-bay-ligh
- tning-26-dec/
+SUMMARY:Florida Panthers – Tampa Bay Lightning 4–1
+DESCRIPTION:NHL. Slutresultat 4–1. Svenskar: Gustav Forsling\, Jacob Mark
+ strom\, Dennis Hildeby\, Pontus Holmberg\, Victor Hedman. https://patv.se/
+ match/florida-panthers-tampa-bay-lightning-26-dec/
 URL:https://patv.se/match/florida-panthers-tampa-bay-lightning-26-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -221,5 +220,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Dennis Hildeby\, Pontus Holmberg\, Victor Hedman\, Oliver Kapanen. ht
  tps://patv.se/match/tampa-bay-lightning-montreal-canadiens-31-dec/
 URL:https://patv.se/match/tampa-bay-lightning-montreal-canadiens-31-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020657@patv.se
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=Europe/Stockholm:20270103T010000
+DTEND;TZID=Europe/Stockholm:20270103T040000
+SUMMARY:Tampa Bay Lightning – Buffalo Sabres (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Dennis Hildeby\, Pontus Holmberg\, Victor Hedman\, Noah Östlund\, Ra
+ smus Dahlin. https://patv.se/match/tampa-bay-lightning-buffalo-sabres-2-ja
+ n/
+URL:https://patv.se/match/tampa-bay-lightning-buffalo-sabres-2-jan/
 END:VEVENT
 END:VCALENDAR

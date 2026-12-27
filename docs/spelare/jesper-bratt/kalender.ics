@@ -171,13 +171,13 @@ URL:https://patv.se/match/new-york-rangers-new-jersey-devils-22-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020603@patv.se
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261227T000000Z
 DTSTART;TZID=Europe/Stockholm:20261227T010000
 DTEND;TZID=Europe/Stockholm:20261227T040000
-SUMMARY:Buffalo Sabres – New Jersey Devils (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay · V Sport Premium (bör sändas). S
- venskar: Noah Östlund\, Rasmus Dahlin\, Jesper Boqvist\, Jesper Bratt. ht
- tps://patv.se/match/buffalo-sabres-new-jersey-devils-26-dec/
+SUMMARY:Buffalo Sabres – New Jersey Devils 5–1
+DESCRIPTION:NHL. Slutresultat 5–1. Svenskar: Noah Ostlund\, Rasmus Dahlin
+ \, Jesper Boqvist\, Jesper Bratt. https://patv.se/match/buffalo-sabres-new
+ -jersey-devils-26-dec/
 URL:https://patv.se/match/buffalo-sabres-new-jersey-devils-26-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -212,5 +212,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Anton Wahlberg\, Leo Carlsson\, Jesper Boqvist\, Jesper Bratt. https:
  //patv.se/match/anaheim-ducks-new-jersey-devils-1-jan/
 URL:https://patv.se/match/anaheim-ducks-new-jersey-devils-1-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020665@patv.se
+DTSTAMP:20261227T000000Z
+DTSTART;TZID=Europe/Stockholm:20270103T030000
+DTEND;TZID=Europe/Stockholm:20270103T060000
+SUMMARY:Los Angeles Kings – New Jersey Devils (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adrian Kempe\, Andre Lee\, Anton Forsberg\, Erik Gustafsson\, Jesper 
+ Boqvist\, Jesper Bratt. https://patv.se/match/los-angeles-kings-new-jersey
+ -devils-2-jan/
+URL:https://patv.se/match/los-angeles-kings-new-jersey-devils-2-jan/
 END:VEVENT
 END:VCALENDAR

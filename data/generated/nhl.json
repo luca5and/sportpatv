@@ -1,5 +1,3799 @@
 {
- "boxscores": {},
+ "boxscores": {
+  "2026020601": {
+   "8473419": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 3,
+    "toi": "13:53"
+   },
+   "8474151": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "15:15"
+   },
+   "8474189": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "10:25"
+   },
+   "8474590": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 5,
+    "toi": "20:13"
+   },
+   "8474593": {
+    "decision": "W",
+    "goalsAgainst": 1,
+    "kind": "goalie",
+    "savePctg": 0.9375,
+    "saves": 15,
+    "shotsAgainst": 16,
+    "toi": "58:20"
+   },
+   "8475167": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "09:29"
+   },
+   "8475179": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 0,
+    "toi": "13:09"
+   },
+   "8476453": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 1,
+    "toi": "19:12"
+   },
+   "8476878": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "18:53"
+   },
+   "8476883": {
+    "decision": "L",
+    "goalsAgainst": 4,
+    "kind": "goalie",
+    "savePctg": 0.904762,
+    "saves": 38,
+    "shotsAgainst": 42,
+    "toi": "60:00"
+   },
+   "8477149": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "06:52"
+   },
+   "8477404": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 2,
+    "toi": "21:53"
+   },
+   "8477409": {
+    "assists": 1,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 2,
+    "shots": 6,
+    "toi": "15:08"
+   },
+   "8477493": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 3,
+    "toi": "22:25"
+   },
+   "8477495": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 5,
+    "toi": "24:00"
+   },
+   "8477903": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "07:22"
+   },
+   "8477932": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 0,
+    "toi": "18:59"
+   },
+   "8477933": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 4,
+    "toi": "23:46"
+   },
+   "8477935": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 2,
+    "toi": "15:51"
+   },
+   "8478010": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "19:58"
+   },
+   "8478055": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 3,
+    "toi": "18:56"
+   },
+   "8478147": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "03:21"
+   },
+   "8478416": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "19:15"
+   },
+   "8478519": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "16:23"
+   },
+   "8478859": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "17:11"
+   },
+   "8479314": {
+    "assists": 3,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 3,
+    "shots": 4,
+    "toi": "22:29"
+   },
+   "8479542": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "08:45"
+   },
+   "8479705": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "06:37"
+   },
+   "8480185": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "12:51"
+   },
+   "8480426": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "16:38"
+   },
+   "8480801": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 7,
+    "toi": "17:53"
+   },
+   "8481624": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "15:37"
+   },
+   "8481719": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "20:35"
+   },
+   "8482113": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 3,
+    "toi": "17:36"
+   },
+   "8482201": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "11:32"
+   },
+   "8482655": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "18:23"
+   },
+   "8484304": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 0,
+    "toi": "11:32"
+   },
+   "8484770": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "11:02"
+   }
+  },
+  "2026020602": {
+   "8473575": {
+    "decision": "L",
+    "goalsAgainst": 4,
+    "kind": "goalie",
+    "savePctg": 0.789474,
+    "saves": 15,
+    "shotsAgainst": 19,
+    "toi": "43:07"
+   },
+   "8475170": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "14:00"
+   },
+   "8475231": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 1,
+    "toi": "14:08"
+   },
+   "8476292": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 3,
+    "toi": "16:15"
+   },
+   "8476419": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "14:52"
+   },
+   "8476429": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 0,
+    "toi": "14:11"
+   },
+   "8476917": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 2,
+    "toi": "19:01"
+   },
+   "8477018": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "18:03"
+   },
+   "8477365": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 0,
+    "shots": 1,
+    "toi": "19:08"
+   },
+   "8477950": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -3,
+    "points": 0,
+    "shots": 1,
+    "toi": "14:27"
+   },
+   "8477956": {
+    "assists": 2,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 2,
+    "shots": 3,
+    "toi": "19:10"
+   },
+   "8478401": {
+    "assists": 0,
+    "goals": 2,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 2,
+    "shots": 2,
+    "toi": "17:48"
+   },
+   "8478445": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 1,
+    "shots": 3,
+    "toi": "21:07"
+   },
+   "8479325": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 3,
+    "toi": "23:44"
+   },
+   "8479378": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "18:50"
+   },
+   "8479661": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 2,
+    "toi": "11:52"
+   },
+   "8479987": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 1,
+    "toi": "17:47"
+   },
+   "8479999": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "14:43"
+   },
+   "8480022": {
+    "decision": "W",
+    "goalsAgainst": 2,
+    "kind": "goalie",
+    "savePctg": 0.923077,
+    "saves": 24,
+    "shotsAgainst": 26,
+    "toi": "59:57"
+   },
+   "8480035": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "19:53"
+   },
+   "8480355": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 0,
+    "toi": "10:10"
+   },
+   "8481219": {
+    "assists": 1,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 2,
+    "shots": 2,
+    "toi": "21:15"
+   },
+   "8481237": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -3,
+    "points": 0,
+    "shots": 0,
+    "toi": "11:26"
+   },
+   "8481601": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 3,
+    "toi": "17:40"
+   },
+   "8481711": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 4,
+    "toi": "14:27"
+   },
+   "8482175": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 4,
+    "toi": "16:34"
+   },
+   "8482177": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 0,
+    "toi": "13:57"
+   },
+   "8482476": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "19:27"
+   },
+   "8482511": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "18:40"
+   },
+   "8482516": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "14:01"
+   },
+   "8483017": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 1,
+    "shots": 0,
+    "toi": "14:13"
+   },
+   "8483441": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 0,
+    "toi": "14:11"
+   },
+   "8483489": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 1,
+    "shots": 1,
+    "toi": "16:57"
+   },
+   "8483505": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "13:56"
+   },
+   "8483930": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "12:20"
+   },
+   "8485366": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 1,
+    "shots": 3,
+    "toi": "24:06"
+   },
+   "8485388": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "16:28"
+   },
+   "8485395": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 2,
+    "toi": "14:37"
+   },
+   "8486136": {
+    "decision": null,
+    "goalsAgainst": 1,
+    "kind": "goalie",
+    "savePctg": 0.833333,
+    "saves": 5,
+    "shotsAgainst": 6,
+    "toi": "16:53"
+   }
+  },
+  "2026020603": {
+   "8475455": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "16:29"
+   },
+   "8475842": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 0,
+    "toi": "10:12"
+   },
+   "8476462": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -4,
+    "points": 0,
+    "shots": 4,
+    "toi": "18:45"
+   },
+   "8476474": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "11:48"
+   },
+   "8476945": {
+    "decision": "L",
+    "goalsAgainst": 5,
+    "kind": "goalie",
+    "savePctg": 0.814815,
+    "saves": 22,
+    "shotsAgainst": 27,
+    "toi": "59:32"
+   },
+   "8477015": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "15:52"
+   },
+   "8477511": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "14:21"
+   },
+   "8478399": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "20:49"
+   },
+   "8478414": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "15:50"
+   },
+   "8478542": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "13:15"
+   },
+   "8479359": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "13:04"
+   },
+   "8479407": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 3,
+    "toi": "16:42"
+   },
+   "8479420": {
+    "assists": 2,
+    "goals": 2,
+    "kind": "skater",
+    "plusMinus": 4,
+    "points": 4,
+    "shots": 6,
+    "toi": "16:32"
+   },
+   "8479941": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 1,
+    "toi": "13:16"
+   },
+   "8479982": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 0,
+    "shots": 1,
+    "toi": "19:04"
+   },
+   "8480002": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -3,
+    "points": 0,
+    "shots": 0,
+    "toi": "16:31"
+   },
+   "8480003": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "12:20"
+   },
+   "8480064": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "13:09"
+   },
+   "8480839": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 1,
+    "shots": 1,
+    "toi": "22:31"
+   },
+   "8480990": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "17:38"
+   },
+   "8481522": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "16:23"
+   },
+   "8481551": {
+    "decision": "W",
+    "goalsAgainst": 1,
+    "kind": "goalie",
+    "savePctg": 0.961538,
+    "saves": 25,
+    "shotsAgainst": 26,
+    "toi": "59:48"
+   },
+   "8481559": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 1,
+    "toi": "18:48"
+   },
+   "8481721": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 1,
+    "shots": 4,
+    "toi": "15:23"
+   },
+   "8482073": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 0,
+    "shots": 3,
+    "toi": "21:55"
+   },
+   "8482097": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "17:46"
+   },
+   "8482146": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -3,
+    "points": 0,
+    "shots": 1,
+    "toi": "17:30"
+   },
+   "8482659": {
+    "assists": 1,
+    "goals": 2,
+    "kind": "skater",
+    "plusMinus": 4,
+    "points": 3,
+    "shots": 5,
+    "toi": "16:54"
+   },
+   "8482671": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "23:17"
+   },
+   "8482684": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "22:53"
+   },
+   "8482803": {
+    "assists": 2,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 2,
+    "shots": 1,
+    "toi": "16:58"
+   },
+   "8482896": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "15:09"
+   },
+   "8483695": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "13:49"
+   },
+   "8484145": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 4,
+    "points": 1,
+    "shots": 1,
+    "toi": "18:32"
+   },
+   "8484255": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "10:28"
+   },
+   "8484305": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "14:21"
+   },
+   "8484797": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "16:41"
+   },
+   "8484987": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 3,
+    "toi": "19:45"
+   }
+  },
+  "2026020604": {
+   "8475166": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "16:52"
+   },
+   "8475171": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 0,
+    "toi": "20:32"
+   },
+   "8475184": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "14:56"
+   },
+   "8475690": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 1,
+    "toi": "18:39"
+   },
+   "8476479": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 1,
+    "toi": "15:15"
+   },
+   "8476853": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "19:02"
+   },
+   "8476875": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "25:26"
+   },
+   "8476925": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "14:45"
+   },
+   "8476927": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 3,
+    "toi": "13:25"
+   },
+   "8476931": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 0,
+    "toi": "21:06"
+   },
+   "8476932": {
+    "decision": "O",
+    "goalsAgainst": 3,
+    "kind": "goalie",
+    "savePctg": 0.888889,
+    "saves": 24,
+    "shotsAgainst": 27,
+    "toi": "62:09"
+   },
+   "8476981": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "14:42"
+   },
+   "8477426": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "14:41"
+   },
+   "8477939": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 5,
+    "toi": "20:20"
+   },
+   "8477946": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "18:28"
+   },
+   "8478057": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "09:21"
+   },
+   "8478133": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 3,
+    "toi": "18:08"
+   },
+   "8478178": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 3,
+    "toi": "23:05"
+   },
+   "8478458": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "17:19"
+   },
+   "8478851": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 1,
+    "toi": "19:18"
+   },
+   "8479318": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 4,
+    "toi": "20:44"
+   },
+   "8479442": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "18:16"
+   },
+   "8479520": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "11:12"
+   },
+   "8480018": {
+    "assists": 1,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 2,
+    "shots": 3,
+    "toi": "20:36"
+   },
+   "8480074": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "14:22"
+   },
+   "8480865": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "18:55"
+   },
+   "8480893": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 3,
+    "toi": "15:01"
+   },
+   "8481540": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "18:26"
+   },
+   "8481618": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 1,
+    "toi": "17:55"
+   },
+   "8482487": {
+    "decision": "W",
+    "goalsAgainst": 2,
+    "kind": "goalie",
+    "savePctg": 0.9375,
+    "saves": 30,
+    "shotsAgainst": 32,
+    "toi": "62:44"
+   },
+   "8482737": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "14:40"
+   },
+   "8482775": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 4,
+    "toi": "14:07"
+   },
+   "8482964": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "14:19"
+   },
+   "8483457": {
+    "assists": 2,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 3,
+    "points": 2,
+    "shots": 2,
+    "toi": "26:35"
+   },
+   "8483515": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "05:14"
+   },
+   "8484158": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 3,
+    "toi": "17:22"
+   },
+   "8484220": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 0,
+    "shots": 0,
+    "toi": "14:50"
+   },
+   "8486067": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "13:05"
+   }
+  },
+  "2026020605": {
+   "8471214": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "11:32"
+   },
+   "8475745": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "20:02"
+   },
+   "8476880": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 0,
+    "toi": "20:04"
+   },
+   "8476923": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 1,
+    "shots": 1,
+    "toi": "20:59"
+   },
+   "8477497": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "16:38"
+   },
+   "8477501": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 1,
+    "shots": 1,
+    "toi": "21:11"
+   },
+   "8477949": {
+    "assists": 0,
+    "goals": 3,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 3,
+    "shots": 6,
+    "toi": "20:48"
+   },
+   "8478440": {
+    "assists": 2,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 2,
+    "shots": 4,
+    "toi": "14:01"
+   },
+   "8478460": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 1,
+    "shots": 3,
+    "toi": "25:43"
+   },
+   "8478463": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "12:58"
+   },
+   "8478500": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 4,
+    "toi": "22:36"
+   },
+   "8478856": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 3,
+    "toi": "14:09"
+   },
+   "8478911": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 1,
+    "toi": "20:24"
+   },
+   "8479066": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "09:04"
+   },
+   "8479371": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 1,
+    "shots": 1,
+    "toi": "12:34"
+   },
+   "8479400": {
+    "assists": 2,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 2,
+    "shots": 1,
+    "toi": "19:14"
+   },
+   "8479576": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 0,
+    "toi": "19:28"
+   },
+   "8480043": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 1,
+    "toi": "15:50"
+   },
+   "8480313": {
+    "decision": "W",
+    "goalsAgainst": 4,
+    "kind": "goalie",
+    "savePctg": 0.857143,
+    "saves": 24,
+    "shotsAgainst": 28,
+    "toi": "60:00"
+   },
+   "8480796": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "22:35"
+   },
+   "8480806": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "11:42"
+   },
+   "8480873": {
+    "assists": 1,
+    "goals": 2,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 3,
+    "shots": 2,
+    "toi": "22:38"
+   },
+   "8481161": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 0,
+    "toi": "13:58"
+   },
+   "8481656": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 1,
+    "shots": 4,
+    "toi": "17:39"
+   },
+   "8482088": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 3,
+    "toi": "10:28"
+   },
+   "8482451": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "10:05"
+   },
+   "8482660": {
+    "assists": 0,
+    "goals": 2,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 2,
+    "shots": 4,
+    "toi": "17:29"
+   },
+   "8482705": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 3,
+    "toi": "13:26"
+   },
+   "8482720": {
+    "assists": 3,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 3,
+    "shots": 1,
+    "toi": "19:59"
+   },
+   "8482982": {
+    "decision": "L",
+    "goalsAgainst": 5,
+    "kind": "goalie",
+    "savePctg": 0.84375,
+    "saves": 27,
+    "shotsAgainst": 32,
+    "toi": "59:00"
+   },
+   "8483432": {
+    "assists": 1,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 2,
+    "shots": 3,
+    "toi": "16:44"
+   },
+   "8483485": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 0,
+    "shots": 1,
+    "toi": "21:53"
+   },
+   "8483491": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "08:14"
+   },
+   "8483573": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 0,
+    "toi": "06:19"
+   },
+   "8484186": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "17:11"
+   },
+   "8484873": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 1,
+    "shots": 0,
+    "toi": "17:09"
+   },
+   "8484999": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 5,
+    "toi": "16:52"
+   },
+   "8485469": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "08:38"
+   }
+  },
+  "2026020606": {
+   "8471675": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 1,
+    "toi": "16:02"
+   },
+   "8471724": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 1,
+    "shots": 3,
+    "toi": "18:35"
+   },
+   "8473533": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 4,
+    "points": 1,
+    "shots": 0,
+    "toi": "15:06"
+   },
+   "8474578": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -4,
+    "points": 0,
+    "shots": 1,
+    "toi": "19:58"
+   },
+   "8475791": {
+    "assists": 2,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 2,
+    "shots": 1,
+    "toi": "13:50"
+   },
+   "8475810": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 2,
+    "toi": "15:51"
+   },
+   "8476873": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 1,
+    "toi": "12:40"
+   },
+   "8476906": {
+    "assists": 1,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 2,
+    "shots": 4,
+    "toi": "17:39"
+   },
+   "8476921": {
+    "assists": 1,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 2,
+    "shots": 1,
+    "toi": "12:35"
+   },
+   "8476958": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 3,
+    "points": 1,
+    "shots": 0,
+    "toi": "20:13"
+   },
+   "8477478": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "13:45"
+   },
+   "8477940": {
+    "assists": 1,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 3,
+    "points": 2,
+    "shots": 3,
+    "toi": "15:10"
+   },
+   "8478427": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 3,
+    "toi": "19:29"
+   },
+   "8478438": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 1,
+    "toi": "14:52"
+   },
+   "8478970": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 3,
+    "points": 0,
+    "shots": 0,
+    "toi": "18:38"
+   },
+   "8480336": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 1,
+    "toi": "19:52"
+   },
+   "8480762": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 3,
+    "toi": "11:32"
+   },
+   "8480817": {
+    "assists": 2,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 2,
+    "shots": 0,
+    "toi": "21:21"
+   },
+   "8480830": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 2,
+    "toi": "18:04"
+   },
+   "8480980": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "14:42"
+   },
+   "8481056": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -3,
+    "points": 0,
+    "shots": 0,
+    "toi": "19:15"
+   },
+   "8481527": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "20:50"
+   },
+   "8481582": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 0,
+    "toi": "14:09"
+   },
+   "8481611": {
+    "decision": "W",
+    "goalsAgainst": 2,
+    "kind": "goalie",
+    "savePctg": 0.882353,
+    "saves": 15,
+    "shotsAgainst": 17,
+    "toi": "59:57"
+   },
+   "8481668": {
+    "decision": "L",
+    "goalsAgainst": 8,
+    "kind": "goalie",
+    "savePctg": 0.733333,
+    "saves": 22,
+    "shotsAgainst": 30,
+    "toi": "60:00"
+   },
+   "8481725": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 1,
+    "toi": "13:52"
+   },
+   "8482093": {
+    "assists": 1,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 4,
+    "points": 2,
+    "shots": 5,
+    "toi": "16:23"
+   },
+   "8482100": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 0,
+    "toi": "16:03"
+   },
+   "8482148": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "12:54"
+   },
+   "8482702": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 3,
+    "toi": "16:39"
+   },
+   "8482758": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -3,
+    "points": 1,
+    "shots": 0,
+    "toi": "14:16"
+   },
+   "8482809": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 2,
+    "toi": "17:52"
+   },
+   "8483398": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 0,
+    "toi": "18:45"
+   },
+   "8483487": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": -3,
+    "points": 1,
+    "shots": 2,
+    "toi": "16:00"
+   },
+   "8483565": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 2,
+    "toi": "20:05"
+   },
+   "8483833": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "13:23"
+   },
+   "8485351": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "11:53"
+   },
+   "8485414": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -3,
+    "points": 0,
+    "shots": 1,
+    "toi": "17:52"
+   }
+  },
+  "2026020607": {
+   "8474564": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 5,
+    "toi": "21:39"
+   },
+   "8474600": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 5,
+    "toi": "24:59"
+   },
+   "8475158": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 3,
+    "toi": "23:14"
+   },
+   "8475753": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 0,
+    "toi": "23:03"
+   },
+   "8475799": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "11:40"
+   },
+   "8476539": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 4,
+    "toi": "18:15"
+   },
+   "8476869": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 1,
+    "shots": 4,
+    "toi": "18:54"
+   },
+   "8476887": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 3,
+    "toi": "20:27"
+   },
+   "8477021": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 0,
+    "toi": "14:13"
+   },
+   "8477424": {
+    "decision": "W",
+    "goalsAgainst": 1,
+    "kind": "goalie",
+    "savePctg": 0.944444,
+    "saves": 17,
+    "shotsAgainst": 18,
+    "toi": "60:00"
+   },
+   "8477429": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "18:47"
+   },
+   "8477456": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "16:40"
+   },
+   "8478434": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "13:10"
+   },
+   "8479337": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 1,
+    "shots": 6,
+    "toi": "16:17"
+   },
+   "8479525": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 3,
+    "toi": "12:07"
+   },
+   "8479980": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "17:48"
+   },
+   "8479992": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "09:11"
+   },
+   "8480835": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 2,
+    "toi": "13:50"
+   },
+   "8481523": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 2,
+    "toi": "10:42"
+   },
+   "8481535": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 3,
+    "toi": "10:02"
+   },
+   "8481542": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "26:32"
+   },
+   "8481593": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "18:47"
+   },
+   "8481607": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "21:42"
+   },
+   "8481726": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "11:44"
+   },
+   "8482078": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "16:55"
+   },
+   "8482094": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 0,
+    "toi": "10:05"
+   },
+   "8482145": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 3,
+    "toi": "15:49"
+   },
+   "8482171": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "09:39"
+   },
+   "8482482": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 1,
+    "toi": "19:35"
+   },
+   "8482762": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "24:26"
+   },
+   "8482802": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "08:59"
+   },
+   "8483464": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "15:00"
+   },
+   "8483524": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "10:52"
+   },
+   "8483679": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "12:04"
+   },
+   "8484160": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "12:04"
+   },
+   "8484471": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 1,
+    "toi": "18:50"
+   },
+   "8484794": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "13:00"
+   },
+   "8485545": {
+    "decision": "L",
+    "goalsAgainst": 2,
+    "kind": "goalie",
+    "savePctg": 0.947368,
+    "saves": 36,
+    "shotsAgainst": 38,
+    "toi": "59:06"
+   }
+  },
+  "2026020608": {
+   "8473422": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "09:39"
+   },
+   "8474567": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "02:54"
+   },
+   "8474716": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "20:54"
+   },
+   "8475220": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "08:23"
+   },
+   "8476392": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "14:36"
+   },
+   "8476399": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 3,
+    "toi": "17:40"
+   },
+   "8476460": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 1,
+    "toi": "21:54"
+   },
+   "8476463": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 3,
+    "toi": "19:27"
+   },
+   "8476480": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 0,
+    "toi": "12:44"
+   },
+   "8476874": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "14:34"
+   },
+   "8477446": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "12:53"
+   },
+   "8477451": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 1,
+    "toi": "16:23"
+   },
+   "8477504": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "22:41"
+   },
+   "8478398": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 1,
+    "shots": 4,
+    "toi": "22:12"
+   },
+   "8478493": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 4,
+    "toi": "20:22"
+   },
+   "8478864": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 1,
+    "shots": 1,
+    "toi": "20:43"
+   },
+   "8479393": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 2,
+    "toi": "08:41"
+   },
+   "8479973": {
+    "decision": "W",
+    "goalsAgainst": 2,
+    "kind": "goalie",
+    "savePctg": 0.9375,
+    "saves": 30,
+    "shotsAgainst": 32,
+    "toi": "59:48"
+   },
+   "8479983": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 0,
+    "toi": "18:10"
+   },
+   "8480049": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 1,
+    "shots": 2,
+    "toi": "21:24"
+   },
+   "8480113": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "15:31"
+   },
+   "8480145": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 1,
+    "toi": "23:19"
+   },
+   "8480289": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 1,
+    "shots": 1,
+    "toi": "16:32"
+   },
+   "8480800": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 6,
+    "toi": "30:16"
+   },
+   "8481477": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "10:23"
+   },
+   "8481553": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "14:49"
+   },
+   "8481557": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 1,
+    "shots": 5,
+    "toi": "20:45"
+   },
+   "8481567": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 0,
+    "toi": "11:28"
+   },
+   "8482110": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 2,
+    "toi": "15:10"
+   },
+   "8482122": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "27:41"
+   },
+   "8482149": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 5,
+    "toi": "15:03"
+   },
+   "8482459": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 1,
+    "toi": "07:19"
+   },
+   "8482661": {
+    "decision": "L",
+    "goalsAgainst": 3,
+    "kind": "goalie",
+    "savePctg": 0.896552,
+    "saves": 26,
+    "shotsAgainst": 29,
+    "toi": "57:42"
+   },
+   "8482765": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "11:37"
+   },
+   "8483510": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 3,
+    "toi": "20:09"
+   },
+   "8483525": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "15:01"
+   },
+   "8485702": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "15:31"
+   },
+   "8486025": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "17:42"
+   }
+  },
+  "2026020609": {
+   "8474150": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 3,
+    "toi": "19:45"
+   },
+   "8474568": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 0,
+    "toi": "14:18"
+   },
+   "8475848": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "10:55"
+   },
+   "8476456": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "15:58"
+   },
+   "8476458": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 3,
+    "toi": "14:22"
+   },
+   "8476467": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "18:21"
+   },
+   "8477810": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "20:46"
+   },
+   "8478136": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "20:45"
+   },
+   "8478444": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 3,
+    "toi": "22:07"
+   },
+   "8479425": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "27:41"
+   },
+   "8480028": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 0,
+    "toi": "13:13"
+   },
+   "8480727": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "24:21"
+   },
+   "8480797": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 0,
+    "toi": "15:40"
+   },
+   "8481024": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "14:42"
+   },
+   "8481028": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "14:20"
+   },
+   "8481032": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "11:44"
+   },
+   "8481068": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 4,
+    "toi": "18:14"
+   },
+   "8481163": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "10:33"
+   },
+   "8481167": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "10:15"
+   },
+   "8481692": {
+    "decision": "W",
+    "goalsAgainst": 1,
+    "kind": "goalie",
+    "savePctg": 0.958333,
+    "saves": 23,
+    "shotsAgainst": 24,
+    "toi": "59:50"
+   },
+   "8482055": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 3,
+    "toi": "19:06"
+   },
+   "8482079": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 0,
+    "toi": "22:12"
+   },
+   "8482165": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "14:54"
+   },
+   "8482447": {
+    "decision": "L",
+    "goalsAgainst": 2,
+    "kind": "goalie",
+    "savePctg": 0.923077,
+    "saves": 24,
+    "shotsAgainst": 26,
+    "toi": "57:26"
+   },
+   "8482679": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 1,
+    "shots": 3,
+    "toi": "16:25"
+   },
+   "8483395": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "08:18"
+   },
+   "8483467": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "15:59"
+   },
+   "8483476": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 3,
+    "toi": "14:39"
+   },
+   "8483495": {
+    "assists": 1,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 2,
+    "shots": 2,
+    "toi": "22:05"
+   },
+   "8483499": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 4,
+    "toi": "21:56"
+   },
+   "8483609": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "12:41"
+   },
+   "8483678": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "19:48"
+   },
+   "8484154": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "12:14"
+   },
+   "8484234": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 1,
+    "toi": "13:56"
+   },
+   "8484240": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "17:48"
+   },
+   "8484406": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "15:32"
+   },
+   "8484860": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 0,
+    "toi": "16:16"
+   },
+   "8484901": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "11:32"
+   }
+  },
+  "2026020610": {
+   "8474563": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 0,
+    "toi": "22:16"
+   },
+   "8475208": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "17:00"
+   },
+   "8475287": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 3,
+    "toi": "16:54"
+   },
+   "8475314": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "15:42"
+   },
+   "8475692": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 2,
+    "toi": "17:51"
+   },
+   "8476341": {
+    "decision": "W",
+    "goalsAgainst": 0,
+    "kind": "goalie",
+    "savePctg": 1.0,
+    "saves": 31,
+    "shotsAgainst": 31,
+    "toi": "60:00"
+   },
+   "8476389": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "16:36"
+   },
+   "8476441": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 0,
+    "shots": 2,
+    "toi": "16:04"
+   },
+   "8476469": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "15:27"
+   },
+   "8476872": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "09:39"
+   },
+   "8476979": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 0,
+    "toi": "20:02"
+   },
+   "8477220": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "19:08"
+   },
+   "8477346": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 3,
+    "toi": "18:05"
+   },
+   "8477942": {
+    "assists": 0,
+    "goals": 2,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 2,
+    "shots": 5,
+    "toi": "16:41"
+   },
+   "8477951": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -3,
+    "points": 0,
+    "shots": 0,
+    "toi": "16:53"
+   },
+   "8477960": {
+    "assists": 0,
+    "goals": 2,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 2,
+    "shots": 5,
+    "toi": "18:02"
+   },
+   "8478474": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "13:22"
+   },
+   "8478507": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 0,
+    "toi": "19:57"
+   },
+   "8478550": {
+    "assists": 2,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 2,
+    "shots": 0,
+    "toi": "18:24"
+   },
+   "8478831": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 4,
+    "toi": "13:34"
+   },
+   "8478872": {
+    "decision": "L",
+    "goalsAgainst": 3,
+    "kind": "goalie",
+    "savePctg": 0.892857,
+    "saves": 25,
+    "shotsAgainst": 28,
+    "toi": "58:16"
+   },
+   "8479343": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -3,
+    "points": 0,
+    "shots": 1,
+    "toi": "17:07"
+   },
+   "8479369": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "19:38"
+   },
+   "8479410": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "23:08"
+   },
+   "8479675": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "15:48"
+   },
+   "8479977": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "14:15"
+   },
+   "8479998": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "21:03"
+   },
+   "8480849": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "11:11"
+   },
+   "8480855": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 3,
+    "toi": "10:07"
+   },
+   "8481532": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "06:25"
+   },
+   "8481732": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "07:47"
+   },
+   "8482124": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 1,
+    "shots": 2,
+    "toi": "19:49"
+   },
+   "8482155": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 5,
+    "toi": "17:17"
+   },
+   "8482699": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 4,
+    "toi": "17:44"
+   },
+   "8482730": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 1,
+    "toi": "19:31"
+   },
+   "8483431": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "17:39"
+   },
+   "8484386": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 3,
+    "toi": "18:23"
+   },
+   "8485594": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "12:56"
+   }
+  },
+  "2026020611": {
+   "8475188": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 2,
+    "toi": "22:04"
+   },
+   "8475200": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "15:20"
+   },
+   "8475343": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "08:11"
+   },
+   "8475726": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 3,
+    "toi": "14:40"
+   },
+   "8475913": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "18:57"
+   },
+   "8476448": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 3,
+    "toi": "20:53"
+   },
+   "8476624": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "07:49"
+   },
+   "8476881": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "16:05"
+   },
+   "8476885": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "24:53"
+   },
+   "8477447": {
+    "assists": 1,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 2,
+    "shots": 3,
+    "toi": "22:42"
+   },
+   "8477498": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 1,
+    "toi": "17:47"
+   },
+   "8477505": {
+    "assists": 2,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 2,
+    "points": 2,
+    "shots": 0,
+    "toi": "23:37"
+   },
+   "8477964": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 3,
+    "toi": "14:15"
+   },
+   "8477968": {
+    "decision": "W",
+    "goalsAgainst": 3,
+    "kind": "goalie",
+    "savePctg": 0.888889,
+    "saves": 24,
+    "shotsAgainst": 27,
+    "toi": "65:00"
+   },
+   "8478396": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "20:11"
+   },
+   "8478403": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 1,
+    "shots": 4,
+    "toi": "21:37"
+   },
+   "8478450": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "19:49"
+   },
+   "8478468": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "20:28"
+   },
+   "8478483": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 4,
+    "toi": "24:51"
+   },
+   "8478499": {
+    "decision": "O",
+    "goalsAgainst": 3,
+    "kind": "goalie",
+    "savePctg": 0.869565,
+    "saves": 20,
+    "shotsAgainst": 23,
+    "toi": "64:59"
+   },
+   "8478874": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 1,
+    "toi": "13:24"
+   },
+   "8478975": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "16:03"
+   },
+   "8479639": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 1,
+    "toi": "17:28"
+   },
+   "8480007": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 2,
+    "toi": "07:32"
+   },
+   "8480748": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 2,
+    "toi": "18:54"
+   },
+   "8480848": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "06:59"
+   },
+   "8480891": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -2,
+    "points": 0,
+    "shots": 0,
+    "toi": "15:33"
+   },
+   "8481534": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 0,
+    "shots": 0,
+    "toi": "13:57"
+   },
+   "8482859": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "08:03"
+   },
+   "8483553": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 0,
+    "shots": 0,
+    "toi": "06:10"
+   },
+   "8483890": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 0,
+    "toi": "13:03"
+   },
+   "8484152": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 1,
+    "toi": "22:00"
+   },
+   "8484227": {
+    "assists": 0,
+    "goals": 1,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 2,
+    "toi": "22:27"
+   },
+   "8484801": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": -1,
+    "points": 1,
+    "shots": 4,
+    "toi": "24:59"
+   },
+   "8484803": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 1,
+    "points": 1,
+    "shots": 3,
+    "toi": "20:48"
+   },
+   "8484806": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "22:51"
+   },
+   "8484911": {
+    "assists": 0,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 0,
+    "shots": 0,
+    "toi": "14:43"
+   },
+   "8486103": {
+    "assists": 1,
+    "goals": 0,
+    "kind": "skater",
+    "plusMinus": 0,
+    "points": 1,
+    "shots": 6,
+    "toi": "22:58"
+   }
+  }
+ },
  "games": [
   {
    "away": {
@@ -13,9 +3807,13 @@
     "short": "Panthers"
    },
    "id": "2026020601",
-   "score": null,
+   "score": {
+    "away": 1,
+    "home": 4,
+    "period": "REG"
+   },
    "start": "2026-12-26T23:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "type": 2
   },
   {
@@ -30,9 +3828,13 @@
     "short": "Bruins"
    },
    "id": "2026020602",
-   "score": null,
+   "score": {
+    "away": 2,
+    "home": 5,
+    "period": "REG"
+   },
    "start": "2026-12-27T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "type": 2
   },
   {
@@ -47,9 +3849,13 @@
     "short": "Sabres"
    },
    "id": "2026020603",
-   "score": null,
+   "score": {
+    "away": 1,
+    "home": 5,
+    "period": "REG"
+   },
    "start": "2026-12-27T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "type": 2
   },
   {
@@ -64,9 +3870,13 @@
     "short": "Canadiens"
    },
    "id": "2026020604",
-   "score": null,
+   "score": {
+    "away": 2,
+    "home": 3,
+    "period": "OT"
+   },
    "start": "2026-12-27T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "type": 2
   },
   {
@@ -81,9 +3891,13 @@
     "short": "Hurricanes"
    },
    "id": "2026020606",
-   "score": null,
+   "score": {
+    "away": 2,
+    "home": 8,
+    "period": "REG"
+   },
    "start": "2026-12-27T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "type": 2
   },
   {
@@ -98,9 +3912,13 @@
     "short": "Predators"
    },
    "id": "2026020607",
-   "score": null,
+   "score": {
+    "away": 1,
+    "home": 3,
+    "period": "REG"
+   },
    "start": "2026-12-27T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "type": 2
   },
   {
@@ -115,9 +3933,13 @@
     "short": "Wild"
    },
    "id": "2026020608",
-   "score": null,
+   "score": {
+    "away": 3,
+    "home": 2,
+    "period": "REG"
+   },
    "start": "2026-12-27T00:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "type": 2
   },
   {
@@ -132,9 +3954,13 @@
     "short": "Capitals"
    },
    "id": "2026020605",
-   "score": null,
+   "score": {
+    "away": 4,
+    "home": 6,
+    "period": "REG"
+   },
    "start": "2026-12-27T01:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "type": 2
   },
   {
@@ -149,9 +3975,13 @@
     "short": "Flames"
    },
    "id": "2026020609",
-   "score": null,
+   "score": {
+    "away": 1,
+    "home": 2,
+    "period": "REG"
+   },
    "start": "2026-12-27T03:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "type": 2
   },
   {
@@ -166,9 +3996,13 @@
     "short": "Kings"
    },
    "id": "2026020610",
-   "score": null,
+   "score": {
+    "away": 0,
+    "home": 4,
+    "period": "REG"
+   },
    "start": "2026-12-27T03:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "type": 2
   },
   {
@@ -183,9 +4017,13 @@
     "short": "Sharks"
    },
    "id": "2026020611",
-   "score": null,
+   "score": {
+    "away": 3,
+    "home": 4,
+    "period": "SO"
+   },
    "start": "2026-12-27T03:00:00Z",
-   "state": "FUT",
+   "state": "OFF",
    "type": 2
   },
   {
@@ -918,6 +4756,244 @@
    "start": "2027-01-01T23:00:00Z",
    "state": "FUT",
    "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "MTL",
+    "name": "Montréal Canadiens",
+    "short": "Canadiens"
+   },
+   "home": {
+    "abbrev": "FLA",
+    "name": "Florida Panthers",
+    "short": "Panthers"
+   },
+   "id": "2026020656",
+   "score": null,
+   "start": "2027-01-02T18:00:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "EDM",
+    "name": "Edmonton Oilers",
+    "short": "Oilers"
+   },
+   "home": {
+    "abbrev": "DET",
+    "name": "Detroit Red Wings",
+    "short": "Red Wings"
+   },
+   "id": "2026020655",
+   "score": null,
+   "start": "2027-01-02T20:30:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "BUF",
+    "name": "Buffalo Sabres",
+    "short": "Sabres"
+   },
+   "home": {
+    "abbrev": "TBL",
+    "name": "Tampa Bay Lightning",
+    "short": "Lightning"
+   },
+   "id": "2026020657",
+   "score": null,
+   "start": "2027-01-03T00:00:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "OTT",
+    "name": "Ottawa Senators",
+    "short": "Senators"
+   },
+   "home": {
+    "abbrev": "WSH",
+    "name": "Washington Capitals",
+    "short": "Capitals"
+   },
+   "id": "2026020658",
+   "score": null,
+   "start": "2027-01-03T00:00:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "NSH",
+    "name": "Nashville Predators",
+    "short": "Predators"
+   },
+   "home": {
+    "abbrev": "CAR",
+    "name": "Carolina Hurricanes",
+    "short": "Hurricanes"
+   },
+   "id": "2026020659",
+   "score": null,
+   "start": "2027-01-03T00:00:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "BOS",
+    "name": "Boston Bruins",
+    "short": "Bruins"
+   },
+   "home": {
+    "abbrev": "CBJ",
+    "name": "Columbus Blue Jackets",
+    "short": "Blue Jackets"
+   },
+   "id": "2026020660",
+   "score": null,
+   "start": "2027-01-03T00:00:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "STL",
+    "name": "St. Louis Blues",
+    "short": "Blues"
+   },
+   "home": {
+    "abbrev": "MIN",
+    "name": "Minnesota Wild",
+    "short": "Wild"
+   },
+   "id": "2026020661",
+   "score": null,
+   "start": "2027-01-03T00:00:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "CGY",
+    "name": "Calgary Flames",
+    "short": "Flames"
+   },
+   "home": {
+    "abbrev": "WPG",
+    "name": "Winnipeg Jets",
+    "short": "Jets"
+   },
+   "id": "2026020662",
+   "score": null,
+   "start": "2027-01-03T00:00:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "TOR",
+    "name": "Toronto Maple Leafs",
+    "short": "Maple Leafs"
+   },
+   "home": {
+    "abbrev": "SJS",
+    "name": "San Jose Sharks",
+    "short": "Sharks"
+   },
+   "id": "2026020663",
+   "score": null,
+   "start": "2027-01-03T00:00:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "CHI",
+    "name": "Chicago Blackhawks",
+    "short": "Blackhawks"
+   },
+   "home": {
+    "abbrev": "DAL",
+    "name": "Dallas Stars",
+    "short": "Stars"
+   },
+   "id": "2026020664",
+   "score": null,
+   "start": "2027-01-03T01:00:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "NJD",
+    "name": "New Jersey Devils",
+    "short": "Devils"
+   },
+   "home": {
+    "abbrev": "LAK",
+    "name": "Los Angeles Kings",
+    "short": "Kings"
+   },
+   "id": "2026020665",
+   "score": null,
+   "start": "2027-01-03T02:00:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "VAN",
+    "name": "Vancouver Canucks",
+    "short": "Canucks"
+   },
+   "home": {
+    "abbrev": "UTA",
+    "name": "Utah Mammoth",
+    "short": "Mammoth"
+   },
+   "id": "2026020666",
+   "score": null,
+   "start": "2027-01-03T03:00:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "COL",
+    "name": "Colorado Avalanche",
+    "short": "Avalanche"
+   },
+   "home": {
+    "abbrev": "VGK",
+    "name": "Vegas Golden Knights",
+    "short": "Golden Knights"
+   },
+   "id": "2026020667",
+   "score": null,
+   "start": "2027-01-03T03:00:00Z",
+   "state": "FUT",
+   "type": 2
+  },
+  {
+   "away": {
+    "abbrev": "NYI",
+    "name": "New York Islanders",
+    "short": "Islanders"
+   },
+   "home": {
+    "abbrev": "SEA",
+    "name": "Seattle Kraken",
+    "short": "Kraken"
+   },
+   "id": "2026020668",
+   "score": null,
+   "start": "2027-01-03T03:00:00Z",
+   "state": "FUT",
+   "type": 2
   }
  ],
  "rosters": {
@@ -1217,6 +5293,12 @@
     "country": "USA",
     "id": 8476374,
     "name": "Sean Kuraly"
+   },
+   {
+    "born": "2001-06-25",
+    "country": "CZE",
+    "id": 8485538,
+    "name": "Simon Zajicek"
    },
    {
     "born": "1997-05-29",
@@ -3201,6 +7283,12 @@
     "country": "RUS",
     "id": 8481721,
     "name": "Arseny Gritsyuk"
+   },
+   {
+    "born": "2002-05-10",
+    "country": "USA",
+    "id": 8484834,
+    "name": "Ben Steeves"
    },
    {
     "born": "1990-11-13",
