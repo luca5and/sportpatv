@@ -2,11 +2,11 @@
  "lastmod": {
   "": {
    "date": "2026-12-27",
-   "hash": "20421876d5ac5c21e745103c978fc972b541d6d0"
+   "hash": "433cef0f887e9972e6d25fc8644a7d1077c9b357"
   },
   "helgen/": {
    "date": "2026-12-27",
-   "hash": "319af60c3e6017883744db8de61bfbd8692e340d"
+   "hash": "1c43eac20595d39b51eedb556604a432c45ccb37"
   },
   "lag/1-fc-koln/": {
    "date": "2026-11-21",
@@ -194,7 +194,7 @@
   },
   "lag/chicago-blackhawks/": {
    "date": "2026-12-27",
-   "hash": "3aff7239693b8b2c439d193a5e108da6c9ed0f6c"
+   "hash": "f4c09d04f4a731c3523128aadc4c2d9d20c1e102"
   },
   "lag/club-brugge/": {
    "date": "2026-11-26",
@@ -230,7 +230,7 @@
   },
   "lag/dallas-stars/": {
    "date": "2026-12-27",
-   "hash": "ffa300655ec99a71c15d8e7a2eb9e71ed5b6c24c"
+   "hash": "e0e80097a6e5e9364323e5f9f126d4cad55614d2"
   },
   "lag/den-haag/": {
    "date": "2026-12-13",
@@ -470,7 +470,7 @@
   },
   "lag/montreal-canadiens/": {
    "date": "2026-12-27",
-   "hash": "b4fce03e4dc5c33ca6cbea9bc2f00f14fa6dc8e1"
+   "hash": "2ff910c1607fb0856c98f68db6fd2aa62fcbdefb"
   },
   "lag/monza/": {
    "date": "2026-12-27",
@@ -541,8 +541,8 @@
    "hash": "8760036aa905015706da30e33a6323d2e7b7f2c6"
   },
   "lag/philadelphia-flyers/": {
-   "date": "2026-12-26",
-   "hash": "dc804bf82d8c9c8bafc2a8dac44bcee994624999"
+   "date": "2026-12-27",
+   "hash": "f9d4aa6084fa522ff511f7d8a40e4ad3567aaae1"
   },
   "lag/pittsburgh-penguins/": {
    "date": "2026-12-27",
@@ -846,7 +846,7 @@
   },
   "liga/nhl/": {
    "date": "2026-12-27",
-   "hash": "4eee4d016cac759721222702e95c487ba9cd6683"
+   "hash": "e017e9c6dc6f4baf37e42e35fb49014879fed1bf"
   },
   "liga/premier-league/": {
    "date": "2026-12-27",
@@ -1253,8 +1253,8 @@
    "hash": "3c68774fce6b594e54efe7be3e8521b8cc8f8d52"
   },
   "match/chicago-blackhawks-philadelphia-flyers-27-dec/": {
-   "date": "2026-12-21",
-   "hash": "e15c88e7531b213597485c5ecc48b5fadffc515b"
+   "date": "2026-12-27",
+   "hash": "b9468d5ffddb0992038fbf46c9756cd36217012c"
   },
   "match/chicago-blackhawks-utah-mammoth-12-dec/": {
    "date": "2026-12-13",
@@ -1877,8 +1877,8 @@
    "hash": "f54c6ed1c6ec60064e169710fefc4912b6ca9386"
   },
   "match/montreal-canadiens-dallas-stars-27-dec/": {
-   "date": "2026-12-26",
-   "hash": "7131b3b1305a60598529b1cf692d71eb6d2c6638"
+   "date": "2026-12-27",
+   "hash": "5b2aae45585809276128537258f1ba89612af98f"
   },
   "match/montreal-canadiens-edmonton-oilers-14-dec/": {
    "date": "2026-12-15",
@@ -2862,7 +2862,7 @@
   },
   "spelare/anton-frondell/": {
    "date": "2026-12-27",
-   "hash": "c312e24b757e73e8b6efd04b943191702f00a3de"
+   "hash": "ea2d58cb03b2b549dd211fea9caf614e471a56cd"
   },
   "spelare/anton-johansson/": {
    "date": "2026-12-27",
@@ -3214,7 +3214,7 @@
   },
   "spelare/nils-lundkvist/": {
    "date": "2026-12-27",
-   "hash": "6014461daa97cacf1cbebbf7af6899fe9af5c191"
+   "hash": "344e15e97107f1a9bf734e3b85ab9c0013c60082"
   },
   "spelare/nils-zatterstrom/": {
    "date": "2026-11-21",
@@ -3238,11 +3238,11 @@
   },
   "spelare/oliver-kapanen/": {
    "date": "2026-12-27",
-   "hash": "3fccdd343bff0d7ae640bbeae6dc1d6339d4747e"
+   "hash": "72c475e7304424041d0982efbfa00a29fb92c326"
   },
   "spelare/oskar-back/": {
    "date": "2026-12-27",
-   "hash": "33fafe6a6c044597b687e28d4f3cd24acb4ff958"
+   "hash": "1b7e918cd2b9e895a3ecb3dc8d393d9755a4d8fc"
   },
   "spelare/otto-stenberg/": {
    "date": "2026-12-27",
@@ -9747,11 +9747,10 @@
    "title": "Chicago Blackhawks – Philadelphia Flyers",
    "tv": {
     "channel": null,
-    "label": "Viaplay eller Disney+",
-    "note": "Kolla närmare matchen",
-    "service": null,
-    "source": null,
-    "status": "unknown"
+    "note": null,
+    "service": "Disney+",
+    "source": "https://www.disneyplus.com/sv-se",
+    "status": "confirmed"
    }
   },
   "chicago-blackhawks-utah-mammoth-12-dec": {
@@ -20687,10 +20686,10 @@
    "title": "Montréal Canadiens – Dallas Stars",
    "tv": {
     "channel": null,
-    "note": "Troligt – en källa, ej dubbelkontrollerat",
+    "note": null,
     "service": "Disney+",
-    "source": "https://www.tvmatchen.nu/ishockey/nhl",
-    "status": "likely"
+    "source": "https://www.disneyplus.com/sv-se",
+    "status": "confirmed"
    }
   },
   "montreal-canadiens-edmonton-oilers-14-dec": {
