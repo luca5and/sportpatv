@@ -6604,7 +6604,7 @@
    "id": "2026020619",
    "score": null,
    "start": "2026-12-28T19:00:00Z",
-   "state": "FUT",
+   "state": "OVER",
    "type": 2
   },
   {
@@ -7595,6 +7595,12 @@
     "name": "Judd Caulfield"
    },
    {
+    "born": "1993-03-23",
+    "country": "CAN",
+    "id": 8476316,
+    "name": "Laurent Brossoit"
+   },
+   {
     "born": "2004-12-26",
     "country": "SWE",
     "id": 8484153,
@@ -7823,12 +7829,6 @@
     "country": "USA",
     "id": 8476374,
     "name": "Sean Kuraly"
-   },
-   {
-    "born": "2001-06-25",
-    "country": "CZE",
-    "id": 8485538,
-    "name": "Simon Zajicek"
    },
    {
     "born": "1997-05-29",
@@ -9479,6 +9479,12 @@
     "name": "Kevin Fiala"
    },
    {
+    "born": "2002-09-19",
+    "country": "RUS",
+    "id": 8482922,
+    "name": "Kirill Kirsanov"
+   },
+   {
     "born": "1987-09-01",
     "country": "NOR",
     "id": 8475692,
@@ -9635,6 +9641,12 @@
     "country": "USA",
     "id": 8480800,
     "name": "Quinn Hughes"
+   },
+   {
+    "born": "2004-03-30",
+    "country": "CAN",
+    "id": 8483478,
+    "name": "Rieger Lorenz"
    },
    {
     "born": "1994-09-20",
@@ -10149,12 +10161,6 @@
     "name": "Jean-Gabriel Pageau"
    },
    {
-    "born": "2003-03-13",
-    "country": "CAN",
-    "id": 8486136,
-    "name": "Joshua Kotai"
-   },
-   {
     "born": "1999-04-29",
     "country": "USA",
     "id": 8481237,
@@ -10263,12 +10269,6 @@
     "country": "USA",
     "id": 8479323,
     "name": "Adam Fox"
-   },
-   {
-    "born": "2004-09-07",
-    "country": "SVK",
-    "id": 8483669,
-    "name": "Adam Sykora"
    },
    {
     "born": "2007-12-02",
@@ -11109,12 +11109,6 @@
     "name": "Eric Comrie"
    },
    {
-    "born": "2005-11-30",
-    "country": "RUS",
-    "id": 8484994,
-    "name": "Igor Chernyshov"
-   },
-   {
     "born": "2007-09-30",
     "country": "SWE",
     "id": 8486103,
@@ -11167,6 +11161,12 @@
     "country": "CAN",
     "id": 8482700,
     "name": "Nolan Allan"
+   },
+   {
+    "born": "2000-01-03",
+    "country": "USA",
+    "id": 8480825,
+    "name": "Patrick Giles"
    },
    {
     "born": "2006-06-07",
@@ -11301,12 +11301,6 @@
     "country": "CHE",
     "id": 8482745,
     "name": "Mason McTavish"
-   },
-   {
-    "born": "1994-02-07",
-    "country": "GBR",
-    "id": 8477573,
-    "name": "Nathan Walker"
    },
    {
     "born": "2005-05-29",
@@ -11808,6 +11802,12 @@
    }
   ],
   "VAN": [
+   {
+    "born": "2000-01-02",
+    "country": "CAN",
+    "id": 8480851,
+    "name": "Akil Thomas"
+   },
    {
     "born": "2001-01-09",
     "country": "CAN",

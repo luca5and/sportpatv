@@ -1,72 +1,6 @@
 {
- "generated": "2026-12-28T14:50+00:00",
+ "generated": "2026-12-28T21:39+00:00",
  "events": [
-  {
-   "id": "567399",
-   "sport": "Fotboll",
-   "competition": "Primeira Liga",
-   "start": "2026-12-28T18:00:00Z",
-   "title": "Marítimo – Braga",
-   "swedes": [
-    {
-     "name": "Gustaf Lagerbielke",
-     "team": "Braga",
-     "url": "https://sv.wikipedia.org/wiki/Gustaf_Lagerbielke_(fotbollsspelare)",
-     "page": "spelare/gustaf-lagerbielke/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "TV4 Play",
-    "channel": null,
-    "source": "https://www.tv4play.se/kategorier/liga-portugal",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Marítimo",
-     "page": "lag/maritimo/"
-    },
-    {
-     "name": "Braga",
-     "page": "lag/braga/"
-    }
-   ],
-   "page": "match/maritimo-braga-28-dec/"
-  },
-  {
-   "id": "567398",
-   "sport": "Fotboll",
-   "competition": "Primeira Liga",
-   "start": "2026-12-28T18:45:00Z",
-   "title": "Gil Vicente – Arouca",
-   "swedes": [
-    {
-     "name": "André Picornell",
-     "team": "Gil Vicente",
-     "url": "https://sv.wikipedia.org/wiki/Andr%C3%A9_Picornell",
-     "page": "spelare/andre-picornell/"
-    }
-   ],
-   "tv": {
-    "status": "none",
-    "service": null,
-    "channel": null,
-    "source": null,
-    "note": "Inte bland omgångens 3 matcher på TV4 Play"
-   },
-   "teams": [
-    {
-     "name": "Gil Vicente",
-     "page": "lag/gil-vicente/"
-    },
-    {
-     "name": "Arouca",
-     "page": "lag/arouca/"
-    }
-   ],
-   "page": "match/gil-vicente-arouca-28-dec/"
-  },
   {
    "id": "nhl-2026020619",
    "sport": "Ishockey",
@@ -6629,6 +6563,60 @@
     }
    ],
    "page": "match/anaheim-ducks-colorado-avalanche-27-dec/"
+  },
+  {
+   "id": "567399",
+   "sport": "Fotboll",
+   "competition": "Primeira Liga",
+   "start": "2026-12-28T18:00:00Z",
+   "title": "Marítimo – Braga",
+   "score": "0–2",
+   "swedes": [
+    {
+     "name": "Gustaf Lagerbielke",
+     "team": "Braga",
+     "url": "https://sv.wikipedia.org/wiki/Gustaf_Lagerbielke_(fotbollsspelare)",
+     "page": "spelare/gustaf-lagerbielke/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Marítimo",
+     "page": "lag/maritimo/"
+    },
+    {
+     "name": "Braga",
+     "page": "lag/braga/"
+    }
+   ],
+   "page": "match/maritimo-braga-28-dec/"
+  },
+  {
+   "id": "567398",
+   "sport": "Fotboll",
+   "competition": "Primeira Liga",
+   "start": "2026-12-28T18:45:00Z",
+   "title": "Gil Vicente – Arouca",
+   "score": "1–1",
+   "swedes": [
+    {
+     "name": "Andre Picornell",
+     "team": "Gil Vicente",
+     "url": "https://sv.wikipedia.org/wiki/Andr%C3%A9_Picornell",
+     "page": "spelare/andre-picornell/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Gil Vicente",
+     "page": "lag/gil-vicente/"
+    },
+    {
+     "name": "Arouca",
+     "page": "lag/arouca/"
+    }
+   ],
+   "page": "match/gil-vicente-arouca-28-dec/"
   }
  ]
 }

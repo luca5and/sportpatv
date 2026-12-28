@@ -2,7 +2,7 @@
  "lastmod": {
   "": {
    "date": "2026-12-28",
-   "hash": "956759dd0222fadde70104344282234a5572c9b9"
+   "hash": "6a5e8fec94e0b67201519df24efed5f46d22a4f0"
   },
   "helgen/": {
    "date": "2026-12-28",
@@ -42,7 +42,7 @@
   },
   "lag/arouca/": {
    "date": "2026-12-28",
-   "hash": "cfdbd19f613f27e460ec0e72cc1ac4e0560fdbf8"
+   "hash": "275b021c65ed45877283c82ff48795a293e10b4d"
   },
   "lag/arsenal/": {
    "date": "2026-12-28",
@@ -118,7 +118,7 @@
   },
   "lag/braga/": {
    "date": "2026-12-28",
-   "hash": "c63e14d401fd6d7d37279e2ed06c03a18059cd71"
+   "hash": "3e52c90113ffbeb2442cf2181022bbda309019bd"
   },
   "lag/bragantino/": {
    "date": "2026-12-28",
@@ -330,7 +330,7 @@
   },
   "lag/gil-vicente/": {
    "date": "2026-12-28",
-   "hash": "7c84142af2170380f2bf7dfa39e8975de29445d2"
+   "hash": "9b6f7c8ba7a5ccf3a75e49a4178ad92bea3b6e7e"
   },
   "lag/go-ahead/": {
    "date": "2026-12-28",
@@ -442,7 +442,7 @@
   },
   "lag/maritimo/": {
    "date": "2026-12-28",
-   "hash": "ddeb9b2bd40279762cf689737119ff2cead3bce5"
+   "hash": "95253de240cb3008bf7554324e31274c7b2c46c1"
   },
   "lag/marseille/": {
    "date": "2026-12-28",
@@ -854,7 +854,7 @@
   },
   "liga/primeira-liga/": {
    "date": "2026-12-28",
-   "hash": "0372c65796760cf45f5eb0a53ff7806285675396"
+   "hash": "214c06005f62c8a870b4c5e0a60b110aa9f8c1eb"
   },
   "liga/serie-a/": {
    "date": "2026-12-28",
@@ -1590,7 +1590,7 @@
   },
   "match/gil-vicente-arouca-28-dec/": {
    "date": "2026-12-28",
-   "hash": "92c56cd1f4a11a4accedb330ab28c1a1f5157b14"
+   "hash": "a4cd70dcca5bf25340bf0836c116484f573b80b1"
   },
   "match/gil-vicente-estoril-praia-29-nov/": {
    "date": "2026-12-28",
@@ -1790,7 +1790,7 @@
   },
   "match/maritimo-braga-28-dec/": {
    "date": "2026-12-28",
-   "hash": "eac25b6404a8a723ab5bb281b17fea2cebba5ff5"
+   "hash": "50f2e6910fbf09a68326930883ee662bcfdcd98f"
   },
   "match/marseille-nice-6-dec/": {
    "date": "2026-12-28",
@@ -2830,7 +2830,7 @@
   },
   "spelare/andre-picornell/": {
    "date": "2026-12-28",
-   "hash": "a172614345d8664da35c21760f2c8ac9b83bbe12"
+   "hash": "7757865886b08eff8fcd7acb19ab466d238c4259"
   },
   "spelare/andreas-englund/": {
    "date": "2026-12-28",
@@ -2998,7 +2998,7 @@
   },
   "spelare/gustaf-lagerbielke/": {
    "date": "2026-12-28",
-   "hash": "ffe6390b08f7941163cabd222704b141d0a304c8"
+   "hash": "403a7bc29a38e4e899f72a33d475426763965dc0"
   },
   "spelare/gustaf-nilsson/": {
    "date": "2026-12-28",
@@ -16603,11 +16603,12 @@
    "competition": "Primeira Liga",
    "id": "567398",
    "last_seen": "2026-12-28",
+   "score": "1–1",
    "sport": "Fotboll",
    "start": "2026-12-28T18:45:00Z",
    "swedes": [
     {
-     "name": "André Picornell",
+     "name": "Andre Picornell",
      "page": "spelare/andre-picornell/",
      "team": "Gil Vicente"
     }
@@ -19336,6 +19337,7 @@
    "competition": "Primeira Liga",
    "id": "567399",
    "last_seen": "2026-12-28",
+   "score": "0–2",
    "sport": "Fotboll",
    "start": "2026-12-28T18:00:00Z",
    "swedes": [
@@ -41077,9 +41079,9 @@
    "key": "https://sv.wikipedia.org/wiki/Andr%C3%A9_Picornell",
    "last": {
     "competition": "Primeira Liga",
-    "score": "0–1",
-    "start": "2026-12-19T18:00:00Z",
-    "title": "Alverca – Gil Vicente"
+    "score": "1–1",
+    "start": "2026-12-28T18:45:00Z",
+    "title": "Gil Vicente – Arouca"
    },
    "last_seen": "2026-12-28",
    "name": "André Picornell",
@@ -41860,9 +41862,9 @@
    "key": "https://sv.wikipedia.org/wiki/Gustaf_Lagerbielke_(fotbollsspelare)",
    "last": {
     "competition": "Primeira Liga",
-    "score": "3–2",
-    "start": "2026-12-22T18:45:00Z",
-    "title": "Braga – Acad. Viseu"
+    "score": "0–2",
+    "start": "2026-12-28T18:00:00Z",
+    "title": "Marítimo – Braga"
    },
    "last_seen": "2026-12-28",
    "name": "Gustaf Lagerbielke",
@@ -43841,9 +43843,9 @@
    "key": "Fotboll|Arouca",
    "last": {
     "competition": "Primeira Liga",
-    "score": "3–2",
-    "start": "2026-12-05T20:30:00Z",
-    "title": "Braga – Arouca"
+    "score": "1–1",
+    "start": "2026-12-28T18:45:00Z",
+    "title": "Gil Vicente – Arouca"
    },
    "last_seen": "2026-12-28",
    "name": "Arouca",
@@ -44102,9 +44104,9 @@
    "key": "Fotboll|Braga",
    "last": {
     "competition": "Primeira Liga",
-    "score": "3–2",
-    "start": "2026-12-22T18:45:00Z",
-    "title": "Braga – Acad. Viseu"
+    "score": "0–2",
+    "start": "2026-12-28T18:00:00Z",
+    "title": "Marítimo – Braga"
    },
    "last_seen": "2026-12-28",
    "name": "Braga",
@@ -44857,9 +44859,9 @@
    "key": "Fotboll|Gil Vicente",
    "last": {
     "competition": "Primeira Liga",
-    "score": "0–1",
-    "start": "2026-12-19T18:00:00Z",
-    "title": "Alverca – Gil Vicente"
+    "score": "1–1",
+    "start": "2026-12-28T18:45:00Z",
+    "title": "Gil Vicente – Arouca"
    },
    "last_seen": "2026-12-28",
    "name": "Gil Vicente",
@@ -45248,6 +45250,12 @@
     "Primeira Liga"
    ],
    "key": "Fotboll|Marítimo",
+   "last": {
+    "competition": "Primeira Liga",
+    "score": "0–2",
+    "start": "2026-12-28T18:00:00Z",
+    "title": "Marítimo – Braga"
+   },
    "last_seen": "2026-12-28",
    "name": "Marítimo",
    "sport": "Fotboll"
