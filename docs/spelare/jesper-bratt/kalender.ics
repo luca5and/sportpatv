@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020401@patv.se
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Stockholm:20261127T190000
-DTEND;TZID=Europe/Stockholm:20261127T220000
-SUMMARY:New Jersey Devils – Calgary Flames 5–3
-DESCRIPTION:NHL. Slutresultat 5–3. Svenskar: Jesper Boqvist\, Jesper Brat
- t\, Mikael Backlund. https://patv.se/match/new-jersey-devils-calgary-flame
- s-27-nov/
-URL:https://patv.se/match/new-jersey-devils-calgary-flames-27-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020418@patv.se
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
@@ -193,36 +182,35 @@ URL:https://patv.se/match/new-jersey-devils-boston-bruins-27-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020634@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261230T030000
 DTEND;TZID=Europe/Stockholm:20261230T060000
-SUMMARY:Utah Mammoth – New Jersey Devils (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Kevin Stenlund\, Jesper Boqvist\, Jesper Bratt. https://patv.se/match
- /utah-mammoth-new-jersey-devils-29-dec/
+SUMMARY:Utah Mammoth – New Jersey Devils (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Kevin Stenlund\, Jesper B
+ oqvist\, Jesper Bratt. https://patv.se/match/utah-mammoth-new-jersey-devil
+ s-29-dec/
 URL:https://patv.se/match/utah-mammoth-new-jersey-devils-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020652@patv.se
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270101T220000
 DTEND;TZID=Europe/Stockholm:20270102T010000
-SUMMARY:Anaheim Ducks – New Jersey Devils (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Anton Wahlberg\, Leo Carlsson\, Jesper Boqvist\, Jesper Bratt. https:
- //patv.se/match/anaheim-ducks-new-jersey-devils-1-jan/
+SUMMARY:Anaheim Ducks – New Jersey Devils (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Anton Wahlberg\, Leo Carl
+ sson\, Jesper Boqvist\, Jesper Bratt. https://patv.se/match/anaheim-ducks-
+ new-jersey-devils-1-jan/
 URL:https://patv.se/match/anaheim-ducks-new-jersey-devils-1-jan/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020665@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270103T030000
 DTEND;TZID=Europe/Stockholm:20270103T060000
-SUMMARY:Los Angeles Kings – New Jersey Devils (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adrian Kempe\, Andre Lee\, Anton Forsberg\, Erik Gustafsson\, Jesper 
- Boqvist\, Jesper Bratt. https://patv.se/match/los-angeles-kings-new-jersey
- -devils-2-jan/
+SUMMARY:Los Angeles Kings – New Jersey Devils (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Adrian Kempe\, Andre Lee\
+ , Anton Forsberg\, Erik Gustafsson\, Jesper Boqvist\, Jesper Bratt. https:
+ //patv.se/match/los-angeles-kings-new-jersey-devils-2-jan/
 URL:https://patv.se/match/los-angeles-kings-new-jersey-devils-2-jan/
 END:VEVENT
 END:VCALENDAR

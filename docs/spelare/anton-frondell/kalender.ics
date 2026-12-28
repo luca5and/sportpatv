@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020411@patv.se
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Stockholm:20261127T233000
-DTEND;TZID=Europe/Stockholm:20261128T023000
-SUMMARY:Chicago Blackhawks – New York Rangers 2–1
-DESCRIPTION:NHL. Slutresultat 2–1. Svenskar: Anton Frondell\, Marcus Pett
- ersson\, Mika Zibanejad. https://patv.se/match/chicago-blackhawks-new-york
- -rangers-27-nov/
-URL:https://patv.se/match/chicago-blackhawks-new-york-rangers-27-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020428@patv.se
 DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T200000
@@ -156,36 +145,35 @@ URL:https://patv.se/match/chicago-blackhawks-philadelphia-flyers-27-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020631@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261230T020000
 DTEND;TZID=Europe/Stockholm:20261230T050000
-SUMMARY:Chicago Blackhawks – Vegas Golden Knights (Viaplay eller Disney+?
- )
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Anton Frondell\, Rasmus Andersson\, Victor Olofsson\, William Karlsso
- n. https://patv.se/match/chicago-blackhawks-vegas-golden-knights-29-dec/
+SUMMARY:Chicago Blackhawks – Vegas Golden Knights (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Anton Frondell\, Rasmus A
+ ndersson\, Victor Olofsson\, William Karlsson. https://patv.se/match/chica
+ go-blackhawks-vegas-golden-knights-29-dec/
 URL:https://patv.se/match/chicago-blackhawks-vegas-golden-knights-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020651@patv.se
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270101T210000
 DTEND;TZID=Europe/Stockholm:20270102T000000
-SUMMARY:Chicago Blackhawks – Boston Bruins (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Anton Frondell\, Elias Lindholm\, Hampus Lindholm. https://patv.se/ma
- tch/chicago-blackhawks-boston-bruins-1-jan/
+SUMMARY:Chicago Blackhawks – Boston Bruins (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Anton Frondell\, Elias Li
+ ndholm\, Hampus Lindholm. https://patv.se/match/chicago-blackhawks-boston-
+ bruins-1-jan/
 URL:https://patv.se/match/chicago-blackhawks-boston-bruins-1-jan/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020664@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270103T020000
 DTEND;TZID=Europe/Stockholm:20270103T050000
-SUMMARY:Dallas Stars – Chicago Blackhawks (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Nils Lundkvist\, Oskar Bäck\, Anton Frondell. https://patv.se/match/
- dallas-stars-chicago-blackhawks-2-jan/
+SUMMARY:Dallas Stars – Chicago Blackhawks (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Nils Lundkvist\, Oskar B
+ äck\, Anton Frondell. https://patv.se/match/dallas-stars-chicago-blackhaw
+ ks-2-jan/
 URL:https://patv.se/match/dallas-stars-chicago-blackhawks-2-jan/
 END:VEVENT
 END:VCALENDAR

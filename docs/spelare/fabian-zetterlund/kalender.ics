@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020404@patv.se
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Stockholm:20261127T210000
-DTEND;TZID=Europe/Stockholm:20261128T000000
-SUMMARY:Tampa Bay Lightning – Ottawa Senators 2–6
-DESCRIPTION:NHL. Slutresultat 2–6. Svenskar: Dennis Hildeby\, Pontus Holm
- berg\, Victor Hedman\, Andre Burakovsky\, Fabian Zetterlund\, Linus Ullmar
- k\, Samuel Ersson\, William Eklund. https://patv.se/match/tampa-bay-lightn
- ing-ottawa-senators-27-nov/
-URL:https://patv.se/match/tampa-bay-lightning-ottawa-senators-27-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020421@patv.se
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
@@ -179,39 +167,38 @@ URL:https://patv.se/match/new-york-islanders-ottawa-senators-27-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020627@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261230T010000
 DTEND;TZID=Europe/Stockholm:20261230T040000
-SUMMARY:Ottawa Senators – Dallas Stars (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: André Burakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel Ersson
- \, William Eklund\, Nils Lundkvist\, Oskar Bäck. https://patv.se/match/ot
- tawa-senators-dallas-stars-29-dec/
+SUMMARY:Ottawa Senators – Dallas Stars (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: André Burakovsky\, Fabia
+ n Zetterlund\, Linus Ullmark\, Samuel Ersson\, William Eklund\, Nils Lundk
+ vist\, Oskar Bäck. https://patv.se/match/ottawa-senators-dallas-stars-29-
+ dec/
 URL:https://patv.se/match/ottawa-senators-dallas-stars-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020642@patv.se
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261231T200000
 DTEND;TZID=Europe/Stockholm:20261231T230000
-SUMMARY:Ottawa Senators – Pittsburgh Penguins (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: André Burakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel Ersson
- \, William Eklund\, David Gustafsson\, Elmer Söderblom\, Erik Karlsson\, 
- Rickard Rakell. https://patv.se/match/ottawa-senators-pittsburgh-penguins-
- 31-dec/
+SUMMARY:Ottawa Senators – Pittsburgh Penguins (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: André Burakovsky\, Fabia
+ n Zetterlund\, Linus Ullmark\, Samuel Ersson\, William Eklund\, David Gust
+ afsson\, Elmer Söderblom\, Erik Karlsson\, Rickard Rakell. https://patv.s
+ e/match/ottawa-senators-pittsburgh-penguins-31-dec/
 URL:https://patv.se/match/ottawa-senators-pittsburgh-penguins-31-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020658@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270103T010000
 DTEND;TZID=Europe/Stockholm:20270103T040000
-SUMMARY:Washington Capitals – Ottawa Senators (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Rasmus Sandin\, Timothy Liljegren\, André Burakovsky\, Fabian Zetter
- lund\, Linus Ullmark\, Samuel Ersson\, William Eklund. https://patv.se/mat
- ch/washington-capitals-ottawa-senators-2-jan/
+SUMMARY:Washington Capitals – Ottawa Senators (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Rasmus Sandin\, Timothy L
+ iljegren\, André Burakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel 
+ Ersson\, William Eklund. https://patv.se/match/washington-capitals-ottawa-
+ senators-2-jan/
 URL:https://patv.se/match/washington-capitals-ottawa-senators-2-jan/
 END:VEVENT
 END:VCALENDAR

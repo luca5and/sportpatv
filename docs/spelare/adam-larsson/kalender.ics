@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020414@patv.se
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Stockholm:20261128T020000
-DTEND;TZID=Europe/Stockholm:20261128T050000
-SUMMARY:Edmonton Oilers – Seattle Kraken 2–4
-DESCRIPTION:NHL. Slutresultat 2–4. Svenskar: Filip Hallander\, Mattias Ek
- holm\, Mattias Janmark\, Adam Larsson. https://patv.se/match/edmonton-oile
- rs-seattle-kraken-27-nov/
-URL:https://patv.se/match/edmonton-oilers-seattle-kraken-27-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020427@patv.se
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T040000
@@ -177,37 +166,35 @@ URL:https://patv.se/match/seattle-kraken-san-jose-sharks-22-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020635@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261230T034000
 DTEND;TZID=Europe/Stockholm:20261230T064000
-SUMMARY:Seattle Kraken – Philadelphia Flyers (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adam Larsson. https://patv.se/match/seattle-kraken-philadelphia-flyer
- s-29-dec/
+SUMMARY:Seattle Kraken – Philadelphia Flyers (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Adam Larsson. https://pat
+ v.se/match/seattle-kraken-philadelphia-flyers-29-dec/
 URL:https://patv.se/match/seattle-kraken-philadelphia-flyers-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020640@patv.se
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261231T033000
 DTEND;TZID=Europe/Stockholm:20261231T063000
-SUMMARY:Vancouver Canucks – Seattle Kraken (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Elias Pettersson #25\, Elias Pettersson #40\, Jonathan Lekkerimäki\,
-  Liam Öhgren\, Linus Karlsson\, Tom Willander\, Adam Larsson. https://pat
- v.se/match/vancouver-canucks-seattle-kraken-30-dec/
+SUMMARY:Vancouver Canucks – Seattle Kraken (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Elias Pettersson #25\, El
+ ias Pettersson #40\, Jonathan Lekkerimäki\, Liam Öhgren\, Linus Karlsson
+ \, Tom Willander\, Adam Larsson. https://patv.se/match/vancouver-canucks-s
+ eattle-kraken-30-dec/
 URL:https://patv.se/match/vancouver-canucks-seattle-kraken-30-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020668@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270103T040000
 DTEND;TZID=Europe/Stockholm:20270103T070000
-SUMMARY:Seattle Kraken – New York Islanders (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adam Larsson\, Emil Heineman\, Pierre Engvall\, Simon Holmström\, Vi
- ctor Eklund. https://patv.se/match/seattle-kraken-new-york-islanders-2-jan
- /
+SUMMARY:Seattle Kraken – New York Islanders (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Adam Larsson\, Emil Heine
+ man\, Pierre Engvall\, Simon Holmström\, Victor Eklund. https://patv.se/m
+ atch/seattle-kraken-new-york-islanders-2-jan/
 URL:https://patv.se/match/seattle-kraken-new-york-islanders-2-jan/
 END:VEVENT
 END:VCALENDAR

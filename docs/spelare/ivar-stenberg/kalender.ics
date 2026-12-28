@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020410@patv.se
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Stockholm:20261127T220000
-DTEND;TZID=Europe/Stockholm:20261128T010000
-SUMMARY:San Jose Sharks – Vegas Golden Knights 4–1
-DESCRIPTION:NHL. Slutresultat 4–1. Svenskar: Alexander Wennberg\, Ivar St
- enberg\, Rasmus Andersson\, Victor Olofsson\, William Karlsson. https://pa
- tv.se/match/san-jose-sharks-vegas-golden-knights-27-nov/
-URL:https://patv.se/match/san-jose-sharks-vegas-golden-knights-27-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020425@patv.se
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T030000
@@ -193,35 +182,35 @@ URL:https://patv.se/match/winnipeg-jets-san-jose-sharks-28-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020632@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261230T020000
 DTEND;TZID=Europe/Stockholm:20261230T050000
-SUMMARY:Calgary Flames – San Jose Sharks (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Andreas Englund\, Mikael Backlund\, Alexander Wennberg\, Ivar Stenber
- g. https://patv.se/match/calgary-flames-san-jose-sharks-29-dec/
+SUMMARY:Calgary Flames – San Jose Sharks (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Andreas Englund\, Mikael 
+ Backlund\, Alexander Wennberg\, Ivar Stenberg. https://patv.se/match/calga
+ ry-flames-san-jose-sharks-29-dec/
 URL:https://patv.se/match/calgary-flames-san-jose-sharks-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020653@patv.se
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270101T220000
 DTEND;TZID=Europe/Stockholm:20270102T010000
-SUMMARY:San Jose Sharks – Philadelphia Flyers (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Alexander Wennberg\, Ivar Stenberg. https://patv.se/match/san-jose-sh
- arks-philadelphia-flyers-1-jan/
+SUMMARY:San Jose Sharks – Philadelphia Flyers (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Alexander Wennberg\, Ivar
+  Stenberg. https://patv.se/match/san-jose-sharks-philadelphia-flyers-1-jan
+ /
 URL:https://patv.se/match/san-jose-sharks-philadelphia-flyers-1-jan/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020663@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270103T010000
 DTEND;TZID=Europe/Stockholm:20270103T040000
-SUMMARY:San Jose Sharks – Toronto Maple Leafs (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Alexander Wennberg\, Ivar Stenberg\, Oliver Ekman Larsson\, William N
- ylander. https://patv.se/match/san-jose-sharks-toronto-maple-leafs-2-jan/
+SUMMARY:San Jose Sharks – Toronto Maple Leafs (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Alexander Wennberg\, Ivar
+  Stenberg\, Oliver Ekman Larsson\, William Nylander. https://patv.se/match
+ /san-jose-sharks-toronto-maple-leafs-2-jan/
 URL:https://patv.se/match/san-jose-sharks-toronto-maple-leafs-2-jan/
 END:VEVENT
 END:VCALENDAR

@@ -157,6 +157,8 @@ def round_counts(matches, rights, confirmations):
     where = {m["id"]: (m["competition"]["code"], m.get("matchday")) for m in matches}
     counts = {}
     for match_id, conf in confirmations.items():
+        if conf.get("single_source"):
+            continue  # en enda källa räcker inte för slutsatser om resten av omgången
         code, matchday = where.get(match_id, (conf.get("competition"), conf.get("matchday")))
         if not code or not matchday:
             continue

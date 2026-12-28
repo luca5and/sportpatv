@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:558515@patv.se
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Stockholm:20261127T204500
-DTEND;TZID=Europe/Stockholm:20261127T224500
-SUMMARY:Venezia FC – Bologna 0–0
-DESCRIPTION:Serie A. Slutresultat 0–0. Svenskar: Emil Holm\, Jesper Karls
- son. https://patv.se/match/venezia-fc-bologna-27-nov/
-URL:https://patv.se/match/venezia-fc-bologna-27-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:558488@patv.se
 DTSTAMP:20261220T000000Z
 DTSTART;TZID=Europe/Stockholm:20261220T150000

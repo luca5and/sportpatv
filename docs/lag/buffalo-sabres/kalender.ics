@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020413@patv.se
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Stockholm:20261128T020000
-DTEND;TZID=Europe/Stockholm:20261128T050000
-SUMMARY:Buffalo Sabres – Pittsburgh Penguins 3–6
-DESCRIPTION:NHL. Slutresultat 3–6. Svenskar: Noah Ostlund\, Rasmus Dahlin
- \, Elmer Soderblom\, Erik Karlsson\, Rickard Rakell. https://patv.se/match
- /buffalo-sabres-pittsburgh-penguins-27-nov/
-URL:https://patv.se/match/buffalo-sabres-pittsburgh-penguins-27-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020441@patv.se
 DTSTAMP:20261203T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T020000
@@ -183,13 +172,13 @@ URL:https://patv.se/match/buffalo-sabres-detroit-red-wings-28-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020638@patv.se
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261231T010000
 DTEND;TZID=Europe/Stockholm:20261231T040000
-SUMMARY:Florida Panthers – Buffalo Sabres (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Gustav Forsling\, Jacob Markström\, Noah Östlund\, Rasmus Dahlin. h
- ttps://patv.se/match/florida-panthers-buffalo-sabres-30-dec/
+SUMMARY:Florida Panthers – Buffalo Sabres (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Gustav Forsling\, Jacob M
+ arkström\, Noah Östlund\, Rasmus Dahlin. https://patv.se/match/florida-p
+ anthers-buffalo-sabres-30-dec/
 URL:https://patv.se/match/florida-panthers-buffalo-sabres-30-dec/
 END:VEVENT
 BEGIN:VEVENT

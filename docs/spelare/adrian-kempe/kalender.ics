@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020409@patv.se
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Stockholm:20261127T220000
-DTEND;TZID=Europe/Stockholm:20261128T010000
-SUMMARY:Anaheim Ducks – Los Angeles Kings 3–5
-DESCRIPTION:NHL. Slutresultat 3–5. Svenskar: Leo Carlsson\, Adrian Kempe\
- , Andre Lee\, Anton Forsberg\, Erik Gustafsson. https://patv.se/match/anah
- eim-ducks-los-angeles-kings-27-nov/
-URL:https://patv.se/match/anaheim-ducks-los-angeles-kings-27-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020426@patv.se
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T030000
@@ -198,26 +187,24 @@ URL:https://patv.se/match/vancouver-canucks-los-angeles-kings-28-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020641@patv.se
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261231T040000
 DTEND;TZID=Europe/Stockholm:20261231T070000
-SUMMARY:Los Angeles Kings – Toronto Maple Leafs (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adrian Kempe\, Andre Lee\, Anton Forsberg\, Erik Gustafsson\, Oliver 
- Ekman Larsson\, William Nylander. https://patv.se/match/los-angeles-kings-
- toronto-maple-leafs-30-dec/
+SUMMARY:Los Angeles Kings – Toronto Maple Leafs (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Adrian Kempe\, Andre Lee\
+ , Anton Forsberg\, Erik Gustafsson\, Oliver Ekman Larsson\, William Nyland
+ er. https://patv.se/match/los-angeles-kings-toronto-maple-leafs-30-dec/
 URL:https://patv.se/match/los-angeles-kings-toronto-maple-leafs-30-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020665@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270103T030000
 DTEND;TZID=Europe/Stockholm:20270103T060000
-SUMMARY:Los Angeles Kings – New Jersey Devils (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adrian Kempe\, Andre Lee\, Anton Forsberg\, Erik Gustafsson\, Jesper 
- Boqvist\, Jesper Bratt. https://patv.se/match/los-angeles-kings-new-jersey
- -devils-2-jan/
+SUMMARY:Los Angeles Kings – New Jersey Devils (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Adrian Kempe\, Andre Lee\
+ , Anton Forsberg\, Erik Gustafsson\, Jesper Boqvist\, Jesper Bratt. https:
+ //patv.se/match/los-angeles-kings-new-jersey-devils-2-jan/
 URL:https://patv.se/match/los-angeles-kings-new-jersey-devils-2-jan/
 END:VEVENT
 END:VCALENDAR

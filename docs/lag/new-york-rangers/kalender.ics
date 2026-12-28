@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020411@patv.se
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Stockholm:20261127T233000
-DTEND;TZID=Europe/Stockholm:20261128T023000
-SUMMARY:Chicago Blackhawks – New York Rangers 2–1
-DESCRIPTION:NHL. Slutresultat 2–1. Svenskar: Anton Frondell\, Marcus Pett
- ersson\, Mika Zibanejad. https://patv.se/match/chicago-blackhawks-new-york
- -rangers-27-nov/
-URL:https://patv.se/match/chicago-blackhawks-new-york-rangers-27-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020419@patv.se
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
@@ -192,25 +181,25 @@ URL:https://patv.se/match/st-louis-blues-new-york-rangers-27-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020629@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261230T010000
 DTEND;TZID=Europe/Stockholm:20261230T040000
-SUMMARY:New York Rangers – Detroit Red Wings (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Marcus Pettersson\, Mika Zibanejad\, Albert Johansson\, Anton Johanss
- on\, Lucas Raymond\, Simon Edvinsson\, Viktor Arvidsson\, William Wallinde
- r. https://patv.se/match/new-york-rangers-detroit-red-wings-29-dec/
+SUMMARY:New York Rangers – Detroit Red Wings (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Marcus Pettersson\, Mika 
+ Zibanejad\, Albert Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edv
+ insson\, Viktor Arvidsson\, William Wallinder. https://patv.se/match/new-y
+ ork-rangers-detroit-red-wings-29-dec/
 URL:https://patv.se/match/new-york-rangers-detroit-red-wings-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020649@patv.se
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270101T030000
 DTEND;TZID=Europe/Stockholm:20270101T060000
-SUMMARY:Dallas Stars – New York Rangers (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Nils Lundkvist\, Oskar Bäck\, Marcus Pettersson\, Mika Zibanejad. ht
- tps://patv.se/match/dallas-stars-new-york-rangers-31-dec/
+SUMMARY:Dallas Stars – New York Rangers (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Nils Lundkvist\, Oskar B
+ äck\, Marcus Pettersson\, Mika Zibanejad. https://patv.se/match/dallas-st
+ ars-new-york-rangers-31-dec/
 URL:https://patv.se/match/dallas-stars-new-york-rangers-31-dec/
 END:VEVENT
 END:VCALENDAR

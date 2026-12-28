@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020400@patv.se
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Stockholm:20261127T190000
-DTEND;TZID=Europe/Stockholm:20261127T220000
-SUMMARY:Boston Bruins – Toronto Maple Leafs 1–3
-DESCRIPTION:NHL. Slutresultat 1–3. Svenskar: Elias Lindholm\, Hampus Lind
- holm\, Oliver Ekman-Larsson\, William Nylander. https://patv.se/match/bost
- on-bruins-toronto-maple-leafs-27-nov/
-URL:https://patv.se/match/boston-bruins-toronto-maple-leafs-27-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020429@patv.se
 DTSTAMP:20261130T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T230000
@@ -191,36 +180,35 @@ URL:https://patv.se/match/new-jersey-devils-boston-bruins-27-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020639@patv.se
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261231T013000
 DTEND;TZID=Europe/Stockholm:20261231T043000
-SUMMARY:Boston Bruins – Edmonton Oilers (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Elias Lindholm\, Hampus Lindholm\, Filip Hållander\, Mattias Ekholm\
- , Mattias Janmark. https://patv.se/match/boston-bruins-edmonton-oilers-30-
- dec/
+SUMMARY:Boston Bruins – Edmonton Oilers (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Elias Lindholm\, Hampus L
+ indholm\, Filip Hållander\, Mattias Ekholm\, Mattias Janmark. https://pat
+ v.se/match/boston-bruins-edmonton-oilers-30-dec/
 URL:https://patv.se/match/boston-bruins-edmonton-oilers-30-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020651@patv.se
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270101T210000
 DTEND;TZID=Europe/Stockholm:20270102T000000
-SUMMARY:Chicago Blackhawks – Boston Bruins (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Anton Frondell\, Elias Lindholm\, Hampus Lindholm. https://patv.se/ma
- tch/chicago-blackhawks-boston-bruins-1-jan/
+SUMMARY:Chicago Blackhawks – Boston Bruins (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Anton Frondell\, Elias Li
+ ndholm\, Hampus Lindholm. https://patv.se/match/chicago-blackhawks-boston-
+ bruins-1-jan/
 URL:https://patv.se/match/chicago-blackhawks-boston-bruins-1-jan/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020660@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270103T010000
 DTEND;TZID=Europe/Stockholm:20270103T040000
-SUMMARY:Columbus Blue Jackets – Boston Bruins (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Isac Lundeström\, Elias Lindholm\, Hampus Lindholm. https://patv.se/
- match/columbus-blue-jackets-boston-bruins-2-jan/
+SUMMARY:Columbus Blue Jackets – Boston Bruins (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Isac Lundeström\, Elias 
+ Lindholm\, Hampus Lindholm. https://patv.se/match/columbus-blue-jackets-bo
+ ston-bruins-2-jan/
 URL:https://patv.se/match/columbus-blue-jackets-boston-bruins-2-jan/
 END:VEVENT
 END:VCALENDAR
