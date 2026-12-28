@@ -64,4 +64,14 @@ DESCRIPTION:Serie A. Slutresultat 4–1. Svenskar: Pontus Almqvist. https:/
  /patv.se/match/sassuolo-parma-19-dec/
 URL:https://patv.se/match/sassuolo-parma-19-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558472@patv.se
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Europe/Stockholm:20270103T180000
+DTEND;TZID=Europe/Stockholm:20270103T200000
+SUMMARY:Parma – Napoli (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Pontus Almqvist. htt
+ ps://patv.se/match/parma-napoli-3-jan/
+URL:https://patv.se/match/parma-napoli-3-jan/
+END:VEVENT
 END:VCALENDAR

@@ -159,13 +159,13 @@ URL:https://patv.se/match/anaheim-ducks-vegas-golden-knights-22-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020618@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261228T020000
 DTEND;TZID=Europe/Stockholm:20261228T050000
-SUMMARY:Anaheim Ducks – Colorado Avalanche (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Anton Wahlberg\, Leo Carl
- sson\, Gabriel Landeskog. https://patv.se/match/anaheim-ducks-colorado-ava
- lanche-27-dec/
+SUMMARY:Anaheim Ducks – Colorado Avalanche 4–3
+DESCRIPTION:NHL. Slutresultat 4–3. Svenskar: Anton Wahlberg\, Leo Carlsso
+ n\, Gabriel Landeskog. https://patv.se/match/anaheim-ducks-colorado-avalan
+ che-27-dec/
 URL:https://patv.se/match/anaheim-ducks-colorado-avalanche-27-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -189,5 +189,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Anton Wahlberg\, Leo Carl
  sson\, Jesper Boqvist\, Jesper Bratt. https://patv.se/match/anaheim-ducks-
  new-jersey-devils-1-jan/
 URL:https://patv.se/match/anaheim-ducks-new-jersey-devils-1-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020672@patv.se
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Europe/Stockholm:20270104T020000
+DTEND;TZID=Europe/Stockholm:20270104T050000
+SUMMARY:Anaheim Ducks – Philadelphia Flyers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Wahlberg\, Leo Carlsson. https://patv.se/match/anaheim-ducks-ph
+ iladelphia-flyers-3-jan/
+URL:https://patv.se/match/anaheim-ducks-philadelphia-flyers-3-jan/
 END:VEVENT
 END:VCALENDAR

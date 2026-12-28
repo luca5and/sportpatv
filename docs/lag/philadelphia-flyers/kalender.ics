@@ -147,12 +147,12 @@ URL:https://patv.se/match/philadelphia-flyers-columbus-blue-jackets-21-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020612@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261227T210000
 DTEND;TZID=Europe/Stockholm:20261228T000000
-SUMMARY:Chicago Blackhawks – Philadelphia Flyers (Disney+)
-DESCRIPTION:NHL. TV i Sverige: Disney+. Svenskar: Anton Frondell. https://p
- atv.se/match/chicago-blackhawks-philadelphia-flyers-27-dec/
+SUMMARY:Chicago Blackhawks – Philadelphia Flyers 3–1
+DESCRIPTION:NHL. Slutresultat 3–1. Svenskar: Anton Frondell. https://patv
+ .se/match/chicago-blackhawks-philadelphia-flyers-27-dec/
 URL:https://patv.se/match/chicago-blackhawks-philadelphia-flyers-27-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -175,5 +175,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Alexander Wennberg\, Ivar
   Stenberg. https://patv.se/match/san-jose-sharks-philadelphia-flyers-1-jan
  /
 URL:https://patv.se/match/san-jose-sharks-philadelphia-flyers-1-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020672@patv.se
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Europe/Stockholm:20270104T020000
+DTEND;TZID=Europe/Stockholm:20270104T050000
+SUMMARY:Anaheim Ducks – Philadelphia Flyers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Wahlberg\, Leo Carlsson. https://patv.se/match/anaheim-ducks-ph
+ iladelphia-flyers-3-jan/
+URL:https://patv.se/match/anaheim-ducks-philadelphia-flyers-3-jan/
 END:VEVENT
 END:VCALENDAR

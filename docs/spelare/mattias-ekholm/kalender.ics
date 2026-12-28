@@ -149,13 +149,13 @@ URL:https://patv.se/match/edmonton-oilers-anaheim-ducks-20-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020613@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261228T000000
 DTEND;TZID=Europe/Stockholm:20261228T030000
-SUMMARY:Columbus Blue Jackets – Edmonton Oilers (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Isac Lundeström\, Filip 
- Hållander\, Mattias Ekholm\, Mattias Janmark. https://patv.se/match/colum
- bus-blue-jackets-edmonton-oilers-27-dec/
+SUMMARY:Columbus Blue Jackets – Edmonton Oilers 3–4 efter förlängning
+DESCRIPTION:NHL. Slutresultat 3–4 efter förlängning. Svenskar: Isac Lun
+ deström\, Filip Hallander\, Mattias Ekholm\, Mattias Janmark. https://pat
+ v.se/match/columbus-blue-jackets-edmonton-oilers-27-dec/
 URL:https://patv.se/match/columbus-blue-jackets-edmonton-oilers-27-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -192,5 +192,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  \, Mattias Janmark. https://patv.se/match/detroit-red-wings-edmonton-oiler
  s-2-jan/
 URL:https://patv.se/match/detroit-red-wings-edmonton-oilers-2-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020669@patv.se
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Europe/Stockholm:20270103T210000
+DTEND;TZID=Europe/Stockholm:20270104T000000
+SUMMARY:Pittsburgh Penguins – Edmonton Oilers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: David Gustafsson\, Elmer Söderblom\, Erik Karlsson\, Rickard Rakell\
+ , Filip Hållander\, Mattias Ekholm\, Mattias Janmark. https://patv.se/mat
+ ch/pittsburgh-penguins-edmonton-oilers-3-jan/
+URL:https://patv.se/match/pittsburgh-penguins-edmonton-oilers-3-jan/
 END:VEVENT
 END:VCALENDAR

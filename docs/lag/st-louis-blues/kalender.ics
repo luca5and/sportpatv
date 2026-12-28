@@ -173,13 +173,13 @@ URL:https://patv.se/match/tampa-bay-lightning-st-louis-blues-22-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020614@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261227T230000
 DTEND;TZID=Europe/Stockholm:20261228T020000
-SUMMARY:St. Louis Blues – New York Rangers (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Jonatan Berggren\, Otto S
- tenberg\, Philip Broberg\, Marcus Pettersson\, Mika Zibanejad. https://pat
- v.se/match/st-louis-blues-new-york-rangers-27-dec/
+SUMMARY:St. Louis Blues – New York Rangers 2–4
+DESCRIPTION:NHL. Slutresultat 2–4. Svenskar: Jonatan Berggren\, Otto Sten
+ berg\, Philip Broberg\, Marcus Pettersson\, Mika Zibanejad. https://patv.s
+ e/match/st-louis-blues-new-york-rangers-27-dec/
 URL:https://patv.se/match/st-louis-blues-new-york-rangers-27-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -215,5 +215,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Filip Gustavsson\, Jesper
  nberg\, Philip Broberg. https://patv.se/match/minnesota-wild-st-louis-blue
  s-2-jan/
 URL:https://patv.se/match/minnesota-wild-st-louis-blues-2-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020671@patv.se
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Europe/Stockholm:20270104T010000
+DTEND;TZID=Europe/Stockholm:20270104T040000
+SUMMARY:St. Louis Blues – Calgary Flames (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Jonatan Berggren\, Otto Stenberg\, Philip Broberg\, Andreas Englund\,
+  Mikael Backlund. https://patv.se/match/st-louis-blues-calgary-flames-3-ja
+ n/
+URL:https://patv.se/match/st-louis-blues-calgary-flames-3-jan/
 END:VEVENT
 END:VCALENDAR

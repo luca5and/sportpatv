@@ -54,4 +54,14 @@ DESCRIPTION:Ligue 1. Slutresultat 1–0. Svenskar: Benjamin Brantlind\, Seb
  astian Nanasi. https://patv.se/match/angers-sco-strasbourg-12-dec/
 URL:https://patv.se/match/angers-sco-strasbourg-12-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:559593@patv.se
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Europe/Stockholm:20270103T171500
+DTEND;TZID=Europe/Stockholm:20270103T191500
+SUMMARY:Lille – Strasbourg (Viaplay)
+DESCRIPTION:Ligue 1. TV i Sverige: Viaplay. Svenskar: Benjamin Brantlind\, 
+ Sebastian Nanasi. https://patv.se/match/lille-strasbourg-3-jan/
+URL:https://patv.se/match/lille-strasbourg-3-jan/
+END:VEVENT
 END:VCALENDAR

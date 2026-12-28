@@ -64,4 +64,14 @@ DESCRIPTION:Serie A. Slutresultat 0–2. Svenskar: Jesper Karlström. https
  ://patv.se/match/genoa-udinese-20-dec/
 URL:https://patv.se/match/genoa-udinese-20-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558469@patv.se
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Europe/Stockholm:20270103T150000
+DTEND;TZID=Europe/Stockholm:20270103T170000
+SUMMARY:Udinese – Atalanta (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Jesper Karlström\, 
+ Isak Hien. https://patv.se/match/udinese-atalanta-3-jan/
+URL:https://patv.se/match/udinese-atalanta-3-jan/
+END:VEVENT
 END:VCALENDAR

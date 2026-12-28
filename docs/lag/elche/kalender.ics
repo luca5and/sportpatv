@@ -24,4 +24,14 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:564802@patv.se
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Europe/Stockholm:20270103T183000
+DTEND;TZID=Europe/Stockholm:20270103T203000
+SUMMARY:Málaga – Elche (Disney+)
+DESCRIPTION:La Liga. TV i Sverige: Disney+. Svenskar: Jens Cajuste. https:/
+ /patv.se/match/malaga-elche-3-jan/
+URL:https://patv.se/match/malaga-elche-3-jan/
+END:VEVENT
 END:VCALENDAR

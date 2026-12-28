@@ -74,4 +74,14 @@ DESCRIPTION:Serie A. Slutresultat 1–1. Svenskar: Adrian Lahdo. https://pa
  tv.se/match/milan-como-1907-19-dec/
 URL:https://patv.se/match/milan-como-1907-19-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558470@patv.se
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Europe/Stockholm:20270103T150000
+DTEND;TZID=Europe/Stockholm:20270103T170000
+SUMMARY:Como 1907 – Lecce (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Adrian Lahdo. https:
+ //patv.se/match/como-1907-lecce-3-jan/
+URL:https://patv.se/match/como-1907-lecce-3-jan/
+END:VEVENT
 END:VCALENDAR

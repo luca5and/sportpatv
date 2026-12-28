@@ -54,4 +54,14 @@ DESCRIPTION:Serie A. Slutresultat 1–2. Svenskar: Noel Törnqvist. https:/
  /patv.se/match/juventus-monza-14-dec/
 URL:https://patv.se/match/juventus-monza-14-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558477@patv.se
+DTSTAMP:20261228T000000Z
+DTSTART;TZID=Europe/Stockholm:20270103T204500
+DTEND;TZID=Europe/Stockholm:20270103T224500
+SUMMARY:Bologna – Juventus (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Emil Holm. https://p
+ atv.se/match/bologna-juventus-3-jan/
+URL:https://patv.se/match/bologna-juventus-3-jan/
+END:VEVENT
 END:VCALENDAR
