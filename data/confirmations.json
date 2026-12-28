@@ -866,15 +866,14 @@
       "checked": "2026-12-28"
     },
     "567397": {
-      "title": "Benfica – Sporting, PPL",
+      "title": "Sport Lisboa e Benfica – Sporting Clube de Portugal, PPL omg 16",
       "service": "TV4 Play",
       "channel": "TV4 Fotboll",
-      "source": "https://www.tvsporten.nu/match/benfica-sporting-cp-1922487",
-      "single_source": true,
-      "note": "En källa – visas som troligt.",
+      "source": "https://www.tv4play.se/kategorier/liga-portugal",
       "competition": "PPL",
       "matchday": 16,
-      "checked": "2026-12-28"
+      "checked": "2026-12-28",
+      "source_2": "https://www.tvsporten.nu/match/benfica-sporting-cp-1922487"
     },
     "nhl-2026020645": {
       "title": "Columbus – Washington, 31 dec 20.00",
@@ -883,6 +882,33 @@
       "source": "https://www.tvmatchen.nu/match/columbus-blue-jackets-washington-capitals-1976205",
       "single_source": true,
       "note": "En källa – visas som troligt.",
+      "checked": "2026-12-28"
+    },
+    "567399": {
+      "title": "CS Marítimo – Sporting Clube de Braga, PPL omg 16",
+      "service": "TV4 Play",
+      "channel": null,
+      "source": "https://www.tv4play.se/kategorier/liga-portugal",
+      "competition": "PPL",
+      "matchday": 16,
+      "checked": "2026-12-28"
+    },
+    "567394": {
+      "title": "FC Porto – CD Nacional, PPL omg 16",
+      "service": "TV4 Play",
+      "channel": null,
+      "source": "https://www.tv4play.se/kategorier/liga-portugal",
+      "competition": "PPL",
+      "matchday": 16,
+      "checked": "2026-12-28"
+    },
+    "567409": {
+      "title": "Sporting Clube de Portugal – CD Santa Clara, PPL omg 17",
+      "service": "TV4 Play",
+      "channel": null,
+      "source": "https://www.tv4play.se/kategorier/liga-portugal",
+      "competition": "PPL",
+      "matchday": 17,
       "checked": "2026-12-28"
     }
   }

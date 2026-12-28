@@ -1,0 +1,160 @@
+query SportEpg($input: TableauInput!) {
+  tableau(input: $input) {
+    __typename
+    ... on TableauSportItem {
+      content {
+        ...SportEventFieldsLight
+      }
+    }
+    ... on TableauExternalSportItem {
+      content {
+        ...ExternalSportEventFields
+      }
+    }
+  }
+  sportGenres {
+    ...TableauSportGenreFields
+  }
+  sportLeagues {
+    ...TableauSportLeagueFields
+  }
+}
+
+fragment ImageFieldsFull on Image {
+  sourceEncoded
+  isFallback
+  meta {
+    blurHash
+    muteBgColor {
+      hex
+    }
+  }
+}
+
+fragment ImageFieldsLight on Image {
+  sourceEncoded
+  isFallback
+}
+
+fragment PackageTierLinkFields on PackageTierLink {
+  adFree
+  packageId
+}
+
+fragment SportEventUpsellFields on SportEventUpsell {
+  tierName
+  labelText
+  packageTierLink {
+    ...PackageTierLinkFields
+  }
+}
+
+fragment ContentLabelFields on ContentLabel {
+  text
+  screenreaderText
+  style
+  displayFrom {
+    isoString
+  }
+  displayUntil {
+    isoString
+  }
+}
+
+fragment SportEventFieldsCore on SportEvent {
+  id
+  title
+  league
+  round
+  genre
+  studio
+  commentatorsLanguage
+  isLiveContent
+  images {
+    poster2x3 {
+      ...ImageFieldsFull
+    }
+    main16x9 {
+      ...ImageFieldsFull
+    }
+    brandLogo {
+      ...ImageFieldsLight
+    }
+    awayTeamLogo {
+      ...ImageFieldsLight
+    }
+    homeTeamLogo {
+      ...ImageFieldsLight
+    }
+    logo {
+      ...ImageFieldsLight
+    }
+    countryLogo {
+      ...ImageFieldsLight
+    }
+  }
+  playableFrom {
+    readableDate
+    readableDateTime
+    isoString
+    readableDateTimeForScreenReaders
+  }
+  liveEventEnd {
+    isoString
+  }
+  upsell {
+    ...SportEventUpsellFields
+  }
+  labels {
+    ...ContentLabelFields
+  }
+}
+
+fragment TableauSportGenreFields on SportGenre {
+  title
+  value
+}
+
+fragment SportEventFieldsLight on SportEvent {
+  ...SportEventFieldsCore
+  slug
+  arena
+  humanCallToAction
+}
+
+fragment ExternalSportEventFields on ExternalSportEvent {
+  id
+  title
+  league
+  round
+  genre
+  externalProvider
+  images {
+    poster2x3 {
+      ...ImageFieldsFull
+    }
+    logo {
+      ...ImageFieldsLight
+    }
+    awayTeamLogo {
+      ...ImageFieldsLight
+    }
+    homeTeamLogo {
+      ...ImageFieldsLight
+    }
+  }
+  playableFrom {
+    isoString
+  }
+  liveEventEnd {
+    isoString
+  }
+}
+
+fragment TableauSportLeagueFields on SportLeague {
+  title
+  value
+  genre {
+    ...TableauSportGenreFields
+  }
+}

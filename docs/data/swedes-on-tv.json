@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T11:33+00:00",
+ "generated": "2026-12-28T13:41+00:00",
  "events": [
   {
    "id": "567399",
@@ -16,12 +16,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "TV4 Play",
     "channel": null,
-    "source": null,
-    "note": "TV4 Play visar 3 utvalda matcher per omgång",
-    "label": null
+    "source": "https://www.tv4play.se/kategorier/liga-portugal",
+    "note": null
    },
    "teams": [
     {
@@ -50,12 +49,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
+    "status": "none",
     "service": null,
     "channel": null,
     "source": null,
-    "note": "TV4 Play visar 3 utvalda matcher per omgång",
-    "label": null
+    "note": "Inte bland omgångens 3 matcher på TV4 Play"
    },
    "teams": [
     {
@@ -800,11 +798,11 @@
     }
    ],
    "tv": {
-    "status": "likely",
+    "status": "confirmed",
     "service": "TV4 Play",
     "channel": "TV4 Fotboll",
-    "source": "https://www.tvsporten.nu/match/benfica-sporting-cp-1922487",
-    "note": "Troligt – en källa, ej dubbelkontrollerat"
+    "source": "https://www.tv4play.se/kategorier/liga-portugal",
+    "note": null
    },
    "teams": [
     {
@@ -4459,12 +4457,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
+    "status": "none",
     "service": null,
     "channel": null,
     "source": null,
-    "note": "TV4 Play visar 3 utvalda matcher per omgång",
-    "label": null
+    "note": "Inte bland omgångens 3 matcher på TV4 Play"
    },
    "teams": [
     {
