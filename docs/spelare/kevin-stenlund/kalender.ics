@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nhl-2026020424@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T020000
 DTEND;TZID=Europe/Stockholm:20261129T050000
 SUMMARY:Dallas Stars – Utah Mammoth 7–4
@@ -36,7 +36,7 @@ URL:https://patv.se/match/dallas-stars-utah-mammoth-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020435@patv.se
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261201T033000
 DTEND;TZID=Europe/Stockholm:20261201T063000
 SUMMARY:Utah Mammoth – Montréal Canadiens 1–0 efter förlängning
@@ -47,7 +47,7 @@ URL:https://patv.se/match/utah-mammoth-montreal-canadiens-30-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020447@patv.se
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261203T033000
 DTEND;TZID=Europe/Stockholm:20261203T063000
 SUMMARY:Utah Mammoth – Winnipeg Jets 6–5 efter straffar
@@ -58,7 +58,7 @@ URL:https://patv.se/match/utah-mammoth-winnipeg-jets-2-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020458@patv.se
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T040000
 DTEND;TZID=Europe/Stockholm:20261204T070000
 SUMMARY:Vegas Golden Knights – Utah Mammoth 6–1
@@ -69,7 +69,7 @@ URL:https://patv.se/match/vegas-golden-knights-utah-mammoth-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020474@patv.se
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T040000
 DTEND;TZID=Europe/Stockholm:20261206T070000
 SUMMARY:Los Angeles Kings – Utah Mammoth 4–1
@@ -80,7 +80,7 @@ URL:https://patv.se/match/los-angeles-kings-utah-mammoth-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020507@patv.se
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T030000
 DTEND;TZID=Europe/Stockholm:20261211T060000
 SUMMARY:Utah Mammoth – St. Louis Blues 3–1
@@ -91,7 +91,7 @@ URL:https://patv.se/match/utah-mammoth-st-louis-blues-10-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020522@patv.se
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261213T010000
 DTEND;TZID=Europe/Stockholm:20261213T040000
 SUMMARY:Chicago Blackhawks – Utah Mammoth 1–7
@@ -101,7 +101,7 @@ URL:https://patv.se/match/chicago-blackhawks-utah-mammoth-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020534@patv.se
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261215T030000
 DTEND;TZID=Europe/Stockholm:20261215T060000
 SUMMARY:Colorado Avalanche – Utah Mammoth 2–3 efter förlängning
@@ -112,7 +112,7 @@ URL:https://patv.se/match/colorado-avalanche-utah-mammoth-14-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020545@patv.se
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261216T030000
 DTEND;TZID=Europe/Stockholm:20261216T060000
 SUMMARY:Utah Mammoth – New York Islanders 2–3 efter förlängning
@@ -123,7 +123,7 @@ URL:https://patv.se/match/utah-mammoth-new-york-islanders-15-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020558@patv.se
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261218T030000
 DTEND;TZID=Europe/Stockholm:20261218T060000
 SUMMARY:Utah Mammoth – Carolina Hurricanes 1–0
@@ -133,7 +133,7 @@ URL:https://patv.se/match/utah-mammoth-carolina-hurricanes-17-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020569@patv.se
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261219T213000
 DTEND;TZID=Europe/Stockholm:20261220T003000
 SUMMARY:Edmonton Oilers – Utah Mammoth 3–2 efter förlängning
@@ -144,7 +144,7 @@ URL:https://patv.se/match/edmonton-oilers-utah-mammoth-19-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020588@patv.se
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261222T030000
 DTEND;TZID=Europe/Stockholm:20261222T060000
 SUMMARY:Vancouver Canucks – Utah Mammoth 5–1
@@ -156,7 +156,7 @@ URL:https://patv.se/match/vancouver-canucks-utah-mammoth-21-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020610@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261227T040000
 DTEND;TZID=Europe/Stockholm:20261227T070000
 SUMMARY:Los Angeles Kings – Utah Mammoth 4–0
@@ -178,7 +178,7 @@ URL:https://patv.se/match/utah-mammoth-new-jersey-devils-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020647@patv.se
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270101T000000
 DTEND;TZID=Europe/Stockholm:20270101T030000
 SUMMARY:Utah Mammoth – Colorado Avalanche (Viaplay eller Disney+?)

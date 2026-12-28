@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nhl-2026020415@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261128T220000
 DTEND;TZID=Europe/Stockholm:20261129T010000
 SUMMARY:Vegas Golden Knights – Montréal Canadiens 6–2
@@ -37,7 +37,7 @@ URL:https://patv.se/match/vegas-golden-knights-montreal-canadiens-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020435@patv.se
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261201T033000
 DTEND;TZID=Europe/Stockholm:20261201T063000
 SUMMARY:Utah Mammoth – Montréal Canadiens 1–0 efter förlängning
@@ -48,7 +48,7 @@ URL:https://patv.se/match/utah-mammoth-montreal-canadiens-30-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020445@patv.se
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261203T013000
 DTEND;TZID=Europe/Stockholm:20261203T043000
 SUMMARY:Montréal Canadiens – Tampa Bay Lightning 1–2
@@ -59,7 +59,7 @@ URL:https://patv.se/match/montreal-canadiens-tampa-bay-lightning-2-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020465@patv.se
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T190000
 DTEND;TZID=Europe/Stockholm:20261205T220000
 SUMMARY:Montréal Canadiens – Florida Panthers 4–2
@@ -70,7 +70,7 @@ URL:https://patv.se/match/montreal-canadiens-florida-panthers-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020478@patv.se
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261207T010000
 DTEND;TZID=Europe/Stockholm:20261207T040000
 SUMMARY:Montréal Canadiens – Ottawa Senators 1–2
@@ -82,7 +82,7 @@ URL:https://patv.se/match/montreal-canadiens-ottawa-senators-6-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020486@patv.se
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261209T010000
 DTEND;TZID=Europe/Stockholm:20261209T040000
 SUMMARY:Montréal Canadiens – Vegas Golden Knights 3–5
@@ -93,7 +93,7 @@ URL:https://patv.se/match/montreal-canadiens-vegas-golden-knights-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020500@patv.se
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T010000
 DTEND;TZID=Europe/Stockholm:20261211T040000
 SUMMARY:Montréal Canadiens – Anaheim Ducks 3–4 efter förlängning
@@ -104,7 +104,7 @@ URL:https://patv.se/match/montreal-canadiens-anaheim-ducks-10-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020515@patv.se
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261212T190000
 DTEND;TZID=Europe/Stockholm:20261212T220000
 SUMMARY:Columbus Blue Jackets – Montréal Canadiens 2–5
@@ -115,7 +115,7 @@ URL:https://patv.se/match/columbus-blue-jackets-montreal-canadiens-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020533@patv.se
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261215T013000
 DTEND;TZID=Europe/Stockholm:20261215T043000
 SUMMARY:Montréal Canadiens – Edmonton Oilers 4–1

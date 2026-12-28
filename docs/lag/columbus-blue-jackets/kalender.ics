@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nhl-2026020432@patv.se
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261201T010000
 DTEND;TZID=Europe/Stockholm:20261201T040000
 SUMMARY:Pittsburgh Penguins – Columbus Blue Jackets 3–5
@@ -37,7 +37,7 @@ URL:https://patv.se/match/pittsburgh-penguins-columbus-blue-jackets-30-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020453@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T010000
 DTEND;TZID=Europe/Stockholm:20261204T040000
 SUMMARY:Carolina Hurricanes – Columbus Blue Jackets 2–3
@@ -47,7 +47,7 @@ URL:https://patv.se/match/carolina-hurricanes-columbus-blue-jackets-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020466@patv.se
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T200000
 DTEND;TZID=Europe/Stockholm:20261205T230000
 SUMMARY:Nashville Predators – Columbus Blue Jackets 1–2
@@ -58,7 +58,7 @@ URL:https://patv.se/match/nashville-predators-columbus-blue-jackets-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020483@patv.se
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261208T010000
 DTEND;TZID=Europe/Stockholm:20261208T040000
 SUMMARY:Tampa Bay Lightning – Columbus Blue Jackets 2–3 efter straffar
@@ -69,7 +69,7 @@ URL:https://patv.se/match/tampa-bay-lightning-columbus-blue-jackets-7-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020505@patv.se
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T010000
 DTEND;TZID=Europe/Stockholm:20261211T040000
 SUMMARY:Columbus Blue Jackets – Minnesota Wild 7–4
@@ -80,7 +80,7 @@ URL:https://patv.se/match/columbus-blue-jackets-minnesota-wild-10-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020515@patv.se
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261212T190000
 DTEND;TZID=Europe/Stockholm:20261212T220000
 SUMMARY:Columbus Blue Jackets – Montréal Canadiens 2–5
@@ -91,7 +91,7 @@ URL:https://patv.se/match/columbus-blue-jackets-montreal-canadiens-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020528@patv.se
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261214T000000
 DTEND;TZID=Europe/Stockholm:20261214T030000
 SUMMARY:New York Rangers – Columbus Blue Jackets 2–1
@@ -102,7 +102,7 @@ URL:https://patv.se/match/new-york-rangers-columbus-blue-jackets-13-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020541@patv.se
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261216T010000
 DTEND;TZID=Europe/Stockholm:20261216T040000
 SUMMARY:Columbus Blue Jackets – Carolina Hurricanes 2–8
@@ -112,7 +112,7 @@ URL:https://patv.se/match/columbus-blue-jackets-carolina-hurricanes-15-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020556@patv.se
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261218T010000
 DTEND;TZID=Europe/Stockholm:20261218T040000
 SUMMARY:Columbus Blue Jackets – Seattle Kraken 4–3 efter förlängning
@@ -123,7 +123,7 @@ URL:https://patv.se/match/columbus-blue-jackets-seattle-kraken-17-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020572@patv.se
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261220T010000
 DTEND;TZID=Europe/Stockholm:20261220T040000
 SUMMARY:Columbus Blue Jackets – Los Angeles Kings 6–5 efter straffar
@@ -134,7 +134,7 @@ URL:https://patv.se/match/columbus-blue-jackets-los-angeles-kings-19-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020587@patv.se
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261222T010000
 DTEND;TZID=Europe/Stockholm:20261222T040000
 SUMMARY:Philadelphia Flyers – Columbus Blue Jackets 3–4 efter förläng
@@ -146,7 +146,7 @@ URL:https://patv.se/match/philadelphia-flyers-columbus-blue-jackets-21-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020594@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T010000
 DTEND;TZID=Europe/Stockholm:20261223T040000
 SUMMARY:Columbus Blue Jackets – Montréal Canadiens 4–3 efter förläng
@@ -158,7 +158,7 @@ URL:https://patv.se/match/columbus-blue-jackets-montreal-canadiens-22-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020605@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261227T020000
 DTEND;TZID=Europe/Stockholm:20261227T050000
 SUMMARY:Washington Capitals – Columbus Blue Jackets 6–4

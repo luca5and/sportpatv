@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nhl-2026020427@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T040000
 DTEND;TZID=Europe/Stockholm:20261129T070000
 SUMMARY:Seattle Kraken – Edmonton Oilers 2–3 efter förlängning
@@ -37,7 +37,7 @@ URL:https://patv.se/match/seattle-kraken-edmonton-oilers-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020441@patv.se
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T020000
 DTEND;TZID=Europe/Stockholm:20261202T050000
 SUMMARY:Edmonton Oilers – Buffalo Sabres 3–2 efter straffar
@@ -48,7 +48,7 @@ URL:https://patv.se/match/edmonton-oilers-buffalo-sabres-1-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020456@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T020000
 DTEND;TZID=Europe/Stockholm:20261204T050000
 SUMMARY:Edmonton Oilers – Washington Capitals 4–2
@@ -59,7 +59,7 @@ URL:https://patv.se/match/edmonton-oilers-washington-capitals-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020479@patv.se
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261207T010000
 DTEND;TZID=Europe/Stockholm:20261207T040000
 SUMMARY:Chicago Blackhawks – Edmonton Oilers 2–4
@@ -70,7 +70,7 @@ URL:https://patv.se/match/chicago-blackhawks-edmonton-oilers-6-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020494@patv.se
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261209T020000
 DTEND;TZID=Europe/Stockholm:20261209T050000
 SUMMARY:Minnesota Wild – Edmonton Oilers 1–5
@@ -82,7 +82,7 @@ URL:https://patv.se/match/minnesota-wild-edmonton-oilers-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020499@patv.se
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T010000
 DTEND;TZID=Europe/Stockholm:20261211T040000
 SUMMARY:Buffalo Sabres – Edmonton Oilers 1–3
@@ -93,7 +93,7 @@ URL:https://patv.se/match/buffalo-sabres-edmonton-oilers-10-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020520@patv.se
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261213T010000
 DTEND;TZID=Europe/Stockholm:20261213T040000
 SUMMARY:Ottawa Senators – Edmonton Oilers 0–1 efter förlängning
@@ -105,7 +105,7 @@ URL:https://patv.se/match/ottawa-senators-edmonton-oilers-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020533@patv.se
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261215T013000
 DTEND;TZID=Europe/Stockholm:20261215T043000
 SUMMARY:Montréal Canadiens – Edmonton Oilers 4–1
@@ -116,7 +116,7 @@ URL:https://patv.se/match/montreal-canadiens-edmonton-oilers-14-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020557@patv.se
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261218T020000
 DTEND;TZID=Europe/Stockholm:20261218T050000
 SUMMARY:Edmonton Oilers – Dallas Stars 5–1
@@ -127,7 +127,7 @@ URL:https://patv.se/match/edmonton-oilers-dallas-stars-17-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020569@patv.se
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261219T213000
 DTEND;TZID=Europe/Stockholm:20261220T003000
 SUMMARY:Edmonton Oilers – Utah Mammoth 3–2 efter förlängning
@@ -138,7 +138,7 @@ URL:https://patv.se/match/edmonton-oilers-utah-mammoth-19-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020583@patv.se
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261221T010000
 DTEND;TZID=Europe/Stockholm:20261221T040000
 SUMMARY:Edmonton Oilers – Anaheim Ducks 3–2
@@ -160,7 +160,7 @@ URL:https://patv.se/match/columbus-blue-jackets-edmonton-oilers-27-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020622@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261229T010000
 DTEND;TZID=Europe/Stockholm:20261229T040000
 SUMMARY:Washington Capitals – Edmonton Oilers (Viaplay)
@@ -182,7 +182,7 @@ URL:https://patv.se/match/boston-bruins-edmonton-oilers-30-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020655@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270102T213000
 DTEND;TZID=Europe/Stockholm:20270103T003000
 SUMMARY:Detroit Red Wings – Edmonton Oilers (Viaplay eller Disney+?)

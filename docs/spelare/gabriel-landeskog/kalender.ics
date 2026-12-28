@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nhl-2026020425@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T030000
 DTEND;TZID=Europe/Stockholm:20261129T060000
 SUMMARY:Colorado Avalanche – San Jose Sharks 6–3
@@ -37,7 +37,7 @@ URL:https://patv.se/match/colorado-avalanche-san-jose-sharks-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020440@patv.se
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T020000
 DTEND;TZID=Europe/Stockholm:20261202T050000
 SUMMARY:Boston Bruins – Colorado Avalanche 3–6
@@ -48,7 +48,7 @@ URL:https://patv.se/match/boston-bruins-colorado-avalanche-1-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020450@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T010000
 DTEND;TZID=Europe/Stockholm:20261204T040000
 SUMMARY:Detroit Red Wings – Colorado Avalanche 0–4
@@ -60,7 +60,7 @@ URL:https://patv.se/match/detroit-red-wings-colorado-avalanche-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020470@patv.se
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T010000
 DTEND;TZID=Europe/Stockholm:20261206T040000
 SUMMARY:New York Rangers – Colorado Avalanche 3–4 efter förlängning
@@ -71,7 +71,7 @@ URL:https://patv.se/match/new-york-rangers-colorado-avalanche-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020482@patv.se
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261207T190000
 DTEND;TZID=Europe/Stockholm:20261207T220000
 SUMMARY:New York Islanders – Colorado Avalanche 1–2 efter straffar
@@ -82,7 +82,7 @@ URL:https://patv.se/match/new-york-islanders-colorado-avalanche-7-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020491@patv.se
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261209T020000
 DTEND;TZID=Europe/Stockholm:20261209T050000
 SUMMARY:St. Louis Blues – Colorado Avalanche 5–2
@@ -93,7 +93,7 @@ URL:https://patv.se/match/st-louis-blues-colorado-avalanche-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020524@patv.se
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261213T030000
 DTEND;TZID=Europe/Stockholm:20261213T060000
 SUMMARY:Colorado Avalanche – Washington Capitals 0–2
@@ -104,7 +104,7 @@ URL:https://patv.se/match/colorado-avalanche-washington-capitals-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020534@patv.se
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261215T030000
 DTEND;TZID=Europe/Stockholm:20261215T060000
 SUMMARY:Colorado Avalanche – Utah Mammoth 2–3 efter förlängning
@@ -115,7 +115,7 @@ URL:https://patv.se/match/colorado-avalanche-utah-mammoth-14-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020548@patv.se
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261217T030000
 DTEND;TZID=Europe/Stockholm:20261217T060000
 SUMMARY:Colorado Avalanche – New York Islanders 5–3
@@ -126,7 +126,7 @@ URL:https://patv.se/match/colorado-avalanche-new-york-islanders-16-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020565@patv.se
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261219T030000
 DTEND;TZID=Europe/Stockholm:20261219T060000
 SUMMARY:Colorado Avalanche – Carolina Hurricanes 3–4 efter förlängnin
@@ -138,7 +138,7 @@ URL:https://patv.se/match/colorado-avalanche-carolina-hurricanes-18-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020584@patv.se
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261221T020000
 DTEND;TZID=Europe/Stockholm:20261221T050000
 SUMMARY:Colorado Avalanche – Seattle Kraken 5–4 efter förlängning
@@ -171,7 +171,7 @@ URL:https://patv.se/match/colorado-avalanche-st-louis-blues-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020647@patv.se
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270101T000000
 DTEND;TZID=Europe/Stockholm:20270101T030000
 SUMMARY:Utah Mammoth – Colorado Avalanche (Viaplay eller Disney+?)

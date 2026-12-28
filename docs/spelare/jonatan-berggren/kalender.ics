@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nhl-2026020422@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
 DTEND;TZID=Europe/Stockholm:20261129T040000
 SUMMARY:St. Louis Blues – Washington Capitals 1–4
@@ -37,7 +37,7 @@ URL:https://patv.se/match/st-louis-blues-washington-capitals-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020446@patv.se
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261203T020000
 DTEND;TZID=Europe/Stockholm:20261203T050000
 SUMMARY:St. Louis Blues – Pittsburgh Penguins 2–3
@@ -48,7 +48,7 @@ URL:https://patv.se/match/st-louis-blues-pittsburgh-penguins-2-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020461@patv.se
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T020000
 DTEND;TZID=Europe/Stockholm:20261205T050000
 SUMMARY:St. Louis Blues – Chicago Blackhawks 3–0
@@ -59,7 +59,7 @@ URL:https://patv.se/match/st-louis-blues-chicago-blackhawks-4-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020477@patv.se
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T230000
 DTEND;TZID=Europe/Stockholm:20261207T020000
 SUMMARY:St. Louis Blues – Nashville Predators 5–4 efter förlängning
@@ -71,7 +71,7 @@ URL:https://patv.se/match/st-louis-blues-nashville-predators-6-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020491@patv.se
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261209T020000
 DTEND;TZID=Europe/Stockholm:20261209T050000
 SUMMARY:St. Louis Blues – Colorado Avalanche 5–2
@@ -82,7 +82,7 @@ URL:https://patv.se/match/st-louis-blues-colorado-avalanche-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020507@patv.se
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T030000
 DTEND;TZID=Europe/Stockholm:20261211T060000
 SUMMARY:Utah Mammoth – St. Louis Blues 3–1
@@ -93,7 +93,7 @@ URL:https://patv.se/match/utah-mammoth-st-louis-blues-10-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020523@patv.se
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261213T020000
 DTEND;TZID=Europe/Stockholm:20261213T050000
 SUMMARY:Dallas Stars – St. Louis Blues 8–4
@@ -104,7 +104,7 @@ URL:https://patv.se/match/dallas-stars-st-louis-blues-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020530@patv.se
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261214T020000
 DTEND;TZID=Europe/Stockholm:20261214T050000
 SUMMARY:St. Louis Blues – Tampa Bay Lightning 2–7
@@ -116,7 +116,7 @@ URL:https://patv.se/match/st-louis-blues-tampa-bay-lightning-13-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020542@patv.se
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261216T020000
 DTEND;TZID=Europe/Stockholm:20261216T050000
 SUMMARY:St. Louis Blues – Winnipeg Jets 1–2 efter straffar
@@ -128,7 +128,7 @@ URL:https://patv.se/match/st-louis-blues-winnipeg-jets-15-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020551@patv.se
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261218T010000
 DTEND;TZID=Europe/Stockholm:20261218T040000
 SUMMARY:Boston Bruins – St. Louis Blues 3–5
@@ -139,7 +139,7 @@ URL:https://patv.se/match/boston-bruins-st-louis-blues-17-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020571@patv.se
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261220T010000
 DTEND;TZID=Europe/Stockholm:20261220T040000
 SUMMARY:Washington Capitals – St. Louis Blues 2–5
@@ -150,7 +150,7 @@ URL:https://patv.se/match/washington-capitals-st-louis-blues-19-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020586@patv.se
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261222T010000
 DTEND;TZID=Europe/Stockholm:20261222T040000
 SUMMARY:Florida Panthers – St. Louis Blues 5–7
@@ -161,7 +161,7 @@ URL:https://patv.se/match/florida-panthers-st-louis-blues-21-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020590@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T010000
 DTEND;TZID=Europe/Stockholm:20261223T040000
 SUMMARY:Tampa Bay Lightning – St. Louis Blues 1–2 efter straffar

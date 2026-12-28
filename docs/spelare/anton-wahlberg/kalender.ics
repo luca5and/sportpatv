@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nhl-2026020487@patv.se
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261209T010000
 DTEND;TZID=Europe/Stockholm:20261209T040000
 SUMMARY:Ottawa Senators – Anaheim Ducks 6–1
@@ -38,7 +38,7 @@ URL:https://patv.se/match/ottawa-senators-anaheim-ducks-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020500@patv.se
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T010000
 DTEND;TZID=Europe/Stockholm:20261211T040000
 SUMMARY:Montréal Canadiens – Anaheim Ducks 3–4 efter förlängning
@@ -49,7 +49,7 @@ URL:https://patv.se/match/montreal-canadiens-anaheim-ducks-10-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020518@patv.se
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261213T010000
 DTEND;TZID=Europe/Stockholm:20261213T040000
 SUMMARY:Buffalo Sabres – Anaheim Ducks 3–2 efter förlängning
@@ -60,7 +60,7 @@ URL:https://patv.se/match/buffalo-sabres-anaheim-ducks-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020529@patv.se
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261214T010000
 DTEND;TZID=Europe/Stockholm:20261214T040000
 SUMMARY:Toronto Maple Leafs – Anaheim Ducks 3–4
@@ -71,7 +71,7 @@ URL:https://patv.se/match/toronto-maple-leafs-anaheim-ducks-13-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020549@patv.se
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261217T030000
 DTEND;TZID=Europe/Stockholm:20261217T060000
 SUMMARY:Anaheim Ducks – Vancouver Canucks 4–2
@@ -83,7 +83,7 @@ URL:https://patv.se/match/anaheim-ducks-vancouver-canucks-16-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020564@patv.se
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261219T020000
 DTEND;TZID=Europe/Stockholm:20261219T050000
 SUMMARY:Minnesota Wild – Anaheim Ducks 3–2
@@ -94,7 +94,7 @@ URL:https://patv.se/match/minnesota-wild-anaheim-ducks-18-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020583@patv.se
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261221T010000
 DTEND;TZID=Europe/Stockholm:20261221T040000
 SUMMARY:Edmonton Oilers – Anaheim Ducks 3–2
@@ -105,7 +105,7 @@ URL:https://patv.se/match/edmonton-oilers-anaheim-ducks-20-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020600@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T033000
 DTEND;TZID=Europe/Stockholm:20261223T063000
 SUMMARY:Anaheim Ducks – Vegas Golden Knights 3–1

@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nhl-2026020422@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
 DTEND;TZID=Europe/Stockholm:20261129T040000
 SUMMARY:St. Louis Blues – Washington Capitals 1–4
@@ -37,7 +37,7 @@ URL:https://patv.se/match/st-louis-blues-washington-capitals-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020439@patv.se
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T010000
 DTEND;TZID=Europe/Stockholm:20261202T040000
 SUMMARY:Washington Capitals – Vancouver Canucks 3–0
@@ -49,7 +49,7 @@ URL:https://patv.se/match/washington-capitals-vancouver-canucks-1-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020456@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T020000
 DTEND;TZID=Europe/Stockholm:20261204T050000
 SUMMARY:Edmonton Oilers – Washington Capitals 4–2
@@ -60,7 +60,7 @@ URL:https://patv.se/match/edmonton-oilers-washington-capitals-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020468@patv.se
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T213000
 DTEND;TZID=Europe/Stockholm:20261206T003000
 SUMMARY:Calgary Flames – Washington Capitals 3–10
@@ -71,7 +71,7 @@ URL:https://patv.se/match/calgary-flames-washington-capitals-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020485@patv.se
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261208T030000
 DTEND;TZID=Europe/Stockholm:20261208T060000
 SUMMARY:Vancouver Canucks – Washington Capitals 2–4
@@ -83,7 +83,7 @@ URL:https://patv.se/match/vancouver-canucks-washington-capitals-7-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020509@patv.se
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T033000
 DTEND;TZID=Europe/Stockholm:20261211T063000
 SUMMARY:Seattle Kraken – Washington Capitals 3–6
@@ -94,7 +94,7 @@ URL:https://patv.se/match/seattle-kraken-washington-capitals-10-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020524@patv.se
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261213T030000
 DTEND;TZID=Europe/Stockholm:20261213T060000
 SUMMARY:Colorado Avalanche – Washington Capitals 0–2
@@ -105,7 +105,7 @@ URL:https://patv.se/match/colorado-avalanche-washington-capitals-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020546@patv.se
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261216T033000
 DTEND;TZID=Europe/Stockholm:20261216T063000
 SUMMARY:Dallas Stars – Washington Capitals 1–3
@@ -116,7 +116,7 @@ URL:https://patv.se/match/dallas-stars-washington-capitals-15-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020555@patv.se
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261218T010000
 DTEND;TZID=Europe/Stockholm:20261218T040000
 SUMMARY:Washington Capitals – Detroit Red Wings 1–4
@@ -128,7 +128,7 @@ URL:https://patv.se/match/washington-capitals-detroit-red-wings-17-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020571@patv.se
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261220T010000
 DTEND;TZID=Europe/Stockholm:20261220T040000
 SUMMARY:Washington Capitals – St. Louis Blues 2–5
@@ -139,7 +139,7 @@ URL:https://patv.se/match/washington-capitals-st-louis-blues-19-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020585@patv.se
-DTSTAMP:20261222T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261221T200000
 DTEND;TZID=Europe/Stockholm:20261221T230000
 SUMMARY:Toronto Maple Leafs – Washington Capitals 0–3
@@ -150,7 +150,7 @@ URL:https://patv.se/match/toronto-maple-leafs-washington-capitals-21-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020605@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261227T020000
 DTEND;TZID=Europe/Stockholm:20261227T050000
 SUMMARY:Washington Capitals – Columbus Blue Jackets 6–4
@@ -161,7 +161,7 @@ URL:https://patv.se/match/washington-capitals-columbus-blue-jackets-26-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020622@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261229T010000
 DTEND;TZID=Europe/Stockholm:20261229T040000
 SUMMARY:Washington Capitals – Edmonton Oilers (Viaplay)
@@ -172,7 +172,7 @@ URL:https://patv.se/match/washington-capitals-edmonton-oilers-28-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020637@patv.se
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261230T220000
 DTEND;TZID=Europe/Stockholm:20261231T010000
 SUMMARY:New York Islanders – Washington Capitals (Viaplay eller Disney+?)

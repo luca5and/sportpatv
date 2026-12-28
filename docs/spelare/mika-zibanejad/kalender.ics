@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nhl-2026020419@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
 DTEND;TZID=Europe/Stockholm:20261129T040000
 SUMMARY:New York Rangers – Calgary Flames 1–0
@@ -37,7 +37,7 @@ URL:https://patv.se/match/new-york-rangers-calgary-flames-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020431@patv.se
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261201T010000
 DTEND;TZID=Europe/Stockholm:20261201T040000
 SUMMARY:New York Rangers – Carolina Hurricanes 0–5
@@ -47,7 +47,7 @@ URL:https://patv.se/match/new-york-rangers-carolina-hurricanes-30-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020451@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T010000
 DTEND;TZID=Europe/Stockholm:20261204T040000
 SUMMARY:New York Rangers – San Jose Sharks 10–3
@@ -58,7 +58,7 @@ URL:https://patv.se/match/new-york-rangers-san-jose-sharks-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020470@patv.se
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T010000
 DTEND;TZID=Europe/Stockholm:20261206T040000
 SUMMARY:New York Rangers – Colorado Avalanche 3–4 efter förlängning
@@ -69,7 +69,7 @@ URL:https://patv.se/match/new-york-rangers-colorado-avalanche-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020484@patv.se
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261208T010000
 DTEND;TZID=Europe/Stockholm:20261208T040000
 SUMMARY:New York Rangers – New Jersey Devils 2–9
@@ -80,7 +80,7 @@ URL:https://patv.se/match/new-york-rangers-new-jersey-devils-7-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020490@patv.se
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261209T010000
 DTEND;TZID=Europe/Stockholm:20261209T040000
 SUMMARY:Carolina Hurricanes – New York Rangers 6–0
@@ -91,7 +91,7 @@ URL:https://patv.se/match/carolina-hurricanes-new-york-rangers-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020510@patv.se
-DTSTAMP:20261212T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261212T010000
 DTEND;TZID=Europe/Stockholm:20261212T040000
 SUMMARY:Detroit Red Wings – New York Rangers 4–5 efter förlängning
@@ -103,7 +103,7 @@ URL:https://patv.se/match/detroit-red-wings-new-york-rangers-11-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020528@patv.se
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261214T000000
 DTEND;TZID=Europe/Stockholm:20261214T030000
 SUMMARY:New York Rangers – Columbus Blue Jackets 2–1
@@ -114,7 +114,7 @@ URL:https://patv.se/match/new-york-rangers-columbus-blue-jackets-13-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020539@patv.se
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261216T010000
 DTEND;TZID=Europe/Stockholm:20261216T040000
 SUMMARY:New Jersey Devils – New York Rangers 2–3
@@ -125,7 +125,7 @@ URL:https://patv.se/match/new-jersey-devils-new-york-rangers-15-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020547@patv.se
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261217T013000
 DTEND;TZID=Europe/Stockholm:20261217T043000
 SUMMARY:Philadelphia Flyers – New York Rangers 4–2
@@ -136,7 +136,7 @@ URL:https://patv.se/match/philadelphia-flyers-new-york-rangers-16-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020561@patv.se
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261219T010000
 DTEND;TZID=Europe/Stockholm:20261219T040000
 SUMMARY:New York Rangers – Nashville Predators 1–5
@@ -147,7 +147,7 @@ URL:https://patv.se/match/new-york-rangers-nashville-predators-18-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020582@patv.se
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261221T010000
 DTEND;TZID=Europe/Stockholm:20261221T040000
 SUMMARY:New York Islanders – New York Rangers 4–3 efter förlängning
@@ -159,7 +159,7 @@ URL:https://patv.se/match/new-york-islanders-new-york-rangers-20-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020592@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T010000
 DTEND;TZID=Europe/Stockholm:20261223T040000
 SUMMARY:New York Rangers – New Jersey Devils 3–2
