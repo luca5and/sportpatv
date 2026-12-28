@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nhl-2026020416@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T000000
 DTEND;TZID=Europe/Stockholm:20261129T030000
 SUMMARY:Florida Panthers – Tampa Bay Lightning 1–2
@@ -37,7 +37,7 @@ URL:https://patv.se/match/florida-panthers-tampa-bay-lightning-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020445@patv.se
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261203T013000
 DTEND;TZID=Europe/Stockholm:20261203T043000
 SUMMARY:Montréal Canadiens – Tampa Bay Lightning 1–2
@@ -48,7 +48,7 @@ URL:https://patv.se/match/montreal-canadiens-tampa-bay-lightning-2-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020469@patv.se
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T010000
 DTEND;TZID=Europe/Stockholm:20261206T040000
 SUMMARY:Ottawa Senators – Tampa Bay Lightning 4–0
@@ -60,7 +60,7 @@ URL:https://patv.se/match/ottawa-senators-tampa-bay-lightning-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020483@patv.se
-DTSTAMP:20261208T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261208T010000
 DTEND;TZID=Europe/Stockholm:20261208T040000
 SUMMARY:Tampa Bay Lightning – Columbus Blue Jackets 2–3 efter straffar
@@ -71,7 +71,7 @@ URL:https://patv.se/match/tampa-bay-lightning-columbus-blue-jackets-7-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020502@patv.se
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T010000
 DTEND;TZID=Europe/Stockholm:20261211T040000
 SUMMARY:Tampa Bay Lightning – Boston Bruins 1–5
@@ -82,7 +82,7 @@ URL:https://patv.se/match/tampa-bay-lightning-boston-bruins-10-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020516@patv.se
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261212T213000
 DTEND;TZID=Europe/Stockholm:20261213T003000
 SUMMARY:Tampa Bay Lightning – Pittsburgh Penguins 1–2 efter straffar
@@ -94,7 +94,7 @@ URL:https://patv.se/match/tampa-bay-lightning-pittsburgh-penguins-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020530@patv.se
-DTSTAMP:20261214T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261214T020000
 DTEND;TZID=Europe/Stockholm:20261214T050000
 SUMMARY:St. Louis Blues – Tampa Bay Lightning 2–7
@@ -106,7 +106,7 @@ URL:https://patv.se/match/st-louis-blues-tampa-bay-lightning-13-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020540@patv.se
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261216T010000
 DTEND;TZID=Europe/Stockholm:20261216T040000
 SUMMARY:Pittsburgh Penguins – Tampa Bay Lightning 6–2
@@ -117,7 +117,7 @@ URL:https://patv.se/match/pittsburgh-penguins-tampa-bay-lightning-15-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020552@patv.se
-DTSTAMP:20261218T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261218T010000
 DTEND;TZID=Europe/Stockholm:20261218T040000
 SUMMARY:Tampa Bay Lightning – Calgary Flames 4–3 efter förlängning
@@ -128,7 +128,7 @@ URL:https://patv.se/match/tampa-bay-lightning-calgary-flames-17-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020570@patv.se
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261220T010000
 DTEND;TZID=Europe/Stockholm:20261220T040000
 SUMMARY:Toronto Maple Leafs – Tampa Bay Lightning 1–5
@@ -139,7 +139,7 @@ URL:https://patv.se/match/toronto-maple-leafs-tampa-bay-lightning-19-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020578@patv.se
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261220T230000
 DTEND;TZID=Europe/Stockholm:20261221T020000
 SUMMARY:Detroit Red Wings – Tampa Bay Lightning 4–1
@@ -151,7 +151,7 @@ URL:https://patv.se/match/detroit-red-wings-tampa-bay-lightning-20-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020590@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T010000
 DTEND;TZID=Europe/Stockholm:20261223T040000
 SUMMARY:Tampa Bay Lightning – St. Louis Blues 1–2 efter straffar
@@ -163,7 +163,7 @@ URL:https://patv.se/match/tampa-bay-lightning-st-louis-blues-22-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020601@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261227T000000
 DTEND;TZID=Europe/Stockholm:20261227T030000
 SUMMARY:Florida Panthers – Tampa Bay Lightning 4–1
@@ -174,7 +174,7 @@ URL:https://patv.se/match/florida-panthers-tampa-bay-lightning-26-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020623@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261229T010000
 DTEND;TZID=Europe/Stockholm:20261229T040000
 SUMMARY:Carolina Hurricanes – Tampa Bay Lightning (Viaplay)
@@ -197,7 +197,7 @@ URL:https://patv.se/match/tampa-bay-lightning-nashville-predators-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020644@patv.se
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261231T200000
 DTEND;TZID=Europe/Stockholm:20261231T230000
 SUMMARY:Tampa Bay Lightning – Montréal Canadiens (Viaplay eller Disney+?
@@ -209,7 +209,7 @@ URL:https://patv.se/match/tampa-bay-lightning-montreal-canadiens-31-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020657@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270103T010000
 DTEND;TZID=Europe/Stockholm:20270103T040000
 SUMMARY:Tampa Bay Lightning – Buffalo Sabres (Viaplay eller Disney+?)

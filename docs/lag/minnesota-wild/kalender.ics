@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nhl-2026020428@patv.se
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T200000
 DTEND;TZID=Europe/Stockholm:20261129T230000
 SUMMARY:Chicago Blackhawks – Minnesota Wild 3–2
@@ -37,7 +37,7 @@ URL:https://patv.se/match/chicago-blackhawks-minnesota-wild-29-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020443@patv.se
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T040000
 DTEND;TZID=Europe/Stockholm:20261202T070000
 SUMMARY:Anaheim Ducks – Minnesota Wild 4–5 efter förlängning
@@ -48,7 +48,7 @@ URL:https://patv.se/match/anaheim-ducks-minnesota-wild-1-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020459@patv.se
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T040000
 DTEND;TZID=Europe/Stockholm:20261204T070000
 SUMMARY:Los Angeles Kings – Minnesota Wild 3–5
@@ -60,7 +60,7 @@ URL:https://patv.se/match/los-angeles-kings-minnesota-wild-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020473@patv.se
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T020000
 DTEND;TZID=Europe/Stockholm:20261206T050000
 SUMMARY:Minnesota Wild – Philadelphia Flyers 2–1
@@ -71,7 +71,7 @@ URL:https://patv.se/match/minnesota-wild-philadelphia-flyers-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020494@patv.se
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261209T020000
 DTEND;TZID=Europe/Stockholm:20261209T050000
 SUMMARY:Minnesota Wild – Edmonton Oilers 1–5
@@ -83,7 +83,7 @@ URL:https://patv.se/match/minnesota-wild-edmonton-oilers-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020505@patv.se
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T010000
 DTEND;TZID=Europe/Stockholm:20261211T040000
 SUMMARY:Columbus Blue Jackets – Minnesota Wild 7–4
@@ -94,7 +94,7 @@ URL:https://patv.se/match/columbus-blue-jackets-minnesota-wild-10-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020517@patv.se
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261212T213000
 DTEND;TZID=Europe/Stockholm:20261213T003000
 SUMMARY:Minnesota Wild – Winnipeg Jets 3–1
@@ -106,7 +106,7 @@ URL:https://patv.se/match/minnesota-wild-winnipeg-jets-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020544@patv.se
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261216T020000
 DTEND;TZID=Europe/Stockholm:20261216T050000
 SUMMARY:Minnesota Wild – Toronto Maple Leafs 3–2 efter förlängning
@@ -118,7 +118,7 @@ URL:https://patv.se/match/minnesota-wild-toronto-maple-leafs-15-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020564@patv.se
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261219T020000
 DTEND;TZID=Europe/Stockholm:20261219T050000
 SUMMARY:Minnesota Wild – Anaheim Ducks 3–2
@@ -129,7 +129,7 @@ URL:https://patv.se/match/minnesota-wild-anaheim-ducks-18-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020573@patv.se
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261220T010000
 DTEND;TZID=Europe/Stockholm:20261220T040000
 SUMMARY:Minnesota Wild – Montréal Canadiens 3–4 efter förlängning
@@ -140,7 +140,7 @@ URL:https://patv.se/match/minnesota-wild-montreal-canadiens-19-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020598@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T020000
 DTEND;TZID=Europe/Stockholm:20261223T050000
 SUMMARY:Minnesota Wild – Los Angeles Kings 3–9
@@ -152,7 +152,7 @@ URL:https://patv.se/match/minnesota-wild-los-angeles-kings-22-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020608@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261227T010000
 DTEND;TZID=Europe/Stockholm:20261227T040000
 SUMMARY:Minnesota Wild – Winnipeg Jets 2–3
@@ -164,7 +164,7 @@ URL:https://patv.se/match/minnesota-wild-winnipeg-jets-26-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020619@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261228T200000
 DTEND;TZID=Europe/Stockholm:20261228T230000
 SUMMARY:Minnesota Wild – Vegas Golden Knights (Viaplay)

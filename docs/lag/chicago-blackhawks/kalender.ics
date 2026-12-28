@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nhl-2026020428@patv.se
-DTSTAMP:20261130T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T200000
 DTEND;TZID=Europe/Stockholm:20261129T230000
 SUMMARY:Chicago Blackhawks – Minnesota Wild 3–2
@@ -37,7 +37,7 @@ URL:https://patv.se/match/chicago-blackhawks-minnesota-wild-29-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020434@patv.se
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261201T013000
 DTEND;TZID=Europe/Stockholm:20261201T043000
 SUMMARY:Winnipeg Jets – Chicago Blackhawks 2–3
@@ -48,7 +48,7 @@ URL:https://patv.se/match/winnipeg-jets-chicago-blackhawks-30-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020454@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T020000
 DTEND;TZID=Europe/Stockholm:20261204T050000
 SUMMARY:Nashville Predators – Chicago Blackhawks 6–0
@@ -59,7 +59,7 @@ URL:https://patv.se/match/nashville-predators-chicago-blackhawks-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020461@patv.se
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T020000
 DTEND;TZID=Europe/Stockholm:20261205T050000
 SUMMARY:St. Louis Blues – Chicago Blackhawks 3–0
@@ -70,7 +70,7 @@ URL:https://patv.se/match/st-louis-blues-chicago-blackhawks-4-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020479@patv.se
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261207T010000
 DTEND;TZID=Europe/Stockholm:20261207T040000
 SUMMARY:Chicago Blackhawks – Edmonton Oilers 2–4
@@ -81,7 +81,7 @@ URL:https://patv.se/match/chicago-blackhawks-edmonton-oilers-6-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020489@patv.se
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261209T013000
 DTEND;TZID=Europe/Stockholm:20261209T043000
 SUMMARY:Pittsburgh Penguins – Chicago Blackhawks 5–3
@@ -92,7 +92,7 @@ URL:https://patv.se/match/pittsburgh-penguins-chicago-blackhawks-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020506@patv.se
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T010000
 DTEND;TZID=Europe/Stockholm:20261211T040000
 SUMMARY:Winnipeg Jets – Chicago Blackhawks 5–2
@@ -103,7 +103,7 @@ URL:https://patv.se/match/winnipeg-jets-chicago-blackhawks-10-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020522@patv.se
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261213T010000
 DTEND;TZID=Europe/Stockholm:20261213T040000
 SUMMARY:Chicago Blackhawks – Utah Mammoth 1–7
@@ -113,7 +113,7 @@ URL:https://patv.se/match/chicago-blackhawks-utah-mammoth-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020560@patv.se
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261218T190000
 DTEND;TZID=Europe/Stockholm:20261218T220000
 SUMMARY:Ottawa Senators – Chicago Blackhawks 1–5
@@ -124,7 +124,7 @@ URL:https://patv.se/match/ottawa-senators-chicago-blackhawks-18-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020577@patv.se
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261220T140000
 DTEND;TZID=Europe/Stockholm:20261220T170000
 SUMMARY:Chicago Blackhawks – Ottawa Senators 2–5

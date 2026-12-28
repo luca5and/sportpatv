@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nhl-2026020421@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
 DTEND;TZID=Europe/Stockholm:20261129T040000
 SUMMARY:Carolina Hurricanes – Ottawa Senators 3–2
@@ -37,7 +37,7 @@ URL:https://patv.se/match/carolina-hurricanes-ottawa-senators-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020430@patv.se
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261130T190000
 DTEND;TZID=Europe/Stockholm:20261130T220000
 SUMMARY:Nashville Predators – Ottawa Senators 2–3
@@ -49,7 +49,7 @@ URL:https://patv.se/match/nashville-predators-ottawa-senators-30-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020449@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T010000
 DTEND;TZID=Europe/Stockholm:20261204T040000
 SUMMARY:Ottawa Senators – New Jersey Devils 1–5
@@ -61,7 +61,7 @@ URL:https://patv.se/match/ottawa-senators-new-jersey-devils-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020469@patv.se
-DTSTAMP:20261206T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T010000
 DTEND;TZID=Europe/Stockholm:20261206T040000
 SUMMARY:Ottawa Senators – Tampa Bay Lightning 4–0
@@ -73,7 +73,7 @@ URL:https://patv.se/match/ottawa-senators-tampa-bay-lightning-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020478@patv.se
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261207T010000
 DTEND;TZID=Europe/Stockholm:20261207T040000
 SUMMARY:Montréal Canadiens – Ottawa Senators 1–2
@@ -85,7 +85,7 @@ URL:https://patv.se/match/montreal-canadiens-ottawa-senators-6-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020487@patv.se
-DTSTAMP:20261210T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261209T010000
 DTEND;TZID=Europe/Stockholm:20261209T040000
 SUMMARY:Ottawa Senators – Anaheim Ducks 6–1
@@ -97,7 +97,7 @@ URL:https://patv.se/match/ottawa-senators-anaheim-ducks-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020501@patv.se
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T010000
 DTEND;TZID=Europe/Stockholm:20261211T040000
 SUMMARY:Ottawa Senators – Vegas Golden Knights 5–2
@@ -109,7 +109,7 @@ URL:https://patv.se/match/ottawa-senators-vegas-golden-knights-10-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020520@patv.se
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261213T010000
 DTEND;TZID=Europe/Stockholm:20261213T040000
 SUMMARY:Ottawa Senators – Edmonton Oilers 0–1 efter förlängning
@@ -121,7 +121,7 @@ URL:https://patv.se/match/ottawa-senators-edmonton-oilers-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020531@patv.se
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261214T200000
 DTEND;TZID=Europe/Stockholm:20261214T230000
 SUMMARY:Ottawa Senators – Buffalo Sabres 3–4 efter förlängning
@@ -133,7 +133,7 @@ URL:https://patv.se/match/ottawa-senators-buffalo-sabres-14-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020560@patv.se
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261218T190000
 DTEND;TZID=Europe/Stockholm:20261218T220000
 SUMMARY:Ottawa Senators – Chicago Blackhawks 1–5
@@ -144,7 +144,7 @@ URL:https://patv.se/match/ottawa-senators-chicago-blackhawks-18-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020577@patv.se
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261220T140000
 DTEND;TZID=Europe/Stockholm:20261220T170000
 SUMMARY:Chicago Blackhawks – Ottawa Senators 2–5

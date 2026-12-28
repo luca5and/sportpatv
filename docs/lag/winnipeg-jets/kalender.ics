@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nhl-2026020418@patv.se
-DTSTAMP:20261129T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
 DTEND;TZID=Europe/Stockholm:20261129T040000
 SUMMARY:New Jersey Devils – Winnipeg Jets 2–1
@@ -37,7 +37,7 @@ URL:https://patv.se/match/new-jersey-devils-winnipeg-jets-28-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020434@patv.se
-DTSTAMP:20261201T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261201T013000
 DTEND;TZID=Europe/Stockholm:20261201T043000
 SUMMARY:Winnipeg Jets – Chicago Blackhawks 2–3
@@ -48,7 +48,7 @@ URL:https://patv.se/match/winnipeg-jets-chicago-blackhawks-30-nov/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020447@patv.se
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261203T033000
 DTEND;TZID=Europe/Stockholm:20261203T063000
 SUMMARY:Utah Mammoth – Winnipeg Jets 6–5 efter straffar
@@ -59,7 +59,7 @@ URL:https://patv.se/match/utah-mammoth-winnipeg-jets-2-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020472@patv.se
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T010000
 DTEND;TZID=Europe/Stockholm:20261206T040000
 SUMMARY:Vegas Golden Knights – Winnipeg Jets 3–2
@@ -70,7 +70,7 @@ URL:https://patv.se/match/vegas-golden-knights-winnipeg-jets-5-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020480@patv.se
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261207T020000
 DTEND;TZID=Europe/Stockholm:20261207T050000
 SUMMARY:Anaheim Ducks – Winnipeg Jets 4–3
@@ -81,7 +81,7 @@ URL:https://patv.se/match/anaheim-ducks-winnipeg-jets-6-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020492@patv.se
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261209T010000
 DTEND;TZID=Europe/Stockholm:20261209T040000
 SUMMARY:Winnipeg Jets – Philadelphia Flyers 4–3
@@ -92,7 +92,7 @@ URL:https://patv.se/match/winnipeg-jets-philadelphia-flyers-8-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020506@patv.se
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T010000
 DTEND;TZID=Europe/Stockholm:20261211T040000
 SUMMARY:Winnipeg Jets – Chicago Blackhawks 5–2
@@ -103,7 +103,7 @@ URL:https://patv.se/match/winnipeg-jets-chicago-blackhawks-10-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020517@patv.se
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261212T213000
 DTEND;TZID=Europe/Stockholm:20261213T003000
 SUMMARY:Minnesota Wild – Winnipeg Jets 3–1
@@ -115,7 +115,7 @@ URL:https://patv.se/match/minnesota-wild-winnipeg-jets-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020542@patv.se
-DTSTAMP:20261217T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261216T020000
 DTEND;TZID=Europe/Stockholm:20261216T050000
 SUMMARY:St. Louis Blues – Winnipeg Jets 1–2 efter straffar
@@ -127,7 +127,7 @@ URL:https://patv.se/match/st-louis-blues-winnipeg-jets-15-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020574@patv.se
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261220T010000
 DTEND;TZID=Europe/Stockholm:20261220T040000
 SUMMARY:Winnipeg Jets – Dallas Stars 4–2
@@ -138,7 +138,7 @@ URL:https://patv.se/match/winnipeg-jets-dallas-stars-19-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020580@patv.se
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261220T230000
 DTEND;TZID=Europe/Stockholm:20261221T020000
 SUMMARY:Winnipeg Jets – Dallas Stars 3–5
@@ -149,7 +149,7 @@ URL:https://patv.se/match/winnipeg-jets-dallas-stars-20-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020596@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T020000
 DTEND;TZID=Europe/Stockholm:20261223T050000
 SUMMARY:Nashville Predators – Winnipeg Jets 2–3 efter straffar
@@ -161,7 +161,7 @@ URL:https://patv.se/match/nashville-predators-winnipeg-jets-22-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020608@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261227T010000
 DTEND;TZID=Europe/Stockholm:20261227T040000
 SUMMARY:Minnesota Wild – Winnipeg Jets 2–3
@@ -173,7 +173,7 @@ URL:https://patv.se/match/minnesota-wild-winnipeg-jets-26-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020624@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261229T010000
 DTEND;TZID=Europe/Stockholm:20261229T040000
 SUMMARY:Winnipeg Jets – San Jose Sharks (Viaplay)

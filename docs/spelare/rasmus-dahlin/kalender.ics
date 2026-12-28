@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:nhl-2026020441@patv.se
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T020000
 DTEND;TZID=Europe/Stockholm:20261202T050000
 SUMMARY:Edmonton Oilers – Buffalo Sabres 3–2 efter straffar
@@ -37,7 +37,7 @@ URL:https://patv.se/match/edmonton-oilers-buffalo-sabres-1-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020455@patv.se
-DTSTAMP:20261204T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T020000
 DTEND;TZID=Europe/Stockholm:20261204T050000
 SUMMARY:Calgary Flames – Buffalo Sabres 0–4
@@ -48,7 +48,7 @@ URL:https://patv.se/match/calgary-flames-buffalo-sabres-3-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020462@patv.se
-DTSTAMP:20261205T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T030000
 DTEND;TZID=Europe/Stockholm:20261205T060000
 SUMMARY:Vancouver Canucks – Buffalo Sabres 4–6
@@ -60,7 +60,7 @@ URL:https://patv.se/match/vancouver-canucks-buffalo-sabres-4-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020481@patv.se
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261207T020000
 DTEND;TZID=Europe/Stockholm:20261207T050000
 SUMMARY:Seattle Kraken – Buffalo Sabres 5–3
@@ -71,7 +71,7 @@ URL:https://patv.se/match/seattle-kraken-buffalo-sabres-6-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020499@patv.se
-DTSTAMP:20261211T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261211T010000
 DTEND;TZID=Europe/Stockholm:20261211T040000
 SUMMARY:Buffalo Sabres – Edmonton Oilers 1–3
@@ -82,7 +82,7 @@ URL:https://patv.se/match/buffalo-sabres-edmonton-oilers-10-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020518@patv.se
-DTSTAMP:20261213T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261213T010000
 DTEND;TZID=Europe/Stockholm:20261213T040000
 SUMMARY:Buffalo Sabres – Anaheim Ducks 3–2 efter förlängning
@@ -93,7 +93,7 @@ URL:https://patv.se/match/buffalo-sabres-anaheim-ducks-12-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020531@patv.se
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261214T200000
 DTEND;TZID=Europe/Stockholm:20261214T230000
 SUMMARY:Ottawa Senators – Buffalo Sabres 3–4 efter förlängning
@@ -105,7 +105,7 @@ URL:https://patv.se/match/ottawa-senators-buffalo-sabres-14-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020537@patv.se
-DTSTAMP:20261216T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261216T010000
 DTEND;TZID=Europe/Stockholm:20261216T040000
 SUMMARY:Buffalo Sabres – Calgary Flames 4–3 efter förlängning
@@ -116,7 +116,7 @@ URL:https://patv.se/match/buffalo-sabres-calgary-flames-15-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020559@patv.se
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261219T013000
 DTEND;TZID=Europe/Stockholm:20261219T043000
 SUMMARY:Buffalo Sabres – Montréal Canadiens 4–3 efter förlängning
@@ -127,7 +127,7 @@ URL:https://patv.se/match/buffalo-sabres-montreal-canadiens-18-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020579@patv.se
-DTSTAMP:20261221T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261221T000000
 DTEND;TZID=Europe/Stockholm:20261221T030000
 SUMMARY:Buffalo Sabres – Los Angeles Kings 5–2
@@ -138,7 +138,7 @@ URL:https://patv.se/match/buffalo-sabres-los-angeles-kings-20-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020593@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261223T010000
 DTEND;TZID=Europe/Stockholm:20261223T040000
 SUMMARY:Pittsburgh Penguins – Buffalo Sabres 3–4
@@ -149,7 +149,7 @@ URL:https://patv.se/match/pittsburgh-penguins-buffalo-sabres-22-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020603@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261227T010000
 DTEND;TZID=Europe/Stockholm:20261227T040000
 SUMMARY:Buffalo Sabres – New Jersey Devils 5–1
@@ -160,7 +160,7 @@ URL:https://patv.se/match/buffalo-sabres-new-jersey-devils-26-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020620@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261229T010000
 DTEND;TZID=Europe/Stockholm:20261229T040000
 SUMMARY:Buffalo Sabres – Detroit Red Wings (Viaplay)
@@ -183,7 +183,7 @@ URL:https://patv.se/match/florida-panthers-buffalo-sabres-30-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020657@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270103T010000
 DTEND;TZID=Europe/Stockholm:20270103T040000
 SUMMARY:Tampa Bay Lightning – Buffalo Sabres (Viaplay eller Disney+?)
