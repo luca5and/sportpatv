@@ -859,8 +859,7 @@
       "service": "Prime Video",
       "channel": null,
       "source": "https://tvmatchen.nu/sport/fotboll/boxing-day-premier-league-2026",
-      "single_source": true,
-      "note": "En källa – visas som troligt.",
+      "source_2": "https://viaplay.se/sport/fotboll/premier-league (enda matchen i omgången som saknas i Viaplays tablå)",
       "competition": "PL",
       "matchday": 18,
       "checked": "2026-12-28"
@@ -909,6 +908,178 @@
       "source": "https://www.tv4play.se/kategorier/liga-portugal",
       "competition": "PPL",
       "matchday": 17,
+      "checked": "2026-12-28"
+    },
+    "560730": {
+      "title": "Brighton – Manchester United, PL omg 19",
+      "service": "Prime Video",
+      "channel": null,
+      "source": "https://www.tvmatchen.nu/sport/fotboll/sport-pa-tv-28-december-2026-3-januari-2027/",
+      "source_2": "https://viaplay.se/sport/fotboll/premier-league (enda matchen i omgången som saknas i Viaplays tablå)",
+      "competition": "PL",
+      "matchday": 19,
+      "checked": "2026-12-28"
+    },
+    "560716": {
+      "title": "Hull City AFC – Leeds United FC, PL omg 18",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 18,
+      "checked": "2026-12-28"
+    },
+    "560719": {
+      "title": "Tottenham Hotspur FC – Brighton & Hove Albion FC, PL omg 18",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 18,
+      "checked": "2026-12-28"
+    },
+    "560720": {
+      "title": "Everton FC – Manchester City FC, PL omg 18",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 18,
+      "checked": "2026-12-28"
+    },
+    "560712": {
+      "title": "Fulham FC – Arsenal FC, PL omg 18",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 18,
+      "checked": "2026-12-28"
+    },
+    "560713": {
+      "title": "Coventry City FC – Brentford FC, PL omg 18",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 18,
+      "checked": "2026-12-28"
+    },
+    "560715": {
+      "title": "Newcastle United FC – Nottingham Forest FC, PL omg 18",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 18,
+      "checked": "2026-12-28"
+    },
+    "560721": {
+      "title": "Crystal Palace FC – AFC Bournemouth, PL omg 18",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 18,
+      "checked": "2026-12-28"
+    },
+    "560718": {
+      "title": "Ipswich Town FC – Chelsea FC, PL omg 18",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 18,
+      "checked": "2026-12-28"
+    },
+    "560714": {
+      "title": "Aston Villa FC – Liverpool FC, PL omg 18",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 18,
+      "checked": "2026-12-28"
+    },
+    "560724": {
+      "title": "Leeds United FC – Everton FC, PL omg 19",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 19,
+      "checked": "2026-12-28"
+    },
+    "560726": {
+      "title": "Sunderland AFC – Hull City AFC, PL omg 19",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 19,
+      "checked": "2026-12-28"
+    },
+    "560723": {
+      "title": "Brentford FC – Crystal Palace FC, PL omg 19",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 19,
+      "checked": "2026-12-28"
+    },
+    "560729": {
+      "title": "Nottingham Forest FC – Fulham FC, PL omg 19",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 19,
+      "checked": "2026-12-28"
+    },
+    "560725": {
+      "title": "Arsenal FC – Ipswich Town FC, PL omg 19",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 19,
+      "checked": "2026-12-28"
+    },
+    "560727": {
+      "title": "Liverpool FC – Coventry City FC, PL omg 19",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 19,
+      "checked": "2026-12-28"
+    },
+    "560722": {
+      "title": "AFC Bournemouth – Aston Villa FC, PL omg 19",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 19,
+      "checked": "2026-12-28"
+    },
+    "560728": {
+      "title": "Chelsea FC – Newcastle United FC, PL omg 19",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 19,
+      "checked": "2026-12-28"
+    },
+    "560731": {
+      "title": "Manchester City FC – Tottenham Hotspur FC, PL omg 19",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 19,
       "checked": "2026-12-28"
     }
   }
