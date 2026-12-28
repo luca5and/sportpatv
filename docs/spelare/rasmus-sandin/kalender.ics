@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020406@patv.se
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Stockholm:20261127T210000
-DTEND;TZID=Europe/Stockholm:20261128T000000
-SUMMARY:Washington Capitals – Florida Panthers 2–3
-DESCRIPTION:NHL. Slutresultat 2–3. Svenskar: Rasmus Sandin\, Timothy Lilj
- egren\, Gustav Forsling\, Jacob Markstrom. https://patv.se/match/washingto
- n-capitals-florida-panthers-27-nov/
-URL:https://patv.se/match/washington-capitals-florida-panthers-27-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020422@patv.se
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
@@ -195,26 +184,25 @@ URL:https://patv.se/match/new-york-islanders-washington-capitals-30-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020645@patv.se
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261231T200000
 DTEND;TZID=Europe/Stockholm:20261231T230000
-SUMMARY:Columbus Blue Jackets – Washington Capitals (Viaplay eller Disney
- +?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Isac Lundeström\, Rasmus Sandin\, Timothy Liljegren. https://patv.se
- /match/columbus-blue-jackets-washington-capitals-31-dec/
+SUMMARY:Columbus Blue Jackets – Washington Capitals (Disney+)
+DESCRIPTION:NHL. TV i Sverige: Disney+ (bör sändas). Svenskar: Isac Lunde
+ ström\, Rasmus Sandin\, Timothy Liljegren. https://patv.se/match/columbus
+ -blue-jackets-washington-capitals-31-dec/
 URL:https://patv.se/match/columbus-blue-jackets-washington-capitals-31-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020658@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270103T010000
 DTEND;TZID=Europe/Stockholm:20270103T040000
-SUMMARY:Washington Capitals – Ottawa Senators (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Rasmus Sandin\, Timothy Liljegren\, André Burakovsky\, Fabian Zetter
- lund\, Linus Ullmark\, Samuel Ersson\, William Eklund. https://patv.se/mat
- ch/washington-capitals-ottawa-senators-2-jan/
+SUMMARY:Washington Capitals – Ottawa Senators (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Rasmus Sandin\, Timothy L
+ iljegren\, André Burakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel 
+ Ersson\, William Eklund. https://patv.se/match/washington-capitals-ottawa-
+ senators-2-jan/
 URL:https://patv.se/match/washington-capitals-ottawa-senators-2-jan/
 END:VEVENT
 END:VCALENDAR

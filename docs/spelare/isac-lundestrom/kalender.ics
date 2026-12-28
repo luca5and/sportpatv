@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020407@patv.se
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Stockholm:20261127T210000
-DTEND;TZID=Europe/Stockholm:20261128T000000
-SUMMARY:Columbus Blue Jackets – Detroit Red Wings 0–2
-DESCRIPTION:NHL. Slutresultat 0–2. Svenskar: Isac Lundeström\, Albert Jo
- hansson\, Andreas Englund\, Anton Johansson\, Lucas Raymond\, Viktor Arvid
- sson\, William Wallinder. https://patv.se/match/columbus-blue-jackets-detr
- oit-red-wings-27-nov/
-URL:https://patv.se/match/columbus-blue-jackets-detroit-red-wings-27-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020432@patv.se
 DTSTAMP:20261201T000000Z
 DTSTART;TZID=Europe/Stockholm:20261201T010000
@@ -192,37 +180,35 @@ URL:https://patv.se/match/columbus-blue-jackets-edmonton-oilers-27-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020626@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261230T010000
 DTEND;TZID=Europe/Stockholm:20261230T040000
-SUMMARY:Montréal Canadiens – Columbus Blue Jackets (Viaplay eller Disney
- +?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Oliver Kapanen\, Isac Lundeström. https://patv.se/match/montreal-can
- adiens-columbus-blue-jackets-29-dec/
+SUMMARY:Montréal Canadiens – Columbus Blue Jackets (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Oliver Kapanen\, Isac Lun
+ deström. https://patv.se/match/montreal-canadiens-columbus-blue-jackets-2
+ 9-dec/
 URL:https://patv.se/match/montreal-canadiens-columbus-blue-jackets-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020645@patv.se
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261231T200000
 DTEND;TZID=Europe/Stockholm:20261231T230000
-SUMMARY:Columbus Blue Jackets – Washington Capitals (Viaplay eller Disney
- +?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Isac Lundeström\, Rasmus Sandin\, Timothy Liljegren. https://patv.se
- /match/columbus-blue-jackets-washington-capitals-31-dec/
+SUMMARY:Columbus Blue Jackets – Washington Capitals (Disney+)
+DESCRIPTION:NHL. TV i Sverige: Disney+ (bör sändas). Svenskar: Isac Lunde
+ ström\, Rasmus Sandin\, Timothy Liljegren. https://patv.se/match/columbus
+ -blue-jackets-washington-capitals-31-dec/
 URL:https://patv.se/match/columbus-blue-jackets-washington-capitals-31-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020660@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270103T010000
 DTEND;TZID=Europe/Stockholm:20270103T040000
-SUMMARY:Columbus Blue Jackets – Boston Bruins (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Isac Lundeström\, Elias Lindholm\, Hampus Lindholm. https://patv.se/
- match/columbus-blue-jackets-boston-bruins-2-jan/
+SUMMARY:Columbus Blue Jackets – Boston Bruins (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Isac Lundeström\, Elias 
+ Lindholm\, Hampus Lindholm. https://patv.se/match/columbus-blue-jackets-bo
+ ston-bruins-2-jan/
 URL:https://patv.se/match/columbus-blue-jackets-boston-bruins-2-jan/
 END:VEVENT
 END:VCALENDAR

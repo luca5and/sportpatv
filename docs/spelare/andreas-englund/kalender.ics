@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020407@patv.se
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Stockholm:20261127T210000
-DTEND;TZID=Europe/Stockholm:20261128T000000
-SUMMARY:Columbus Blue Jackets – Detroit Red Wings 0–2
-DESCRIPTION:NHL. Slutresultat 0–2. Svenskar: Isac Lundeström\, Albert Jo
- hansson\, Andreas Englund\, Anton Johansson\, Lucas Raymond\, Viktor Arvid
- sson\, William Wallinder. https://patv.se/match/columbus-blue-jackets-detr
- oit-red-wings-27-nov/
-URL:https://patv.se/match/columbus-blue-jackets-detroit-red-wings-27-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020417@patv.se
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
@@ -175,35 +163,35 @@ URL:https://patv.se/match/calgary-flames-vancouver-canucks-26-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020632@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261230T020000
 DTEND;TZID=Europe/Stockholm:20261230T050000
-SUMMARY:Calgary Flames – San Jose Sharks (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Andreas Englund\, Mikael Backlund\, Alexander Wennberg\, Ivar Stenber
- g. https://patv.se/match/calgary-flames-san-jose-sharks-29-dec/
+SUMMARY:Calgary Flames – San Jose Sharks (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Andreas Englund\, Mikael 
+ Backlund\, Alexander Wennberg\, Ivar Stenberg. https://patv.se/match/calga
+ ry-flames-san-jose-sharks-29-dec/
 URL:https://patv.se/match/calgary-flames-san-jose-sharks-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020648@patv.se
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270101T020000
 DTEND;TZID=Europe/Stockholm:20270101T050000
-SUMMARY:Calgary Flames – Winnipeg Jets (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Andreas Englund\, Mikael Backlund\, Elias Salomonsson\, Isak Rosén\,
-  Viggo Björck. https://patv.se/match/calgary-flames-winnipeg-jets-31-dec/
+SUMMARY:Calgary Flames – Winnipeg Jets (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Andreas Englund\, Mikael 
+ Backlund\, Elias Salomonsson\, Isak Rosén\, Viggo Björck. https://patv.s
+ e/match/calgary-flames-winnipeg-jets-31-dec/
 URL:https://patv.se/match/calgary-flames-winnipeg-jets-31-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020662@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270103T010000
 DTEND;TZID=Europe/Stockholm:20270103T040000
-SUMMARY:Winnipeg Jets – Calgary Flames (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Elias Salomonsson\, Isak Rosén\, Viggo Björck\, Andreas Englund\, M
- ikael Backlund. https://patv.se/match/winnipeg-jets-calgary-flames-2-jan/
+SUMMARY:Winnipeg Jets – Calgary Flames (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Elias Salomonsson\, Isak 
+ Rosén\, Viggo Björck\, Andreas Englund\, Mikael Backlund. https://patv.s
+ e/match/winnipeg-jets-calgary-flames-2-jan/
 URL:https://patv.se/match/winnipeg-jets-calgary-flames-2-jan/
 END:VEVENT
 END:VCALENDAR

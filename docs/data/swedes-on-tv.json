@@ -1,402 +1,6 @@
 {
- "generated": "2026-12-27T15:51+00:00",
+ "generated": "2026-12-28T05:57+00:00",
  "events": [
-  {
-   "id": "560704",
-   "sport": "Fotboll",
-   "competition": "Premier League",
-   "start": "2026-12-27T19:00:00Z",
-   "title": "Crystal Palace – Arsenal",
-   "swedes": [
-    {
-     "name": "Viktor Gyökeres",
-     "team": "Arsenal",
-     "url": "https://sv.wikipedia.org/wiki/Viktor_Gy%C3%B6keres",
-     "page": "spelare/viktor-gyokeres/"
-    }
-   ],
-   "tv": {
-    "status": "likely",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://hurbra.se/premier-league-prime-video-2026-2027/",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Crystal Palace",
-     "page": "lag/crystal-palace/"
-    },
-    {
-     "name": "Arsenal",
-     "page": "lag/arsenal/"
-    }
-   ],
-   "page": "match/crystal-palace-arsenal-27-dec/"
-  },
-  {
-   "id": "nhl-2026020612",
-   "sport": "Ishockey",
-   "competition": "NHL",
-   "start": "2026-12-27T20:00:00Z",
-   "title": "Chicago Blackhawks – Philadelphia Flyers",
-   "swedes": [
-    {
-     "name": "Anton Frondell",
-     "team": "Blackhawks",
-     "url": "https://sv.wikipedia.org/wiki/Anton_Frondell",
-     "page": "spelare/anton-frondell/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Disney+",
-    "channel": null,
-    "source": "https://www.disneyplus.com/sv-se",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Chicago Blackhawks",
-     "page": "lag/chicago-blackhawks/"
-    },
-    {
-     "name": "Philadelphia Flyers",
-     "page": "lag/philadelphia-flyers/"
-    }
-   ],
-   "page": "match/chicago-blackhawks-philadelphia-flyers-27-dec/"
-  },
-  {
-   "id": "nhl-2026020614",
-   "sport": "Ishockey",
-   "competition": "NHL",
-   "start": "2026-12-27T22:00:00Z",
-   "title": "St. Louis Blues – New York Rangers",
-   "swedes": [
-    {
-     "name": "Jonatan Berggren",
-     "team": "Blues",
-     "url": "https://sv.wikipedia.org/wiki/Jonatan_Berggren",
-     "page": "spelare/jonatan-berggren/"
-    },
-    {
-     "name": "Otto Stenberg",
-     "team": "Blues",
-     "url": "https://sv.wikipedia.org/wiki/Otto_Stenberg",
-     "page": "spelare/otto-stenberg/"
-    },
-    {
-     "name": "Philip Broberg",
-     "team": "Blues",
-     "url": "https://sv.wikipedia.org/wiki/Philip_Broberg",
-     "page": "spelare/philip-broberg/"
-    },
-    {
-     "name": "Marcus Pettersson",
-     "team": "Rangers",
-     "url": "https://sv.wikipedia.org/wiki/Marcus_Pettersson",
-     "page": "spelare/marcus-pettersson/"
-    },
-    {
-     "name": "Mika Zibanejad",
-     "team": "Rangers",
-     "url": "https://sv.wikipedia.org/wiki/Mika_Zibanejad",
-     "page": "spelare/mika-zibanejad/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://viaplay.se/sport/ishockey/nhl",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "St. Louis Blues",
-     "page": "lag/st-louis-blues/"
-    },
-    {
-     "name": "New York Rangers",
-     "page": "lag/new-york-rangers/"
-    }
-   ],
-   "page": "match/st-louis-blues-new-york-rangers-27-dec/"
-  },
-  {
-   "id": "nhl-2026020613",
-   "sport": "Ishockey",
-   "competition": "NHL",
-   "start": "2026-12-27T23:00:00Z",
-   "title": "Columbus Blue Jackets – Edmonton Oilers",
-   "swedes": [
-    {
-     "name": "Isac Lundeström",
-     "team": "Blue Jackets",
-     "url": "https://sv.wikipedia.org/wiki/Isac_Lundestr%C3%B6m",
-     "page": "spelare/isac-lundestrom/"
-    },
-    {
-     "name": "Filip Hållander",
-     "team": "Oilers",
-     "url": "https://sv.wikipedia.org/wiki/Filip_H%C3%A5llander",
-     "page": "spelare/filip-hallander/"
-    },
-    {
-     "name": "Mattias Ekholm",
-     "team": "Oilers",
-     "url": "https://sv.wikipedia.org/wiki/Mattias_Ekholm",
-     "page": "spelare/mattias-ekholm/"
-    },
-    {
-     "name": "Mattias Janmark",
-     "team": "Oilers",
-     "url": "https://sv.wikipedia.org/wiki/Mattias_Janmark",
-     "page": "spelare/mattias-janmark/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://viaplay.se/sport/ishockey/nhl",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Columbus Blue Jackets",
-     "page": "lag/columbus-blue-jackets/"
-    },
-    {
-     "name": "Edmonton Oilers",
-     "page": "lag/edmonton-oilers/"
-    }
-   ],
-   "page": "match/columbus-blue-jackets-edmonton-oilers-27-dec/"
-  },
-  {
-   "id": "nhl-2026020615",
-   "sport": "Ishockey",
-   "competition": "NHL",
-   "start": "2026-12-28T00:00:00Z",
-   "title": "Montréal Canadiens – Dallas Stars",
-   "swedes": [
-    {
-     "name": "Oliver Kapanen",
-     "team": "Canadiens",
-     "url": null,
-     "page": "spelare/oliver-kapanen/"
-    },
-    {
-     "name": "Nils Lundkvist",
-     "team": "Stars",
-     "url": "https://sv.wikipedia.org/wiki/Nils_Lundkvist",
-     "page": "spelare/nils-lundkvist/"
-    },
-    {
-     "name": "Oskar Bäck",
-     "team": "Stars",
-     "url": "https://sv.wikipedia.org/wiki/Oskar_B%C3%A4ck",
-     "page": "spelare/oskar-back/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Disney+",
-    "channel": null,
-    "source": "https://www.disneyplus.com/sv-se",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Montréal Canadiens",
-     "page": "lag/montreal-canadiens/"
-    },
-    {
-     "name": "Dallas Stars",
-     "page": "lag/dallas-stars/"
-    }
-   ],
-   "page": "match/montreal-canadiens-dallas-stars-27-dec/"
-  },
-  {
-   "id": "nhl-2026020616",
-   "sport": "Ishockey",
-   "competition": "NHL",
-   "start": "2026-12-28T00:00:00Z",
-   "title": "New Jersey Devils – Boston Bruins",
-   "swedes": [
-    {
-     "name": "Jesper Boqvist",
-     "team": "Devils",
-     "url": "https://sv.wikipedia.org/wiki/Jesper_Boqvist",
-     "page": "spelare/jesper-boqvist/"
-    },
-    {
-     "name": "Jesper Bratt",
-     "team": "Devils",
-     "url": "https://sv.wikipedia.org/wiki/Jesper_Bratt",
-     "page": "spelare/jesper-bratt/"
-    },
-    {
-     "name": "Elias Lindholm",
-     "team": "Bruins",
-     "url": "https://sv.wikipedia.org/wiki/Elias_Lindholm",
-     "page": "spelare/elias-lindholm/"
-    },
-    {
-     "name": "Hampus Lindholm",
-     "team": "Bruins",
-     "url": "https://sv.wikipedia.org/wiki/Hampus_Lindholm",
-     "page": "spelare/hampus-lindholm/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://viaplay.se/sport/ishockey/nhl",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "New Jersey Devils",
-     "page": "lag/new-jersey-devils/"
-    },
-    {
-     "name": "Boston Bruins",
-     "page": "lag/boston-bruins/"
-    }
-   ],
-   "page": "match/new-jersey-devils-boston-bruins-27-dec/"
-  },
-  {
-   "id": "nhl-2026020617",
-   "sport": "Ishockey",
-   "competition": "NHL",
-   "start": "2026-12-28T00:00:00Z",
-   "title": "New York Islanders – Ottawa Senators",
-   "swedes": [
-    {
-     "name": "Emil Heineman",
-     "team": "Islanders",
-     "url": "https://sv.wikipedia.org/wiki/Emil_Heineman",
-     "page": "spelare/emil-heineman/"
-    },
-    {
-     "name": "Pierre Engvall",
-     "team": "Islanders",
-     "url": "https://sv.wikipedia.org/wiki/Pierre_Engvall",
-     "page": "spelare/pierre-engvall/"
-    },
-    {
-     "name": "Simon Holmström",
-     "team": "Islanders",
-     "url": "https://sv.wikipedia.org/wiki/Simon_Holmstr%C3%B6m",
-     "page": "spelare/simon-holmstrom/"
-    },
-    {
-     "name": "Victor Eklund",
-     "team": "Islanders",
-     "url": "https://sv.wikipedia.org/wiki/Victor_Eklund",
-     "page": "spelare/victor-eklund/"
-    },
-    {
-     "name": "André Burakovsky",
-     "team": "Senators",
-     "url": "https://sv.wikipedia.org/wiki/Andr%C3%A9_Burakovsky",
-     "page": "spelare/andre-burakovsky/"
-    },
-    {
-     "name": "Fabian Zetterlund",
-     "team": "Senators",
-     "url": "https://sv.wikipedia.org/wiki/Fabian_Zetterlund",
-     "page": "spelare/fabian-zetterlund/"
-    },
-    {
-     "name": "Linus Ullmark",
-     "team": "Senators",
-     "url": "https://sv.wikipedia.org/wiki/Linus_Ullmark",
-     "page": "spelare/linus-ullmark/"
-    },
-    {
-     "name": "Samuel Ersson",
-     "team": "Senators",
-     "url": "https://sv.wikipedia.org/wiki/Samuel_Ersson",
-     "page": "spelare/samuel-ersson/"
-    },
-    {
-     "name": "William Eklund",
-     "team": "Senators",
-     "url": "https://sv.wikipedia.org/wiki/William_Eklund",
-     "page": "spelare/william-eklund/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://viaplay.se/sport/ishockey/nhl",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "New York Islanders",
-     "page": "lag/new-york-islanders/"
-    },
-    {
-     "name": "Ottawa Senators",
-     "page": "lag/ottawa-senators/"
-    }
-   ],
-   "page": "match/new-york-islanders-ottawa-senators-27-dec/"
-  },
-  {
-   "id": "nhl-2026020618",
-   "sport": "Ishockey",
-   "competition": "NHL",
-   "start": "2026-12-28T01:00:00Z",
-   "title": "Anaheim Ducks – Colorado Avalanche",
-   "swedes": [
-    {
-     "name": "Anton Wahlberg",
-     "team": "Ducks",
-     "url": "https://sv.wikipedia.org/wiki/Anton_Wahlberg_(ishockeyspelare)",
-     "page": "spelare/anton-wahlberg/"
-    },
-    {
-     "name": "Leo Carlsson",
-     "team": "Ducks",
-     "url": "https://sv.wikipedia.org/wiki/Leo_Carlsson",
-     "page": "spelare/leo-carlsson/"
-    },
-    {
-     "name": "Gabriel Landeskog",
-     "team": "Avalanche",
-     "url": "https://sv.wikipedia.org/wiki/Gabriel_Landeskog",
-     "page": "spelare/gabriel-landeskog/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://viaplay.se/sport/ishockey/nhl",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Anaheim Ducks",
-     "page": "lag/anaheim-ducks/"
-    },
-    {
-     "name": "Colorado Avalanche",
-     "page": "lag/colorado-avalanche/"
-    }
-   ],
-   "page": "match/anaheim-ducks-colorado-avalanche-27-dec/"
-  },
   {
    "id": "567399",
    "sport": "Fotboll",
@@ -1196,12 +800,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
-    "channel": null,
-    "source": null,
-    "note": "TV4 Play visar 3 utvalda matcher per omgång",
-    "label": null
+    "status": "likely",
+    "service": "TV4 Play",
+    "channel": "TV4 Fotboll",
+    "source": "https://www.tvsporten.nu/match/benfica-sporting-cp-1922487",
+    "note": "Troligt – en källa, ej dubbelkontrollerat"
    },
    "teams": [
     {
@@ -1236,12 +839,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -1312,12 +914,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -1382,12 +983,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -1434,12 +1034,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -1504,12 +1103,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -1556,12 +1154,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -1608,12 +1205,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -1660,12 +1256,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -1706,12 +1301,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -1740,12 +1334,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -1792,12 +1385,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -1872,12 +1464,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "likely",
+    "service": "Prime Video",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Prime Video"
+    "source": "https://tvmatchen.nu/sport/fotboll/boxing-day-premier-league-2026",
+    "note": "Troligt – en källa, ej dubbelkontrollerat"
    },
    "teams": [
     {
@@ -2062,12 +1653,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -2120,12 +1710,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -2190,12 +1779,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -2254,12 +1842,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -2300,12 +1887,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "likely",
+    "service": "Disney+",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://www.tvmatchen.nu/match/columbus-blue-jackets-washington-capitals-1976205",
+    "note": "Troligt – en källa, ej dubbelkontrollerat"
    },
    "teams": [
     {
@@ -2446,12 +2032,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -2562,12 +2147,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -2660,12 +2244,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -2712,12 +2295,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -2980,12 +2562,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Disney+",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://www.disneyplus.com/sv-se",
+    "note": null
    },
    "teams": [
     {
@@ -3026,12 +2607,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -3112,12 +2692,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -3152,12 +2731,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -3228,12 +2806,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -3789,12 +3366,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -3835,12 +3411,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -3905,12 +3480,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -3957,12 +3531,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -4085,12 +3658,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -4143,12 +3715,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -4189,12 +3760,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -4253,12 +3823,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -4311,12 +3880,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -4381,12 +3949,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {
@@ -4433,12 +4000,11 @@
     }
    ],
    "tv": {
-    "status": "unknown",
-    "service": null,
+    "status": "confirmed",
+    "service": "Viaplay",
     "channel": null,
-    "source": null,
-    "note": "Kolla närmare matchen",
-    "label": "Viaplay eller Disney+"
+    "source": "https://viaplay.se/sport/ishockey/nhl",
+    "note": null
    },
    "teams": [
     {

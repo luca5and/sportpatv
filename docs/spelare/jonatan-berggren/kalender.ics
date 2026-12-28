@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020403@patv.se
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Stockholm:20261127T200000
-DTEND;TZID=Europe/Stockholm:20261127T230000
-SUMMARY:St. Louis Blues – Dallas Stars 5–3
-DESCRIPTION:NHL. Slutresultat 5–3. Svenskar: Calle Rosen\, Jonatan Berggr
- en\, Otto Stenberg\, Philip Broberg\, Nils Lundkvist\, Oskar Bäck. https:
- //patv.se/match/st-louis-blues-dallas-stars-27-nov/
-URL:https://patv.se/match/st-louis-blues-dallas-stars-27-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020422@patv.se
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T010000
@@ -195,37 +184,36 @@ URL:https://patv.se/match/st-louis-blues-new-york-rangers-27-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020633@patv.se
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261230T030000
 DTEND;TZID=Europe/Stockholm:20261230T060000
-SUMMARY:Colorado Avalanche – St. Louis Blues (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Gabriel Landeskog\, Jonatan Berggren\, Otto Stenberg\, Philip Broberg
- . https://patv.se/match/colorado-avalanche-st-louis-blues-29-dec/
+SUMMARY:Colorado Avalanche – St. Louis Blues (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Gabriel Landeskog\, Jonat
+ an Berggren\, Otto Stenberg\, Philip Broberg. https://patv.se/match/colora
+ do-avalanche-st-louis-blues-29-dec/
 URL:https://patv.se/match/colorado-avalanche-st-louis-blues-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020646@patv.se
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261231T210000
 DTEND;TZID=Europe/Stockholm:20270101T000000
-SUMMARY:Vegas Golden Knights – St. Louis Blues (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Rasmus Andersson\, Victor Olofsson\, William Karlsson\, Jonatan Bergg
- ren\, Otto Stenberg\, Philip Broberg. https://patv.se/match/vegas-golden-k
- nights-st-louis-blues-31-dec/
+SUMMARY:Vegas Golden Knights – St. Louis Blues (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Rasmus Andersson\, Victor
+  Olofsson\, William Karlsson\, Jonatan Berggren\, Otto Stenberg\, Philip B
+ roberg. https://patv.se/match/vegas-golden-knights-st-louis-blues-31-dec/
 URL:https://patv.se/match/vegas-golden-knights-st-louis-blues-31-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020661@patv.se
-DTSTAMP:20261227T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270103T010000
 DTEND;TZID=Europe/Stockholm:20270103T040000
-SUMMARY:Minnesota Wild – St. Louis Blues (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Filip Gustavsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin
- \, Jonatan Berggren\, Otto Stenberg\, Philip Broberg. https://patv.se/matc
- h/minnesota-wild-st-louis-blues-2-jan/
+SUMMARY:Minnesota Wild – St. Louis Blues (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Filip Gustavsson\, Jesper
+  Wallstedt\, Joel Eriksson Ek\, Jonas Brodin\, Jonatan Berggren\, Otto Ste
+ nberg\, Philip Broberg. https://patv.se/match/minnesota-wild-st-louis-blue
+ s-2-jan/
 URL:https://patv.se/match/minnesota-wild-st-louis-blues-2-jan/
 END:VEVENT
 END:VCALENDAR

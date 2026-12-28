@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020406@patv.se
-DTSTAMP:20261128T000000Z
-DTSTART;TZID=Europe/Stockholm:20261127T210000
-DTEND;TZID=Europe/Stockholm:20261128T000000
-SUMMARY:Washington Capitals – Florida Panthers 2–3
-DESCRIPTION:NHL. Slutresultat 2–3. Svenskar: Rasmus Sandin\, Timothy Lilj
- egren\, Gustav Forsling\, Jacob Markstrom. https://patv.se/match/washingto
- n-capitals-florida-panthers-27-nov/
-URL:https://patv.se/match/washington-capitals-florida-panthers-27-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020416@patv.se
 DTSTAMP:20261129T000000Z
 DTSTART;TZID=Europe/Stockholm:20261129T000000
@@ -181,25 +170,24 @@ URL:https://patv.se/match/florida-panthers-nashville-predators-28-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020638@patv.se
-DTSTAMP:20261224T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261231T010000
 DTEND;TZID=Europe/Stockholm:20261231T040000
-SUMMARY:Florida Panthers – Buffalo Sabres (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Gustav Forsling\, Jacob Markström\, Noah Östlund\, Rasmus Dahlin. h
- ttps://patv.se/match/florida-panthers-buffalo-sabres-30-dec/
+SUMMARY:Florida Panthers – Buffalo Sabres (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Gustav Forsling\, Jacob M
+ arkström\, Noah Östlund\, Rasmus Dahlin. https://patv.se/match/florida-p
+ anthers-buffalo-sabres-30-dec/
 URL:https://patv.se/match/florida-panthers-buffalo-sabres-30-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020650@patv.se
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20270101T200000
 DTEND;TZID=Europe/Stockholm:20270101T230000
-SUMMARY:Nashville Predators – Florida Panthers (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils Höglander\, Gust
- av Forsling\, Jacob Markström. https://patv.se/match/nashville-predators-
- florida-panthers-1-jan/
+SUMMARY:Nashville Predators – Florida Panthers (Disney+)
+DESCRIPTION:NHL. TV i Sverige: Disney+. Svenskar: Adam Edström\, Adam Wils
+ by\, Filip Forsberg\, Nils Höglander\, Gustav Forsling\, Jacob Markström
+ . https://patv.se/match/nashville-predators-florida-panthers-1-jan/
 URL:https://patv.se/match/nashville-predators-florida-panthers-1-jan/
 END:VEVENT
 BEGIN:VEVENT
