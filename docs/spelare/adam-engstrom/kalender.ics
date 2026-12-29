@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020415@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261128T220000
-DTEND;TZID=Europe/Stockholm:20261129T010000
-SUMMARY:Vegas Golden Knights – Montréal Canadiens 6–2
-DESCRIPTION:NHL. Slutresultat 6–2. Svenskar: Rasmus Andersson\, Victor Ol
- ofsson\, William Karlsson\, Adam Engstrom\, Oliver Kapanen. https://patv.s
- e/match/vegas-golden-knights-montreal-canadiens-28-nov/
-URL:https://patv.se/match/vegas-golden-knights-montreal-canadiens-28-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020435@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261201T033000

@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020418@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T010000
-DTEND;TZID=Europe/Stockholm:20261129T040000
-SUMMARY:New Jersey Devils – Winnipeg Jets 2–1
-DESCRIPTION:NHL. Slutresultat 2–1. Svenskar: Jesper Boqvist\, Jesper Brat
- t\, Elias Salomonsson\, Isak Rosen\, Viggo Björck. https://patv.se/match/
- new-jersey-devils-winnipeg-jets-28-nov/
-URL:https://patv.se/match/new-jersey-devils-winnipeg-jets-28-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020437@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T013000
@@ -212,5 +201,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Adrian Kempe\, Andre Lee\
  , Anton Forsberg\, Erik Gustafsson\, Jesper Boqvist\, Jesper Bratt. https:
  //patv.se/match/los-angeles-kings-new-jersey-devils-2-jan/
 URL:https://patv.se/match/los-angeles-kings-new-jersey-devils-2-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020680@patv.se
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Europe/Stockholm:20270105T040000
+DTEND;TZID=Europe/Stockholm:20270105T070000
+SUMMARY:San Jose Sharks – New Jersey Devils (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Alexander Wennberg\, Ivar Stenberg\, Jesper Boqvist\, Jesper Bratt. h
+ ttps://patv.se/match/san-jose-sharks-new-jersey-devils-4-jan/
+URL:https://patv.se/match/san-jose-sharks-new-jersey-devils-4-jan/
 END:VEVENT
 END:VCALENDAR

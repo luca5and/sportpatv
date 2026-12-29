@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020421@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T010000
-DTEND;TZID=Europe/Stockholm:20261129T040000
-SUMMARY:Carolina Hurricanes – Ottawa Senators 3–2
-DESCRIPTION:NHL. Slutresultat 3–2. Svenskar: Andre Burakovsky\, Fabian Ze
- tterlund\, Linus Ullmark\, Samuel Ersson\, William Eklund. https://patv.se
- /match/carolina-hurricanes-ottawa-senators-28-nov/
-URL:https://patv.se/match/carolina-hurricanes-ottawa-senators-28-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020430@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261130T190000

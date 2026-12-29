@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020416@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T000000
-DTEND;TZID=Europe/Stockholm:20261129T030000
-SUMMARY:Florida Panthers – Tampa Bay Lightning 1–2
-DESCRIPTION:NHL. Slutresultat 1–2. Svenskar: Gustav Forsling\, Jacob Mark
- strom\, Dennis Hildeby\, Pontus Holmberg\, Victor Hedman. https://patv.se/
- match/florida-panthers-tampa-bay-lightning-28-nov/
-URL:https://patv.se/match/florida-panthers-tampa-bay-lightning-28-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020438@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T010000
@@ -159,13 +148,14 @@ URL:https://patv.se/match/florida-panthers-tampa-bay-lightning-26-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020621@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;TZID=Europe/Stockholm:20261229T010000
 DTEND;TZID=Europe/Stockholm:20261229T040000
-SUMMARY:Florida Panthers – Nashville Predators (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Gustav Forsling\, Jacob M
- arkström\, Adam Edström\, Adam Wilsby\, Filip Forsberg\, Nils Höglander
- . https://patv.se/match/florida-panthers-nashville-predators-28-dec/
+SUMMARY:Florida Panthers – Nashville Predators 3–2 efter förlängning
+DESCRIPTION:NHL. Slutresultat 3–2 efter förlängning. Svenskar: Gustav F
+ orsling\, Jacob Markstrom\, Adam Edstrom\, Adam Wilsby\, Filip Forsberg\, 
+ Nils Hoglander. https://patv.se/match/florida-panthers-nashville-predators
+ -28-dec/
 URL:https://patv.se/match/florida-panthers-nashville-predators-28-dec/
 END:VEVENT
 BEGIN:VEVENT

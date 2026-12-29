@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020427@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T040000
-DTEND;TZID=Europe/Stockholm:20261129T070000
-SUMMARY:Seattle Kraken – Edmonton Oilers 2–3 efter förlängning
-DESCRIPTION:NHL. Slutresultat 2–3 efter förlängning. Svenskar: Adam Lar
- sson\, Filip Hallander\, Mattias Ekholm\, Mattias Janmark. https://patv.se
- /match/seattle-kraken-edmonton-oilers-28-nov/
-URL:https://patv.se/match/seattle-kraken-edmonton-oilers-28-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020441@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T020000
@@ -160,13 +149,13 @@ URL:https://patv.se/match/columbus-blue-jackets-edmonton-oilers-27-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020622@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;TZID=Europe/Stockholm:20261229T010000
 DTEND;TZID=Europe/Stockholm:20261229T040000
-SUMMARY:Washington Capitals – Edmonton Oilers (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Rasmus Sandin\, Timothy L
- iljegren\, Filip Hållander\, Mattias Ekholm\, Mattias Janmark. https://pa
- tv.se/match/washington-capitals-edmonton-oilers-28-dec/
+SUMMARY:Washington Capitals – Edmonton Oilers 4–2
+DESCRIPTION:NHL. Slutresultat 4–2. Svenskar: Rasmus Sandin\, Timothy Lilj
+ egren\, Filip Hallander\, Mattias Ekholm\, Mattias Janmark. https://patv.s
+ e/match/washington-capitals-edmonton-oilers-28-dec/
 URL:https://patv.se/match/washington-capitals-edmonton-oilers-28-dec/
 END:VEVENT
 BEGIN:VEVENT

@@ -176,4 +176,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Nils Lundkvist\, Oskar B
  ks-2-jan/
 URL:https://patv.se/match/dallas-stars-chicago-blackhawks-2-jan/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020675@patv.se
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Europe/Stockholm:20270105T013000
+DTEND;TZID=Europe/Stockholm:20270105T043000
+SUMMARY:Montréal Canadiens – Chicago Blackhawks (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Oliver Kapanen\, Anton Frondell. https://patv.se/match/montreal-canad
+ iens-chicago-blackhawks-4-jan/
+URL:https://patv.se/match/montreal-canadiens-chicago-blackhawks-4-jan/
+END:VEVENT
 END:VCALENDAR

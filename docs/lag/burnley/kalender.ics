@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:561967@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261128T160000
-DTEND;TZID=Europe/Stockholm:20261128T180000
-SUMMARY:Millwall – Burnley 0–1
-DESCRIPTION:Championship. Slutresultat 0–1. Svenskar: Hjalmar Ekdal. http
- s://patv.se/match/millwall-burnley-28-nov/
-URL:https://patv.se/match/millwall-burnley-28-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:561987@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T130000

@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020422@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T010000
-DTEND;TZID=Europe/Stockholm:20261129T040000
-SUMMARY:St. Louis Blues – Washington Capitals 1–4
-DESCRIPTION:NHL. Slutresultat 1–4. Svenskar: Calle Rosen\, Jonatan Berggr
- en\, Otto Stenberg\, Philip Broberg\, Rasmus Sandin\, Timothy Liljegren. h
- ttps://patv.se/match/st-louis-blues-washington-capitals-28-nov/
-URL:https://patv.se/match/st-louis-blues-washington-capitals-28-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020477@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T230000

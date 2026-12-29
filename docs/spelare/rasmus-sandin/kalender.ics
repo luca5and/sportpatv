@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020422@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T010000
-DTEND;TZID=Europe/Stockholm:20261129T040000
-SUMMARY:St. Louis Blues – Washington Capitals 1–4
-DESCRIPTION:NHL. Slutresultat 1–4. Svenskar: Calle Rosen\, Jonatan Berggr
- en\, Otto Stenberg\, Philip Broberg\, Rasmus Sandin\, Timothy Liljegren. h
- ttps://patv.se/match/st-louis-blues-washington-capitals-28-nov/
-URL:https://patv.se/match/st-louis-blues-washington-capitals-28-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020439@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T010000
@@ -161,13 +150,13 @@ URL:https://patv.se/match/washington-capitals-columbus-blue-jackets-26-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020622@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;TZID=Europe/Stockholm:20261229T010000
 DTEND;TZID=Europe/Stockholm:20261229T040000
-SUMMARY:Washington Capitals – Edmonton Oilers (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Rasmus Sandin\, Timothy L
- iljegren\, Filip Hållander\, Mattias Ekholm\, Mattias Janmark. https://pa
- tv.se/match/washington-capitals-edmonton-oilers-28-dec/
+SUMMARY:Washington Capitals – Edmonton Oilers 4–2
+DESCRIPTION:NHL. Slutresultat 4–2. Svenskar: Rasmus Sandin\, Timothy Lilj
+ egren\, Filip Hallander\, Mattias Ekholm\, Mattias Janmark. https://patv.s
+ e/match/washington-capitals-edmonton-oilers-28-dec/
 URL:https://patv.se/match/washington-capitals-edmonton-oilers-28-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -204,5 +193,18 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Rasmus Sandin\, Timothy L
  Ersson\, William Eklund. https://patv.se/match/washington-capitals-ottawa-
  senators-2-jan/
 URL:https://patv.se/match/washington-capitals-ottawa-senators-2-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020676@patv.se
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Europe/Stockholm:20270105T013000
+DTEND;TZID=Europe/Stockholm:20270105T043000
+SUMMARY:Washington Capitals – Toronto Maple Leafs (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Rasmus Sandin\, Timothy Liljegren\, Oliver Ekman Larsson\, William Ny
+ lander. https://patv.se/match/washington-capitals-toronto-maple-leafs-4-ja
+ n/
+URL:https://patv.se/match/washington-capitals-toronto-maple-leafs-4-jan/
 END:VEVENT
 END:VCALENDAR

@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020424@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T020000
-DTEND;TZID=Europe/Stockholm:20261129T050000
-SUMMARY:Dallas Stars – Utah Mammoth 7–4
-DESCRIPTION:NHL. Slutresultat 7–4. Svenskar: Nils Lundkvist\, Oskar Bäck
- \, Kevin Stenlund. https://patv.se/match/dallas-stars-utah-mammoth-28-nov/
-URL:https://patv.se/match/dallas-stars-utah-mammoth-28-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020442@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T034000
@@ -187,5 +177,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Nils Lundkvist\, Oskar B
  äck\, Anton Frondell. https://patv.se/match/dallas-stars-chicago-blackhaw
  ks-2-jan/
 URL:https://patv.se/match/dallas-stars-chicago-blackhawks-2-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020677@patv.se
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Europe/Stockholm:20270105T020000
+DTEND;TZID=Europe/Stockholm:20270105T050000
+SUMMARY:Dallas Stars – Detroit Red Wings (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Nils Lundkvist\, Oskar Bäck\, Albert Johansson\, Anton Johansson\, L
+ ucas Raymond\, Simon Edvinsson\, Viktor Arvidsson\, William Wallinder. htt
+ ps://patv.se/match/dallas-stars-detroit-red-wings-4-jan/
+URL:https://patv.se/match/dallas-stars-detroit-red-wings-4-jan/
 END:VEVENT
 END:VCALENDAR

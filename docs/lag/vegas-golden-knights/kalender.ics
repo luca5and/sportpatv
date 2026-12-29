@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020415@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261128T220000
-DTEND;TZID=Europe/Stockholm:20261129T010000
-SUMMARY:Vegas Golden Knights – Montréal Canadiens 6–2
-DESCRIPTION:NHL. Slutresultat 6–2. Svenskar: Rasmus Andersson\, Victor Ol
- ofsson\, William Karlsson\, Adam Engstrom\, Oliver Kapanen. https://patv.s
- e/match/vegas-golden-knights-montreal-canadiens-28-nov/
-URL:https://patv.se/match/vegas-golden-knights-montreal-canadiens-28-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020444@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T040000
@@ -164,14 +153,14 @@ URL:https://patv.se/match/san-jose-sharks-vegas-golden-knights-26-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020619@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;TZID=Europe/Stockholm:20261228T200000
 DTEND;TZID=Europe/Stockholm:20261228T230000
-SUMMARY:Minnesota Wild – Vegas Golden Knights (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Filip Gustavsson\, Jesper
-  Wallstedt\, Joel Eriksson Ek\, Jonas Brodin\, Rasmus Andersson\, Victor O
- lofsson\, William Karlsson. https://patv.se/match/minnesota-wild-vegas-gol
- den-knights-28-dec/
+SUMMARY:Minnesota Wild – Vegas Golden Knights 4–3 efter förlängning
+DESCRIPTION:NHL. Slutresultat 4–3 efter förlängning. Svenskar: Filip Gu
+ stavsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin\, Rasmus And
+ ersson\, Victor Olofsson\, William Karlsson. https://patv.se/match/minneso
+ ta-wild-vegas-golden-knights-28-dec/
 URL:https://patv.se/match/minnesota-wild-vegas-golden-knights-28-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -206,5 +195,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Rasmus Andersson\, Victor
   Olofsson\, William Karlsson\, Gabriel Landeskog. https://patv.se/match/ve
  gas-golden-knights-colorado-avalanche-2-jan/
 URL:https://patv.se/match/vegas-golden-knights-colorado-avalanche-2-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020678@patv.se
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Europe/Stockholm:20270105T030000
+DTEND;TZID=Europe/Stockholm:20270105T060000
+SUMMARY:Colorado Avalanche – Vegas Golden Knights (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Gabriel Landeskog\, Rasmus Andersson\, Victor Olofsson\, William Karl
+ sson. https://patv.se/match/colorado-avalanche-vegas-golden-knights-4-jan/
+URL:https://patv.se/match/colorado-avalanche-vegas-golden-knights-4-jan/
 END:VEVENT
 END:VCALENDAR

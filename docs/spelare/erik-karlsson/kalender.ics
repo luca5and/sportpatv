@@ -25,19 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020420@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T010000
-DTEND;TZID=Europe/Stockholm:20261129T040000
-SUMMARY:Pittsburgh Penguins – Toronto Maple Leafs 3–2 efter förlängni
- ng
-DESCRIPTION:NHL. Slutresultat 3–2 efter förlängning. Svenskar: Elmer So
- derblom\, Erik Karlsson\, Rickard Rakell\, Oliver Ekman-Larsson\, William 
- Nylander. https://patv.se/match/pittsburgh-penguins-toronto-maple-leafs-28
- -nov/
-URL:https://patv.se/match/pittsburgh-penguins-toronto-maple-leafs-28-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020432@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261201T010000

@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020421@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T010000
-DTEND;TZID=Europe/Stockholm:20261129T040000
-SUMMARY:Carolina Hurricanes – Ottawa Senators 3–2
-DESCRIPTION:NHL. Slutresultat 3–2. Svenskar: Andre Burakovsky\, Fabian Ze
- tterlund\, Linus Ullmark\, Samuel Ersson\, William Eklund. https://patv.se
- /match/carolina-hurricanes-ottawa-senators-28-nov/
-URL:https://patv.se/match/carolina-hurricanes-ottawa-senators-28-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020431@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261201T010000
@@ -156,13 +145,13 @@ URL:https://patv.se/match/carolina-hurricanes-pittsburgh-penguins-26-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020623@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261229T000000Z
 DTSTART;TZID=Europe/Stockholm:20261229T010000
 DTEND;TZID=Europe/Stockholm:20261229T040000
-SUMMARY:Carolina Hurricanes – Tampa Bay Lightning (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Dennis Hildeby\, Pontus H
- olmberg\, Victor Hedman. https://patv.se/match/carolina-hurricanes-tampa-b
- ay-lightning-28-dec/
+SUMMARY:Carolina Hurricanes – Tampa Bay Lightning 6–2
+DESCRIPTION:NHL. Slutresultat 6–2. Svenskar: Dennis Hildeby\, Pontus Holm
+ berg\, Victor Hedman. https://patv.se/match/carolina-hurricanes-tampa-bay-
+ lightning-28-dec/
 URL:https://patv.se/match/carolina-hurricanes-tampa-bay-lightning-28-dec/
 END:VEVENT
 BEGIN:VEVENT

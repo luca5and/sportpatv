@@ -25,19 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020420@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T010000
-DTEND;TZID=Europe/Stockholm:20261129T040000
-SUMMARY:Pittsburgh Penguins – Toronto Maple Leafs 3–2 efter förlängni
- ng
-DESCRIPTION:NHL. Slutresultat 3–2 efter förlängning. Svenskar: Elmer So
- derblom\, Erik Karlsson\, Rickard Rakell\, Oliver Ekman-Larsson\, William 
- Nylander. https://patv.se/match/pittsburgh-penguins-toronto-maple-leafs-28
- -nov/
-URL:https://patv.se/match/pittsburgh-penguins-toronto-maple-leafs-28-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020433@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261201T013000
@@ -207,5 +194,18 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Alexander Wennberg\, Ivar
   Stenberg\, Oliver Ekman Larsson\, William Nylander. https://patv.se/match
  /san-jose-sharks-toronto-maple-leafs-2-jan/
 URL:https://patv.se/match/san-jose-sharks-toronto-maple-leafs-2-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020676@patv.se
+DTSTAMP:20261229T000000Z
+DTSTART;TZID=Europe/Stockholm:20270105T013000
+DTEND;TZID=Europe/Stockholm:20270105T043000
+SUMMARY:Washington Capitals – Toronto Maple Leafs (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Rasmus Sandin\, Timothy Liljegren\, Oliver Ekman Larsson\, William Ny
+ lander. https://patv.se/match/washington-capitals-toronto-maple-leafs-4-ja
+ n/
+URL:https://patv.se/match/washington-capitals-toronto-maple-leafs-4-jan/
 END:VEVENT
 END:VCALENDAR
