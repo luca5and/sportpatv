@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020428@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T200000
-DTEND;TZID=Europe/Stockholm:20261129T230000
-SUMMARY:Chicago Blackhawks – Minnesota Wild 3–2
-DESCRIPTION:NHL. Slutresultat 3–2. Svenskar: Anton Frondell\, Filip Gusta
- vsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin. https://patv.s
- e/match/chicago-blackhawks-minnesota-wild-29-nov/
-URL:https://patv.se/match/chicago-blackhawks-minnesota-wild-29-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020443@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T040000
@@ -197,5 +186,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Filip Gustavsson\, Jesper
  nberg\, Philip Broberg. https://patv.se/match/minnesota-wild-st-louis-blue
  s-2-jan/
 URL:https://patv.se/match/minnesota-wild-st-louis-blues-2-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020689@patv.se
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Stockholm:20270106T040000
+DTEND;TZID=Europe/Stockholm:20270106T070000
+SUMMARY:Anaheim Ducks – Minnesota Wild (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Wahlberg\, Leo Carlsson\, Filip Gustavsson\, Jesper Wallstedt\,
+  Joel Eriksson Ek\, Jonas Brodin. https://patv.se/match/anaheim-ducks-minn
+ esota-wild-5-jan/
+URL:https://patv.se/match/anaheim-ducks-minnesota-wild-5-jan/
 END:VEVENT
 END:VCALENDAR

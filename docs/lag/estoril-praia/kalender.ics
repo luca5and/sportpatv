@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:567363@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T190000
-DTEND;TZID=Europe/Stockholm:20261129T210000
-SUMMARY:Gil Vicente – Estoril Praia 4–1
-DESCRIPTION:Primeira Liga. Slutresultat 4–1. Svenskar: Andre Picornell. h
- ttps://patv.se/match/gil-vicente-estoril-praia-29-nov/
-URL:https://patv.se/match/gil-vicente-estoril-praia-29-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:567370@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T190000

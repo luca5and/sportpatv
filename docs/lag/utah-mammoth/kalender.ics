@@ -157,13 +157,13 @@ URL:https://patv.se/match/los-angeles-kings-utah-mammoth-26-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020634@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Stockholm:20261230T030000
 DTEND;TZID=Europe/Stockholm:20261230T060000
-SUMMARY:Utah Mammoth – New Jersey Devils (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Kevin Stenlund\, Jesper B
- oqvist\, Jesper Bratt. https://patv.se/match/utah-mammoth-new-jersey-devil
- s-29-dec/
+SUMMARY:Utah Mammoth – New Jersey Devils 5–2
+DESCRIPTION:NHL. Slutresultat 5–2. Svenskar: Kevin Stenlund\, Jesper Boqv
+ ist\, Jesper Bratt. https://patv.se/match/utah-mammoth-new-jersey-devils-2
+ 9-dec/
 URL:https://patv.se/match/utah-mammoth-new-jersey-devils-29-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -188,5 +188,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Kevin Stenlund\, Elias Pe
  \, Linus Karlsson\, Tom Willander. https://patv.se/match/utah-mammoth-vanc
  ouver-canucks-2-jan/
 URL:https://patv.se/match/utah-mammoth-vancouver-canucks-2-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020686@patv.se
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Stockholm:20270106T030000
+DTEND;TZID=Europe/Stockholm:20270106T060000
+SUMMARY:Utah Mammoth – Ottawa Senators (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Kevin Stenlund\, André Burakovsky\, Fabian Zetterlund\, Linus Ullmar
+ k\, Samuel Ersson\, William Eklund. https://patv.se/match/utah-mammoth-ott
+ awa-senators-5-jan/
+URL:https://patv.se/match/utah-mammoth-ottawa-senators-5-jan/
 END:VEVENT
 END:VCALENDAR

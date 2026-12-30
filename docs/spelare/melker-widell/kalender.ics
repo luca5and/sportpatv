@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:561976@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T130000
-DTEND;TZID=Europe/Stockholm:20261129T150000
-SUMMARY:Swansea – Cardiff 3–0
-DESCRIPTION:Championship. Slutresultat 3–0. Svenskar: Melker Widell. http
- s://patv.se/match/swansea-cardiff-29-nov/
-URL:https://patv.se/match/swansea-cardiff-29-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:561977@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T133000
@@ -86,12 +76,12 @@ URL:https://patv.se/match/wolverhampton-swansea-26-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:562039@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Stockholm:20261229T204500
 DTEND;TZID=Europe/Stockholm:20261229T224500
-SUMMARY:Swansea – QPR (Viaplay)
-DESCRIPTION:Championship. TV i Sverige: Viaplay. Svenskar: Melker Widell. h
- ttps://patv.se/match/swansea-qpr-29-dec/
+SUMMARY:Swansea – QPR 2–2
+DESCRIPTION:Championship. Slutresultat 2–2. Svenskar: Melker Widell. http
+ s://patv.se/match/swansea-qpr-29-dec/
 URL:https://patv.se/match/swansea-qpr-29-dec/
 END:VEVENT
 BEGIN:VEVENT

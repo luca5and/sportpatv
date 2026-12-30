@@ -156,14 +156,13 @@ URL:https://patv.se/match/new-york-islanders-ottawa-senators-27-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020627@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Stockholm:20261230T010000
 DTEND;TZID=Europe/Stockholm:20261230T040000
-SUMMARY:Ottawa Senators – Dallas Stars (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: André Burakovsky\, Fabia
- n Zetterlund\, Linus Ullmark\, Samuel Ersson\, William Eklund\, Nils Lundk
- vist\, Oskar Bäck. https://patv.se/match/ottawa-senators-dallas-stars-29-
- dec/
+SUMMARY:Ottawa Senators – Dallas Stars 5–2
+DESCRIPTION:NHL. Slutresultat 5–2. Svenskar: Andre Burakovsky\, Fabian Ze
+ tterlund\, Linus Ullmark\, Samuel Ersson\, William Eklund\, Nils Lundkvist
+ \, Oskar Bäck. https://patv.se/match/ottawa-senators-dallas-stars-29-dec/
 URL:https://patv.se/match/ottawa-senators-dallas-stars-29-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -189,5 +188,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Rasmus Sandin\, Timothy L
  Ersson\, William Eklund. https://patv.se/match/washington-capitals-ottawa-
  senators-2-jan/
 URL:https://patv.se/match/washington-capitals-ottawa-senators-2-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020686@patv.se
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Stockholm:20270106T030000
+DTEND;TZID=Europe/Stockholm:20270106T060000
+SUMMARY:Utah Mammoth – Ottawa Senators (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Kevin Stenlund\, André Burakovsky\, Fabian Zetterlund\, Linus Ullmar
+ k\, Samuel Ersson\, William Eklund. https://patv.se/match/utah-mammoth-ott
+ awa-senators-5-jan/
+URL:https://patv.se/match/utah-mammoth-ottawa-senators-5-jan/
 END:VEVENT
 END:VCALENDAR

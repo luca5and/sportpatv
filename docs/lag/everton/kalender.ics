@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:560656@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T130000
-DTEND;TZID=Europe/Stockholm:20261129T150000
-SUMMARY:Everton – Liverpool 1–1
-DESCRIPTION:Premier League. Slutresultat 1–1. Svenskar: Alexander Isak. h
- ttps://patv.se/match/everton-liverpool-29-nov/
-URL:https://patv.se/match/everton-liverpool-29-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:560666@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T211500
@@ -83,5 +73,16 @@ SUMMARY:Leeds United – Everton (Viaplay)
 DESCRIPTION:Premier League. TV i Sverige: Viaplay. Svenskar: Gabriel Gudmun
  dsson. https://patv.se/match/leeds-united-everton-1-jan/
 URL:https://patv.se/match/leeds-united-everton-1-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:560738@patv.se
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Stockholm:20270105T203000
+DTEND;TZID=Europe/Stockholm:20270105T223000
+SUMMARY:Everton – Aston Villa (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Victor Nilsson Lindelöf. https://patv.se/match/everto
+ n-aston-villa-5-jan/
+URL:https://patv.se/match/everton-aston-villa-5-jan/
 END:VEVENT
 END:VCALENDAR

@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020429@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T230000
-DTEND;TZID=Europe/Stockholm:20261130T020000
-SUMMARY:Boston Bruins – Vancouver Canucks 4–3 efter förlängning
-DESCRIPTION:NHL. Slutresultat 4–3 efter förlängning. Svenskar: Elias Li
- ndholm\, Hampus Lindholm\, Elias Pettersson #25\, Elias Pettersson #40\, J
- onathan Lekkerimäki\, Liam Ohgren\, Linus Karlsson\, Tom Willander. https
- ://patv.se/match/boston-bruins-vancouver-canucks-29-nov/
-URL:https://patv.se/match/boston-bruins-vancouver-canucks-29-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020440@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T020000
@@ -210,5 +198,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Isac Lundeström\, Elias
  Lindholm\, Hampus Lindholm. https://patv.se/match/columbus-blue-jackets-bo
  ston-bruins-2-jan/
 URL:https://patv.se/match/columbus-blue-jackets-boston-bruins-2-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020683@patv.se
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Stockholm:20270106T013000
+DTEND;TZID=Europe/Stockholm:20270106T043000
+SUMMARY:Boston Bruins – Buffalo Sabres (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Lindholm\, Hampus Lindholm\, Noah Östlund\, Rasmus Dahlin. htt
+ ps://patv.se/match/boston-bruins-buffalo-sabres-5-jan/
+URL:https://patv.se/match/boston-bruins-buffalo-sabres-5-jan/
 END:VEVENT
 END:VCALENDAR

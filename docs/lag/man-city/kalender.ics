@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:560654@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T173000
-DTEND;TZID=Europe/Stockholm:20261129T193000
-SUMMARY:Arsenal – Man City 2–2
-DESCRIPTION:Premier League. Slutresultat 2–2. Svenskar: Viktor Gyökeres.
-  https://patv.se/match/arsenal-man-city-29-nov/
-URL:https://patv.se/match/arsenal-man-city-29-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:560669@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T203000

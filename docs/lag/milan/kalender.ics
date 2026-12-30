@@ -54,4 +54,14 @@ DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Noel Törnqvist. htt
  ps://patv.se/match/monza-milan-2-jan/
 URL:https://patv.se/match/monza-milan-2-jan/
 END:VEVENT
+BEGIN:VEVENT
+UID:558464@patv.se
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Stockholm:20270105T204500
+DTEND;TZID=Europe/Stockholm:20270105T224500
+SUMMARY:Milan – Fiorentina (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Alieu Njie. https://
+ patv.se/match/milan-fiorentina-5-jan/
+URL:https://patv.se/match/milan-fiorentina-5-jan/
+END:VEVENT
 END:VCALENDAR

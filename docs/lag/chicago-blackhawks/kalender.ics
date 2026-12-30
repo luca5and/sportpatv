@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020428@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T200000
-DTEND;TZID=Europe/Stockholm:20261129T230000
-SUMMARY:Chicago Blackhawks – Minnesota Wild 3–2
-DESCRIPTION:NHL. Slutresultat 3–2. Svenskar: Anton Frondell\, Filip Gusta
- vsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brodin. https://patv.s
- e/match/chicago-blackhawks-minnesota-wild-29-nov/
-URL:https://patv.se/match/chicago-blackhawks-minnesota-wild-29-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020434@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261201T013000
@@ -145,13 +134,13 @@ URL:https://patv.se/match/chicago-blackhawks-philadelphia-flyers-27-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020631@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Stockholm:20261230T020000
 DTEND;TZID=Europe/Stockholm:20261230T050000
-SUMMARY:Chicago Blackhawks – Vegas Golden Knights (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Anton Frondell\, Rasmus A
- ndersson\, Victor Olofsson\, William Karlsson. https://patv.se/match/chica
- go-blackhawks-vegas-golden-knights-29-dec/
+SUMMARY:Chicago Blackhawks – Vegas Golden Knights 2–5
+DESCRIPTION:NHL. Slutresultat 2–5. Svenskar: Anton Frondell\, Rasmus Ande
+ rsson\, Victor Olofsson\, William Karlsson. https://patv.se/match/chicago-
+ blackhawks-vegas-golden-knights-29-dec/
 URL:https://patv.se/match/chicago-blackhawks-vegas-golden-knights-29-dec/
 END:VEVENT
 BEGIN:VEVENT

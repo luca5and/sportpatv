@@ -155,12 +155,12 @@ URL:https://patv.se/match/seattle-kraken-san-jose-sharks-22-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020635@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Stockholm:20261230T034000
 DTEND;TZID=Europe/Stockholm:20261230T064000
-SUMMARY:Seattle Kraken – Philadelphia Flyers (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Adam Larsson. https://pat
- v.se/match/seattle-kraken-philadelphia-flyers-29-dec/
+SUMMARY:Seattle Kraken – Philadelphia Flyers 3–1
+DESCRIPTION:NHL. Slutresultat 3–1. Svenskar: Adam Larsson. https://patv.s
+ e/match/seattle-kraken-philadelphia-flyers-29-dec/
 URL:https://patv.se/match/seattle-kraken-philadelphia-flyers-29-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -197,5 +197,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
   Lekkerimäki\, Liam Öhgren\, Linus Karlsson\, Tom Willander. https://pat
  v.se/match/seattle-kraken-vancouver-canucks-3-jan/
 URL:https://patv.se/match/seattle-kraken-vancouver-canucks-3-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020688@patv.se
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Stockholm:20270106T034000
+DTEND;TZID=Europe/Stockholm:20270106T064000
+SUMMARY:Seattle Kraken – Tampa Bay Lightning (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adam Larsson\, Dennis Hildeby\, Pontus Holmberg\, Victor Hedman. http
+ s://patv.se/match/seattle-kraken-tampa-bay-lightning-5-jan/
+URL:https://patv.se/match/seattle-kraken-tampa-bay-lightning-5-jan/
 END:VEVENT
 END:VCALENDAR

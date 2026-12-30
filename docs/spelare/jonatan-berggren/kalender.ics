@@ -173,13 +173,13 @@ URL:https://patv.se/match/st-louis-blues-new-york-rangers-27-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020633@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Stockholm:20261230T030000
 DTEND;TZID=Europe/Stockholm:20261230T060000
-SUMMARY:Colorado Avalanche – St. Louis Blues (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Gabriel Landeskog\, Jonat
- an Berggren\, Otto Stenberg\, Philip Broberg. https://patv.se/match/colora
- do-avalanche-st-louis-blues-29-dec/
+SUMMARY:Colorado Avalanche – St. Louis Blues 5–3
+DESCRIPTION:NHL. Slutresultat 5–3. Svenskar: Gabriel Landeskog\, Jonatan 
+ Berggren\, Otto Stenberg\, Philip Broberg. https://patv.se/match/colorado-
+ avalanche-st-louis-blues-29-dec/
 URL:https://patv.se/match/colorado-avalanche-st-louis-blues-29-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -216,5 +216,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
   Mikael Backlund. https://patv.se/match/st-louis-blues-calgary-flames-3-ja
  n/
 URL:https://patv.se/match/st-louis-blues-calgary-flames-3-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020681@patv.se
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Stockholm:20270106T010000
+DTEND;TZID=Europe/Stockholm:20270106T040000
+SUMMARY:Carolina Hurricanes – St. Louis Blues (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Jonatan Berggren\, Otto Stenberg\, Philip Broberg. https://patv.se/ma
+ tch/carolina-hurricanes-st-louis-blues-5-jan/
+URL:https://patv.se/match/carolina-hurricanes-st-louis-blues-5-jan/
 END:VEVENT
 END:VCALENDAR

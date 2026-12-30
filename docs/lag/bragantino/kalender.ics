@@ -24,14 +24,4 @@ DTSTART:19701025T030000
 RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:555106@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T223000
-DTEND;TZID=Europe/Stockholm:20261130T003000
-SUMMARY:Internacional – Bragantino 1–0
-DESCRIPTION:Brasileirão. Slutresultat 1–0. Svenskar: Niclas Eliasson. ht
- tps://patv.se/match/internacional-bragantino-29-nov/
-URL:https://patv.se/match/internacional-bragantino-29-nov/
-END:VEVENT
 END:VCALENDAR

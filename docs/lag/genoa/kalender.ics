@@ -44,4 +44,14 @@ DESCRIPTION:Serie A. Slutresultat 0–2. Svenskar: Jesper Karlström. https
  ://patv.se/match/genoa-udinese-20-dec/
 URL:https://patv.se/match/genoa-udinese-20-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558461@patv.se
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Stockholm:20270105T183000
+DTEND;TZID=Europe/Stockholm:20270105T203000
+SUMMARY:Genoa – Monza (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Noel Törnqvist. htt
+ ps://patv.se/match/genoa-monza-5-jan/
+URL:https://patv.se/match/genoa-monza-5-jan/
+END:VEVENT
 END:VCALENDAR

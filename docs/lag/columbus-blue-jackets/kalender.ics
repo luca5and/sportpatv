@@ -180,13 +180,13 @@ URL:https://patv.se/match/columbus-blue-jackets-edmonton-oilers-27-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020626@patv.se
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261230T000000Z
 DTSTART;TZID=Europe/Stockholm:20261230T010000
 DTEND;TZID=Europe/Stockholm:20261230T040000
-SUMMARY:Montréal Canadiens – Columbus Blue Jackets (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Adam Engström\, Oliver K
- apanen\, Isac Lundeström. https://patv.se/match/montreal-canadiens-columb
- us-blue-jackets-29-dec/
+SUMMARY:Montréal Canadiens – Columbus Blue Jackets 3–4
+DESCRIPTION:NHL. Slutresultat 3–4. Svenskar: Adam Engstrom\, Oliver Kapan
+ en\, Isac Lundeström. https://patv.se/match/montreal-canadiens-columbus-b
+ lue-jackets-29-dec/
 URL:https://patv.se/match/montreal-canadiens-columbus-blue-jackets-29-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -221,5 +221,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  kar: Marcus Pettersson\, Mika Zibanejad\, Isac Lundeström. https://patv.s
  e/match/new-york-rangers-columbus-blue-jackets-3-jan/
 URL:https://patv.se/match/new-york-rangers-columbus-blue-jackets-3-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020682@patv.se
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Stockholm:20270106T010000
+DTEND;TZID=Europe/Stockholm:20270106T040000
+SUMMARY:Columbus Blue Jackets – New York Rangers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Isac Lundeström\, Marcus Pettersson\, Mika Zibanejad. https://patv.s
+ e/match/columbus-blue-jackets-new-york-rangers-5-jan/
+URL:https://patv.se/match/columbus-blue-jackets-new-york-rangers-5-jan/
 END:VEVENT
 END:VCALENDAR

@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:560656@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T130000
-DTEND;TZID=Europe/Stockholm:20261129T150000
-SUMMARY:Everton – Liverpool 1–1
-DESCRIPTION:Premier League. Slutresultat 1–1. Svenskar: Alexander Isak. h
- ttps://patv.se/match/everton-liverpool-29-nov/
-URL:https://patv.se/match/everton-liverpool-29-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:560663@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261202T203000
@@ -115,5 +105,16 @@ SUMMARY:Liverpool – Coventry City (Viaplay)
 DESCRIPTION:Premier League. TV i Sverige: Viaplay. Svenskar: Alexander Isak
  . https://patv.se/match/liverpool-coventry-city-2-jan/
 URL:https://patv.se/match/liverpool-coventry-city-2-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:560739@patv.se
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Stockholm:20270105T211500
+DTEND;TZID=Europe/Stockholm:20270105T231500
+SUMMARY:Sunderland – Liverpool (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Melker Ellborg\, Alexander Isak. https://patv.se/match
+ /sunderland-liverpool-5-jan/
+URL:https://patv.se/match/sunderland-liverpool-5-jan/
 END:VEVENT
 END:VCALENDAR

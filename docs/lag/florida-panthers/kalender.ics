@@ -191,4 +191,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
   https://patv.se/match/florida-panthers-montreal-canadiens-2-jan/
 URL:https://patv.se/match/florida-panthers-montreal-canadiens-2-jan/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020685@patv.se
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Stockholm:20270106T020000
+DTEND;TZID=Europe/Stockholm:20270106T050000
+SUMMARY:Calgary Flames – Florida Panthers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Andreas Englund\, Mikael Backlund\, Gustav Forsling\, Jacob Markströ
+ m. https://patv.se/match/calgary-flames-florida-panthers-5-jan/
+URL:https://patv.se/match/calgary-flames-florida-panthers-5-jan/
+END:VEVENT
 END:VCALENDAR

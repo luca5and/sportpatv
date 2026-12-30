@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:558512@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261129T180000
-DTEND;TZID=Europe/Stockholm:20261129T200000
-SUMMARY:Roma – Monza 4–0
-DESCRIPTION:Serie A. Slutresultat 4–0. Svenskar: Noel Törnqvist. https:/
- /patv.se/match/roma-monza-29-nov/
-URL:https://patv.se/match/roma-monza-29-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:558507@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T150000
@@ -73,5 +63,15 @@ SUMMARY:Monza – Milan (TV4 Play)
 DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Noel Törnqvist. htt
  ps://patv.se/match/monza-milan-2-jan/
 URL:https://patv.se/match/monza-milan-2-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:558461@patv.se
+DTSTAMP:20261230T000000Z
+DTSTART;TZID=Europe/Stockholm:20270105T183000
+DTEND;TZID=Europe/Stockholm:20270105T203000
+SUMMARY:Genoa – Monza (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Noel Törnqvist. htt
+ ps://patv.se/match/genoa-monza-5-jan/
+URL:https://patv.se/match/genoa-monza-5-jan/
 END:VEVENT
 END:VCALENDAR
