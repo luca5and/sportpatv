@@ -1,156 +1,6 @@
 {
- "generated": "2026-12-30T14:41+00:00",
+ "generated": "2026-12-30T23:23+00:00",
  "events": [
-  {
-   "id": "560712",
-   "sport": "Fotboll",
-   "competition": "Premier League",
-   "start": "2026-12-30T19:30:00Z",
-   "title": "Fulham – Arsenal",
-   "swedes": [
-    {
-     "name": "Hugo Larsson",
-     "team": "Fulham",
-     "url": "https://sv.wikipedia.org/wiki/Hugo_Larsson_(fotbollsspelare)",
-     "page": "spelare/hugo-larsson/"
-    },
-    {
-     "name": "Jonah Kusi-Asare",
-     "team": "Fulham",
-     "url": "https://sv.wikipedia.org/wiki/Jonah_Kusi-Asare",
-     "page": "spelare/jonah-kusi-asare/"
-    },
-    {
-     "name": "Viktor Gyökeres",
-     "team": "Arsenal",
-     "url": "https://sv.wikipedia.org/wiki/Viktor_Gy%C3%B6keres",
-     "page": "spelare/viktor-gyokeres/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://viaplay.se/sport/fotboll/premier-league",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Fulham",
-     "page": "lag/fulham/"
-    },
-    {
-     "name": "Arsenal",
-     "page": "lag/arsenal/"
-    }
-   ],
-   "page": "match/fulham-arsenal-30-dec/"
-  },
-  {
-   "id": "560717",
-   "sport": "Fotboll",
-   "competition": "Premier League",
-   "start": "2026-12-30T19:30:00Z",
-   "title": "Man United – Sunderland",
-   "swedes": [
-    {
-     "name": "Melker Ellborg",
-     "team": "Sunderland",
-     "url": "https://sv.wikipedia.org/wiki/Melker_Ellborg",
-     "page": "spelare/melker-ellborg/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Prime Video",
-    "channel": null,
-    "source": "https://tvmatchen.nu/sport/fotboll/boxing-day-premier-league-2026",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Man United",
-     "page": "lag/man-united/"
-    },
-    {
-     "name": "Sunderland",
-     "page": "lag/sunderland/"
-    }
-   ],
-   "page": "match/man-united-sunderland-30-dec/"
-  },
-  {
-   "id": "560715",
-   "sport": "Fotboll",
-   "competition": "Premier League",
-   "start": "2026-12-30T19:30:00Z",
-   "title": "Newcastle – Nottingham",
-   "swedes": [
-    {
-     "name": "Anthony Elanga",
-     "team": "Newcastle",
-     "url": "https://sv.wikipedia.org/wiki/Anthony_Elanga",
-     "page": "spelare/anthony-elanga/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://viaplay.se/sport/fotboll/premier-league",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Newcastle",
-     "page": "lag/newcastle/"
-    },
-    {
-     "name": "Nottingham",
-     "page": "lag/nottingham/"
-    }
-   ],
-   "page": "match/newcastle-nottingham-30-dec/"
-  },
-  {
-   "id": "560714",
-   "sport": "Fotboll",
-   "competition": "Premier League",
-   "start": "2026-12-30T20:15:00Z",
-   "title": "Aston Villa – Liverpool",
-   "swedes": [
-    {
-     "name": "Victor Nilsson Lindelöf",
-     "team": "Aston Villa",
-     "url": "https://sv.wikipedia.org/wiki/Victor_Nilsson_Lindel%C3%B6f",
-     "page": "spelare/victor-nilsson-lindelof/"
-    },
-    {
-     "name": "Alexander Isak",
-     "team": "Liverpool",
-     "url": "https://sv.wikipedia.org/wiki/Alexander_Isak",
-     "page": "spelare/alexander-isak/"
-    }
-   ],
-   "tv": {
-    "status": "confirmed",
-    "service": "Viaplay",
-    "channel": null,
-    "source": "https://viaplay.se/sport/fotboll/premier-league",
-    "note": null
-   },
-   "teams": [
-    {
-     "name": "Aston Villa",
-     "page": "lag/aston-villa/"
-    },
-    {
-     "name": "Liverpool",
-     "page": "lag/liverpool/"
-    }
-   ],
-   "page": "match/aston-villa-liverpool-30-dec/"
-  },
   {
    "id": "nhl-2026020637",
    "sport": "Ishockey",
@@ -6368,6 +6218,132 @@
     }
    ],
    "page": "match/anaheim-ducks-toronto-maple-leafs-29-dec/"
+  },
+  {
+   "id": "560712",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-30T19:30:00Z",
+   "title": "Fulham – Arsenal",
+   "score": "1–2",
+   "swedes": [
+    {
+     "name": "Hugo Larsson",
+     "team": "Fulham",
+     "url": "https://sv.wikipedia.org/wiki/Hugo_Larsson_(fotbollsspelare)",
+     "page": "spelare/hugo-larsson/"
+    },
+    {
+     "name": "Jonah Kusi-Asare",
+     "team": "Fulham",
+     "url": "https://sv.wikipedia.org/wiki/Jonah_Kusi-Asare",
+     "page": "spelare/jonah-kusi-asare/"
+    },
+    {
+     "name": "Viktor Gyökeres",
+     "team": "Arsenal",
+     "url": "https://sv.wikipedia.org/wiki/Viktor_Gy%C3%B6keres",
+     "page": "spelare/viktor-gyokeres/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Fulham",
+     "page": "lag/fulham/"
+    },
+    {
+     "name": "Arsenal",
+     "page": "lag/arsenal/"
+    }
+   ],
+   "page": "match/fulham-arsenal-30-dec/"
+  },
+  {
+   "id": "560717",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-30T19:30:00Z",
+   "title": "Man United – Sunderland",
+   "score": "2–0",
+   "swedes": [
+    {
+     "name": "Melker Ellborg",
+     "team": "Sunderland",
+     "url": "https://sv.wikipedia.org/wiki/Melker_Ellborg",
+     "page": "spelare/melker-ellborg/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Man United",
+     "page": "lag/man-united/"
+    },
+    {
+     "name": "Sunderland",
+     "page": "lag/sunderland/"
+    }
+   ],
+   "page": "match/man-united-sunderland-30-dec/"
+  },
+  {
+   "id": "560715",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-30T19:30:00Z",
+   "title": "Newcastle – Nottingham",
+   "score": "2–2",
+   "swedes": [
+    {
+     "name": "Anthony Elanga",
+     "team": "Newcastle",
+     "url": "https://sv.wikipedia.org/wiki/Anthony_Elanga",
+     "page": "spelare/anthony-elanga/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Newcastle",
+     "page": "lag/newcastle/"
+    },
+    {
+     "name": "Nottingham",
+     "page": "lag/nottingham/"
+    }
+   ],
+   "page": "match/newcastle-nottingham-30-dec/"
+  },
+  {
+   "id": "560714",
+   "sport": "Fotboll",
+   "competition": "Premier League",
+   "start": "2026-12-30T20:15:00Z",
+   "title": "Aston Villa – Liverpool",
+   "score": "2–5",
+   "swedes": [
+    {
+     "name": "Victor Nilsson-Lindelöf",
+     "team": "Aston Villa",
+     "url": "https://sv.wikipedia.org/wiki/Victor_Nilsson_Lindel%C3%B6f",
+     "page": "spelare/victor-nilsson-lindelof/"
+    },
+    {
+     "name": "Alexander Isak",
+     "team": "Liverpool",
+     "url": "https://sv.wikipedia.org/wiki/Alexander_Isak",
+     "page": "spelare/alexander-isak/"
+    }
+   ],
+   "teams": [
+    {
+     "name": "Aston Villa",
+     "page": "lag/aston-villa/"
+    },
+    {
+     "name": "Liverpool",
+     "page": "lag/liverpool/"
+    }
+   ],
+   "page": "match/aston-villa-liverpool-30-dec/"
   }
  ]
 }

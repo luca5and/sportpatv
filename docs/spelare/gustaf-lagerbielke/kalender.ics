@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:567359@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261130T211500
-DTEND;TZID=Europe/Stockholm:20261130T231500
-SUMMARY:Casa Pia – Braga 1–1
-DESCRIPTION:Primeira Liga. Slutresultat 1–1. Svenskar: Gustaf Lagerbielke
- . https://patv.se/match/casa-pia-braga-30-nov/
-URL:https://patv.se/match/casa-pia-braga-30-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:567372@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261205T213000

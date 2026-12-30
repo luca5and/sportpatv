@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020435@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261201T033000
-DTEND;TZID=Europe/Stockholm:20261201T063000
-SUMMARY:Utah Mammoth – Montréal Canadiens 1–0 efter förlängning
-DESCRIPTION:NHL. Slutresultat 1–0 efter förlängning. Svenskar: Kevin St
- enlund\, Adam Engstrom\, Oliver Kapanen. https://patv.se/match/utah-mammot
- h-montreal-canadiens-30-nov/
-URL:https://patv.se/match/utah-mammoth-montreal-canadiens-30-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020447@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261203T033000

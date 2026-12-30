@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020434@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261201T013000
-DTEND;TZID=Europe/Stockholm:20261201T043000
-SUMMARY:Winnipeg Jets – Chicago Blackhawks 2–3
-DESCRIPTION:NHL. Slutresultat 2–3. Svenskar: Elias Salomonsson\, Isak Ros
- en\, Viggo Björck\, Anton Frondell. https://patv.se/match/winnipeg-jets-c
- hicago-blackhawks-30-nov/
-URL:https://patv.se/match/winnipeg-jets-chicago-blackhawks-30-nov/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020454@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T020000
