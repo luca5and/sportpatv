@@ -74,4 +74,15 @@ DESCRIPTION:Premier League. TV i Sverige: Viaplay. Svenskar: Dejan Kulusevs
  ki\, Lucas Bergvall. https://patv.se/match/man-city-tottenham-3-jan/
 URL:https://patv.se/match/man-city-tottenham-3-jan/
 END:VEVENT
+BEGIN:VEVENT
+UID:560733@patv.se
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Stockholm:20270106T211500
+DTEND;TZID=Europe/Stockholm:20270106T231500
+SUMMARY:Leeds United – Man City (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Gabriel Gudmundsson. https://patv.se/match/leeds-unite
+ d-man-city-6-jan/
+URL:https://patv.se/match/leeds-united-man-city-6-jan/
+END:VEVENT
 END:VCALENDAR

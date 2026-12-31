@@ -34,4 +34,14 @@ DESCRIPTION:Serie A. Slutresultat 2–3. Svenskar: Jesper Karlström. https
  ://patv.se/match/udinese-frosinone-11-dec/
 URL:https://patv.se/match/udinese-frosinone-11-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558459@patv.se
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Stockholm:20270106T150000
+DTEND;TZID=Europe/Stockholm:20270106T170000
+SUMMARY:Frosinone – Bologna (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Emil Holm. https://p
+ atv.se/match/frosinone-bologna-6-jan/
+URL:https://patv.se/match/frosinone-bologna-6-jan/
+END:VEVENT
 END:VCALENDAR

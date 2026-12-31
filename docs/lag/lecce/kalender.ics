@@ -34,4 +34,14 @@ DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Adrian Lahdo. https:
  //patv.se/match/como-1907-lecce-3-jan/
 URL:https://patv.se/match/como-1907-lecce-3-jan/
 END:VEVENT
+BEGIN:VEVENT
+UID:558468@patv.se
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Stockholm:20270106T150000
+DTEND;TZID=Europe/Stockholm:20270106T170000
+SUMMARY:Lecce – Parma (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Pontus Almqvist. htt
+ ps://patv.se/match/lecce-parma-6-jan/
+URL:https://patv.se/match/lecce-parma-6-jan/
+END:VEVENT
 END:VCALENDAR

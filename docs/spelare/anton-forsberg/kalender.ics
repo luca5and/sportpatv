@@ -176,13 +176,13 @@ URL:https://patv.se/match/vancouver-canucks-los-angeles-kings-28-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020641@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Stockholm:20261231T040000
 DTEND;TZID=Europe/Stockholm:20261231T070000
-SUMMARY:Los Angeles Kings – Toronto Maple Leafs (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Adrian Kempe\, Andre Lee\
- , Anton Forsberg\, Erik Gustafsson\, Oliver Ekman Larsson\, William Nyland
- er. https://patv.se/match/los-angeles-kings-toronto-maple-leafs-30-dec/
+SUMMARY:Los Angeles Kings – Toronto Maple Leafs 3–2
+DESCRIPTION:NHL. Slutresultat 3–2. Svenskar: Adrian Kempe\, Andre Lee\, A
+ nton Forsberg\, Erik Gustafsson\, Oliver Ekman-Larsson\, William Nylander.
+  https://patv.se/match/los-angeles-kings-toronto-maple-leafs-30-dec/
 URL:https://patv.se/match/los-angeles-kings-toronto-maple-leafs-30-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -206,5 +206,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Adrian Kempe\, Andre Lee\
  , Anton Forsberg\, Erik Gustafsson. https://patv.se/match/los-angeles-king
  s-philadelphia-flyers-4-jan/
 URL:https://patv.se/match/los-angeles-kings-philadelphia-flyers-4-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020692@patv.se
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Stockholm:20270107T040000
+DTEND;TZID=Europe/Stockholm:20270107T070000
+SUMMARY:Los Angeles Kings – Washington Capitals (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Adrian Kempe\, Andre Lee\, Anton Forsberg\, Erik Gustafsson\, Rasmus 
+ Sandin\, Timothy Liljegren. https://patv.se/match/los-angeles-kings-washin
+ gton-capitals-6-jan/
+URL:https://patv.se/match/los-angeles-kings-washington-capitals-6-jan/
 END:VEVENT
 END:VCALENDAR

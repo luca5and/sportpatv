@@ -74,4 +74,14 @@ DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Adrian Lahdo. https:
  //patv.se/match/como-1907-lecce-3-jan/
 URL:https://patv.se/match/como-1907-lecce-3-jan/
 END:VEVENT
+BEGIN:VEVENT
+UID:558466@patv.se
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Stockholm:20270106T180000
+DTEND;TZID=Europe/Stockholm:20270106T200000
+SUMMARY:Atalanta – Como 1907 (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Isak Hien\, Adrian L
+ ahdo. https://patv.se/match/atalanta-como-1907-6-jan/
+URL:https://patv.se/match/atalanta-como-1907-6-jan/
+END:VEVENT
 END:VCALENDAR
