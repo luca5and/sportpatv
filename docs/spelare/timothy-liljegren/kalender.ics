@@ -173,13 +173,13 @@ URL:https://patv.se/match/new-york-islanders-washington-capitals-30-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020645@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Stockholm:20261231T200000
 DTEND;TZID=Europe/Stockholm:20261231T230000
 SUMMARY:Columbus Blue Jackets – Washington Capitals (Disney+)
-DESCRIPTION:NHL. TV i Sverige: Disney+ (bör sändas). Svenskar: Isac Lunde
- ström\, Rasmus Sandin\, Timothy Liljegren. https://patv.se/match/columbus
- -blue-jackets-washington-capitals-31-dec/
+DESCRIPTION:NHL. TV i Sverige: Disney+. Svenskar: Isac Lundeström\, Rasmus
+  Sandin\, Timothy Liljegren. https://patv.se/match/columbus-blue-jackets-w
+ ashington-capitals-31-dec/
 URL:https://patv.se/match/columbus-blue-jackets-washington-capitals-31-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -196,15 +196,13 @@ URL:https://patv.se/match/washington-capitals-ottawa-senators-2-jan/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020676@patv.se
-DTSTAMP:20261229T000000Z
+DTSTAMP:20261231T000000Z
 DTSTART;TZID=Europe/Stockholm:20270105T013000
 DTEND;TZID=Europe/Stockholm:20270105T043000
-SUMMARY:Washington Capitals – Toronto Maple Leafs (Viaplay eller Disney+?
- )
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Rasmus Sandin\, Timothy Liljegren\, Oliver Ekman Larsson\, William Ny
- lander. https://patv.se/match/washington-capitals-toronto-maple-leafs-4-ja
- n/
+SUMMARY:Washington Capitals – Toronto Maple Leafs (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Rasmus Sandin\, Timothy L
+ iljegren\, Oliver Ekman Larsson\, William Nylander. https://patv.se/match/
+ washington-capitals-toronto-maple-leafs-4-jan/
 URL:https://patv.se/match/washington-capitals-toronto-maple-leafs-4-jan/
 END:VEVENT
 END:VCALENDAR
