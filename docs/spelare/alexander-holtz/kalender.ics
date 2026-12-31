@@ -35,4 +35,49 @@ DESCRIPTION:NHL. Slutresultat 6–1. Svenskar: Alexander Holtz\, Rasmus And
  .se/match/vegas-golden-knights-utah-mammoth-3-dec/
 URL:https://patv.se/match/vegas-golden-knights-utah-mammoth-3-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020631@patv.se
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Stockholm:20261230T020000
+DTEND;TZID=Europe/Stockholm:20261230T050000
+SUMMARY:Chicago Blackhawks – Vegas Golden Knights 2–5
+DESCRIPTION:NHL. Slutresultat 2–5. Svenskar: Anton Frondell\, Alexander H
+ oltz\, Rasmus Andersson\, Victor Olofsson\, William Karlsson. https://patv
+ .se/match/chicago-blackhawks-vegas-golden-knights-29-dec/
+URL:https://patv.se/match/chicago-blackhawks-vegas-golden-knights-29-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020646@patv.se
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Stockholm:20261231T210000
+DTEND;TZID=Europe/Stockholm:20270101T000000
+SUMMARY:Vegas Golden Knights – St. Louis Blues (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Alexander Holtz\, Rasmus 
+ Andersson\, Victor Olofsson\, William Karlsson\, Jonatan Berggren\, Otto S
+ tenberg\, Philip Broberg. https://patv.se/match/vegas-golden-knights-st-lo
+ uis-blues-31-dec/
+URL:https://patv.se/match/vegas-golden-knights-st-louis-blues-31-dec/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020667@patv.se
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Stockholm:20270103T040000
+DTEND;TZID=Europe/Stockholm:20270103T070000
+SUMMARY:Vegas Golden Knights – Colorado Avalanche (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Alexander Holtz\, Rasmus 
+ Andersson\, Victor Olofsson\, William Karlsson\, Gabriel Landeskog. https:
+ //patv.se/match/vegas-golden-knights-colorado-avalanche-2-jan/
+URL:https://patv.se/match/vegas-golden-knights-colorado-avalanche-2-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020678@patv.se
+DTSTAMP:20261231T000000Z
+DTSTART;TZID=Europe/Stockholm:20270105T030000
+DTEND;TZID=Europe/Stockholm:20270105T060000
+SUMMARY:Colorado Avalanche – Vegas Golden Knights (Viaplay)
+DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Gabriel Landeskog\, Alexa
+ nder Holtz\, Rasmus Andersson\, Victor Olofsson\, William Karlsson. https:
+ //patv.se/match/colorado-avalanche-vegas-golden-knights-4-jan/
+URL:https://patv.se/match/colorado-avalanche-vegas-golden-knights-4-jan/
+END:VEVENT
 END:VCALENDAR

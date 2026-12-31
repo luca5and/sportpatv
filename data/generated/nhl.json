@@ -5865,7 +5865,7 @@
    "id": "2026020642",
    "score": null,
    "start": "2026-12-31T19:00:00Z",
-   "state": "FUT",
+   "state": "PRE",
    "type": 2
   },
   {
@@ -5882,7 +5882,7 @@
    "id": "2026020643",
    "score": null,
    "start": "2026-12-31T19:00:00Z",
-   "state": "FUT",
+   "state": "PRE",
    "type": 2
   },
   {
@@ -5899,7 +5899,7 @@
    "id": "2026020644",
    "score": null,
    "start": "2026-12-31T19:00:00Z",
-   "state": "FUT",
+   "state": "PRE",
    "type": 2
   },
   {
@@ -5916,7 +5916,7 @@
    "id": "2026020645",
    "score": null,
    "start": "2026-12-31T19:00:00Z",
-   "state": "FUT",
+   "state": "PRE",
    "type": 2
   },
   {
@@ -7577,6 +7577,12 @@
     "name": "Kevin Bahl"
    },
    {
+    "born": "2005-09-20",
+    "country": "RUS",
+    "id": 8485012,
+    "name": "Kirill Zarubin"
+   },
+   {
     "born": "1999-11-19",
     "country": "SVK",
     "id": 8481028,
@@ -8617,12 +8623,6 @@
     "name": "Brian Dumoulin"
    },
    {
-    "born": "2006-05-20",
-    "country": "CAN",
-    "id": 8484857,
-    "name": "Carter George"
-   },
-   {
     "born": "1993-12-21",
     "country": "CAN",
     "id": 8476879,
@@ -8839,6 +8839,12 @@
     "country": "USA",
     "id": 8480800,
     "name": "Quinn Hughes"
+   },
+   {
+    "born": "2004-03-30",
+    "country": "CAN",
+    "id": 8483478,
+    "name": "Rieger Lorenz"
    },
    {
     "born": "1994-09-20",
@@ -10659,12 +10665,6 @@
     "name": "Max Crozier"
    },
    {
-    "born": "1999-06-04",
-    "country": "USA",
-    "id": 8481720,
-    "name": "Nick Abruzzese"
-   },
-   {
     "born": "1999-03-09",
     "country": "SWE",
     "id": 8480995,
@@ -11201,6 +11201,12 @@
     "name": "Adin Hill"
    },
    {
+    "born": "2002-01-23",
+    "country": "SWE",
+    "id": 8482125,
+    "name": "Alexander Holtz"
+   },
+   {
     "born": "2003-06-26",
     "country": "CAN",
     "id": 8483890,
@@ -11247,12 +11253,6 @@
     "country": "CAN",
     "id": 8478468,
     "name": "Jeremy Lauzon"
-   },
-   {
-    "born": "1999-03-31",
-    "country": "DNK",
-    "id": 8480007,
-    "name": "Jonas Rondbjerg"
    },
    {
     "born": "1999-07-22",
@@ -11325,12 +11325,6 @@
     "country": "SWE",
     "id": 8478109,
     "name": "Victor Olofsson"
-   },
-   {
-    "born": "2004-01-02",
-    "country": "SVK",
-    "id": 8485138,
-    "name": "Viliam Kmec"
    },
    {
     "born": "1993-01-08",
