@@ -54,6 +54,32 @@
    }
   },
   {
+   "id": "560712",
+   "start": "2026-12-30T19:30:00Z",
+   "status": "FINISHED",
+   "matchday": 18,
+   "competition": {
+    "code": "PL",
+    "name": "Premier League"
+   },
+   "home": {
+    "id": 63,
+    "name": "Fulham FC",
+    "shortName": "Fulham",
+    "tla": "FUL"
+   },
+   "away": {
+    "id": 57,
+    "name": "Arsenal FC",
+    "shortName": "Arsenal",
+    "tla": "ARS"
+   },
+   "score": {
+    "home": 1,
+    "away": 2
+   }
+  },
+  {
    "id": "560721",
    "start": "2026-12-30T19:30:00Z",
    "status": "FINISHED",
@@ -103,32 +129,6 @@
    "score": {
     "home": 2,
     "away": 0
-   }
-  },
-  {
-   "id": "560712",
-   "start": "2026-12-30T19:30:00Z",
-   "status": "FINISHED",
-   "matchday": 18,
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "home": {
-    "id": 63,
-    "name": "Fulham FC",
-    "shortName": "Fulham",
-    "tla": "FUL"
-   },
-   "away": {
-    "id": 57,
-    "name": "Arsenal FC",
-    "shortName": "Arsenal",
-    "tla": "ARS"
-   },
-   "score": {
-    "home": 1,
-    "away": 2
    }
   },
   {
@@ -212,7 +212,7 @@
   {
    "id": "562059",
    "start": "2027-01-01T12:30:00Z",
-   "status": "SCHEDULED",
+   "status": "IN_PLAY",
    "matchday": 25,
    "competition": {
     "code": "ELC",
@@ -229,6 +229,29 @@
     "name": "Wolverhampton Wanderers FC",
     "shortName": "Wolverhampton",
     "tla": "WOL"
+   },
+   "score": null
+  },
+  {
+   "id": "562057",
+   "start": "2027-01-01T15:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 25,
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "home": {
+    "id": 72,
+    "name": "Swansea City AFC",
+    "shortName": "Swansea",
+    "tla": "SWA"
+   },
+   "away": {
+    "id": 348,
+    "name": "Charlton Athletic FC",
+    "shortName": "Charlton",
+    "tla": "CHA"
    },
    "score": null
   },
@@ -321,29 +344,6 @@
     "name": "Queens Park Rangers FC",
     "shortName": "QPR",
     "tla": "QPR"
-   },
-   "score": null
-  },
-  {
-   "id": "562057",
-   "start": "2027-01-01T15:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 25,
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "home": {
-    "id": 72,
-    "name": "Swansea City AFC",
-    "shortName": "Swansea",
-    "tla": "SWA"
-   },
-   "away": {
-    "id": 348,
-    "name": "Charlton Athletic FC",
-    "shortName": "Charlton",
-    "tla": "CHA"
    },
    "score": null
   },
@@ -578,29 +578,6 @@
    "score": null
   },
   {
-   "id": "558478",
-   "start": "2027-01-02T14:00:00Z",
-   "status": "TIMED",
-   "matchday": 17,
-   "competition": {
-    "code": "SA",
-    "name": "Serie A"
-   },
-   "home": {
-    "id": 99,
-    "name": "ACF Fiorentina",
-    "shortName": "Fiorentina",
-    "tla": "FIO"
-   },
-   "away": {
-    "id": 110,
-    "name": "SS Lazio",
-    "shortName": "Lazio",
-    "tla": "LAZ"
-   },
-   "score": null
-  },
-  {
    "id": "558474",
    "start": "2027-01-02T14:00:00Z",
    "status": "TIMED",
@@ -624,6 +601,29 @@
    "score": null
   },
   {
+   "id": "558478",
+   "start": "2027-01-02T14:00:00Z",
+   "status": "TIMED",
+   "matchday": 17,
+   "competition": {
+    "code": "SA",
+    "name": "Serie A"
+   },
+   "home": {
+    "id": 99,
+    "name": "ACF Fiorentina",
+    "shortName": "Fiorentina",
+    "tla": "FIO"
+   },
+   "away": {
+    "id": 110,
+    "name": "SS Lazio",
+    "shortName": "Lazio",
+    "tla": "LAZ"
+   },
+   "score": null
+  },
+  {
    "id": "560726",
    "start": "2027-01-02T15:00:00Z",
    "status": "TIMED",
@@ -643,52 +643,6 @@
     "name": "Hull City AFC",
     "shortName": "Hull City",
     "tla": "HUL"
-   },
-   "score": null
-  },
-  {
-   "id": "560727",
-   "start": "2027-01-02T15:00:00Z",
-   "status": "TIMED",
-   "matchday": 19,
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "home": {
-    "id": 64,
-    "name": "Liverpool FC",
-    "shortName": "Liverpool",
-    "tla": "LIV"
-   },
-   "away": {
-    "id": 1076,
-    "name": "Coventry City FC",
-    "shortName": "Coventry City",
-    "tla": "COV"
-   },
-   "score": null
-  },
-  {
-   "id": "560723",
-   "start": "2027-01-02T15:00:00Z",
-   "status": "TIMED",
-   "matchday": 19,
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "home": {
-    "id": 402,
-    "name": "Brentford FC",
-    "shortName": "Brentford",
-    "tla": "BRE"
-   },
-   "away": {
-    "id": 354,
-    "name": "Crystal Palace FC",
-    "shortName": "Crystal Palace",
-    "tla": "CRY"
    },
    "score": null
   },
@@ -735,6 +689,52 @@
     "name": "Ipswich Town FC",
     "shortName": "Ipswich Town",
     "tla": "IPS"
+   },
+   "score": null
+  },
+  {
+   "id": "560727",
+   "start": "2027-01-02T15:00:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "competition": {
+    "code": "PL",
+    "name": "Premier League"
+   },
+   "home": {
+    "id": 64,
+    "name": "Liverpool FC",
+    "shortName": "Liverpool",
+    "tla": "LIV"
+   },
+   "away": {
+    "id": 1076,
+    "name": "Coventry City FC",
+    "shortName": "Coventry City",
+    "tla": "COV"
+   },
+   "score": null
+  },
+  {
+   "id": "560723",
+   "start": "2027-01-02T15:00:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "competition": {
+    "code": "PL",
+    "name": "Premier League"
+   },
+   "home": {
+    "id": 402,
+    "name": "Brentford FC",
+    "shortName": "Brentford",
+    "tla": "BRE"
+   },
+   "away": {
+    "id": 354,
+    "name": "Crystal Palace FC",
+    "shortName": "Crystal Palace",
+    "tla": "CRY"
    },
    "score": null
   },
@@ -877,52 +877,6 @@
    "score": null
   },
   {
-   "id": "559588",
-   "start": "2027-01-02T20:00:00Z",
-   "status": "TIMED",
-   "matchday": 15,
-   "competition": {
-    "code": "FL1",
-    "name": "Ligue 1"
-   },
-   "home": {
-    "id": 531,
-    "name": "ES Troyes AC",
-    "shortName": "Troyes",
-    "tla": "ETR"
-   },
-   "away": {
-    "id": 529,
-    "name": "Stade Rennais FC 1901",
-    "shortName": "Stade Rennais",
-    "tla": "REN"
-   },
-   "score": null
-  },
-  {
-   "id": "559590",
-   "start": "2027-01-02T20:00:00Z",
-   "status": "TIMED",
-   "matchday": 15,
-   "competition": {
-    "code": "FL1",
-    "name": "Ligue 1"
-   },
-   "home": {
-    "id": 548,
-    "name": "AS Monaco FC",
-    "shortName": "Monaco",
-    "tla": "ASM"
-   },
-   "away": {
-    "id": 522,
-    "name": "OGC Nice",
-    "shortName": "Nice",
-    "tla": "NIC"
-   },
-   "score": null
-  },
-  {
    "id": "564805",
    "start": "2027-01-02T20:00:00Z",
    "status": "TIMED",
@@ -965,6 +919,52 @@
     "name": "AJ Auxerre",
     "shortName": "Auxerre",
     "tla": "AJA"
+   },
+   "score": null
+  },
+  {
+   "id": "559588",
+   "start": "2027-01-02T20:00:00Z",
+   "status": "TIMED",
+   "matchday": 15,
+   "competition": {
+    "code": "FL1",
+    "name": "Ligue 1"
+   },
+   "home": {
+    "id": 531,
+    "name": "ES Troyes AC",
+    "shortName": "Troyes",
+    "tla": "ETR"
+   },
+   "away": {
+    "id": 529,
+    "name": "Stade Rennais FC 1901",
+    "shortName": "Stade Rennais",
+    "tla": "REN"
+   },
+   "score": null
+  },
+  {
+   "id": "559590",
+   "start": "2027-01-02T20:00:00Z",
+   "status": "TIMED",
+   "matchday": 15,
+   "competition": {
+    "code": "FL1",
+    "name": "Ligue 1"
+   },
+   "home": {
+    "id": 548,
+    "name": "AS Monaco FC",
+    "shortName": "Monaco",
+    "tla": "ASM"
+   },
+   "away": {
+    "id": 522,
+    "name": "OGC Nice",
+    "shortName": "Nice",
+    "tla": "NIC"
    },
    "score": null
   },
