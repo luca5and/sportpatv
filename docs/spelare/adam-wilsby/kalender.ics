@@ -207,4 +207,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Adam Edström\, Adam Wils
  rs-5-jan/
 URL:https://patv.se/match/nashville-predators-edmonton-oilers-5-jan/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020699@patv.se
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Stockholm:20270108T010000
+DTEND;TZID=Europe/Stockholm:20270108T040000
+SUMMARY:Winnipeg Jets – Nashville Predators (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Salomonsson\, Isak Rosén\, Viggo Björck\, Adam Edström\, Ada
+ m Wilsby\, Filip Forsberg\, Nils Höglander. https://patv.se/match/winnipe
+ g-jets-nashville-predators-7-jan/
+URL:https://patv.se/match/winnipeg-jets-nashville-predators-7-jan/
+END:VEVENT
 END:VCALENDAR

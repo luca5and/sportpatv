@@ -175,4 +175,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Adrian Kempe\, Andre Lee\
  s-philadelphia-flyers-4-jan/
 URL:https://patv.se/match/los-angeles-kings-philadelphia-flyers-4-jan/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020697@patv.se
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Stockholm:20270108T010000
+DTEND;TZID=Europe/Stockholm:20270108T040000
+SUMMARY:Philadelphia Flyers – Toronto Maple Leafs (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Oliver Ekman Larsson\, William Nylander. https://patv.se/match/philad
+ elphia-flyers-toronto-maple-leafs-7-jan/
+URL:https://patv.se/match/philadelphia-flyers-toronto-maple-leafs-7-jan/
+END:VEVENT
 END:VCALENDAR

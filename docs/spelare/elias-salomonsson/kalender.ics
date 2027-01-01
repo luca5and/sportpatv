@@ -162,13 +162,13 @@ URL:https://patv.se/match/winnipeg-jets-san-jose-sharks-28-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020648@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Stockholm:20270101T020000
 DTEND;TZID=Europe/Stockholm:20270101T050000
-SUMMARY:Calgary Flames – Winnipeg Jets (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Andreas Englund\, Mikael 
- Backlund\, Elias Salomonsson\, Isak Rosén\, Viggo Björck. https://patv.s
- e/match/calgary-flames-winnipeg-jets-31-dec/
+SUMMARY:Calgary Flames – Winnipeg Jets 5–2
+DESCRIPTION:NHL. Slutresultat 5–2. Svenskar: Andreas Englund\, Mikael Bac
+ klund\, Elias Salomonsson\, Isak Rosen\, Viggo Björck. https://patv.se/ma
+ tch/calgary-flames-winnipeg-jets-31-dec/
 URL:https://patv.se/match/calgary-flames-winnipeg-jets-31-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -192,5 +192,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Noah Östlund\, Rasmus Da
  hlin\, Elias Salomonsson\, Isak Rosén\, Viggo Björck. https://patv.se/ma
  tch/buffalo-sabres-winnipeg-jets-4-jan/
 URL:https://patv.se/match/buffalo-sabres-winnipeg-jets-4-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020699@patv.se
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Stockholm:20270108T010000
+DTEND;TZID=Europe/Stockholm:20270108T040000
+SUMMARY:Winnipeg Jets – Nashville Predators (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Salomonsson\, Isak Rosén\, Viggo Björck\, Adam Edström\, Ada
+ m Wilsby\, Filip Forsberg\, Nils Höglander. https://patv.se/match/winnipe
+ g-jets-nashville-predators-7-jan/
+URL:https://patv.se/match/winnipeg-jets-nashville-predators-7-jan/
 END:VEVENT
 END:VCALENDAR

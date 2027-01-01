@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020441@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261202T020000
-DTEND;TZID=Europe/Stockholm:20261202T050000
-SUMMARY:Edmonton Oilers – Buffalo Sabres 3–2 efter straffar
-DESCRIPTION:NHL. Slutresultat 3–2 efter straffar. Svenskar: Filip Halland
- er\, Mattias Ekholm\, Mattias Janmark\, Noah Ostlund\, Rasmus Dahlin. http
- s://patv.se/match/edmonton-oilers-buffalo-sabres-1-dec/
-URL:https://patv.se/match/edmonton-oilers-buffalo-sabres-1-dec/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020456@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T020000
@@ -204,5 +193,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Adam Edström\, Adam Wils
  , Mattias Janmark. https://patv.se/match/nashville-predators-edmonton-oile
  rs-5-jan/
 URL:https://patv.se/match/nashville-predators-edmonton-oilers-5-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020701@patv.se
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Stockholm:20270108T020000
+DTEND;TZID=Europe/Stockholm:20270108T050000
+SUMMARY:Edmonton Oilers – Florida Panthers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Filip Hållander\, Mattias Ekholm\, Mattias Janmark\, Gustav Forsling
+ \, Jacob Markström. https://patv.se/match/edmonton-oilers-florida-panther
+ s-7-jan/
+URL:https://patv.se/match/edmonton-oilers-florida-panthers-7-jan/
 END:VEVENT
 END:VCALENDAR

@@ -64,4 +64,15 @@ DESCRIPTION:Premier League. TV i Sverige: Prime Video. Svenskar: Yasin Ayar
  i. https://patv.se/match/brighton-hove-man-united-2-jan/
 URL:https://patv.se/match/brighton-hove-man-united-2-jan/
 END:VEVENT
+BEGIN:VEVENT
+UID:560734@patv.se
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Stockholm:20270107T210000
+DTEND;TZID=Europe/Stockholm:20270107T230000
+SUMMARY:Man United – Newcastle (Viaplay eller Prime Video?)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
+ räftat). Svenskar: Anthony Elanga. https://patv.se/match/man-united-newca
+ stle-7-jan/
+URL:https://patv.se/match/man-united-newcastle-7-jan/
+END:VEVENT
 END:VCALENDAR

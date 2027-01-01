@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020442@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261202T034000
-DTEND;TZID=Europe/Stockholm:20261202T064000
-SUMMARY:Seattle Kraken – Dallas Stars 2–4
-DESCRIPTION:NHL. Slutresultat 2–4. Svenskar: Adam Larsson\, Nils Lundkvis
- t\, Oskar Bäck. https://patv.se/match/seattle-kraken-dallas-stars-1-dec/
-URL:https://patv.se/match/seattle-kraken-dallas-stars-1-dec/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020457@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T040000

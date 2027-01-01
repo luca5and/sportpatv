@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020441@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261202T020000
-DTEND;TZID=Europe/Stockholm:20261202T050000
-SUMMARY:Edmonton Oilers – Buffalo Sabres 3–2 efter straffar
-DESCRIPTION:NHL. Slutresultat 3–2 efter straffar. Svenskar: Filip Halland
- er\, Mattias Ekholm\, Mattias Janmark\, Noah Ostlund\, Rasmus Dahlin. http
- s://patv.se/match/edmonton-oilers-buffalo-sabres-1-dec/
-URL:https://patv.se/match/edmonton-oilers-buffalo-sabres-1-dec/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020455@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T020000

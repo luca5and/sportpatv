@@ -34,4 +34,14 @@ DESCRIPTION:Serie A. Slutresultat 4–1. Svenskar: Pontus Almqvist. https:/
  /patv.se/match/sassuolo-parma-19-dec/
 URL:https://patv.se/match/sassuolo-parma-19-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558460@patv.se
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Stockholm:20270107T183000
+DTEND;TZID=Europe/Stockholm:20270107T203000
+SUMMARY:Sassuolo – Udinese (TV4 Play)
+DESCRIPTION:Serie A. TV i Sverige: TV4 Play. Svenskar: Jesper Karlström. h
+ ttps://patv.se/match/sassuolo-udinese-7-jan/
+URL:https://patv.se/match/sassuolo-udinese-7-jan/
+END:VEVENT
 END:VCALENDAR

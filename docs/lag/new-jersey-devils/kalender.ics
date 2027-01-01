@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020437@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261202T013000
-DTEND;TZID=Europe/Stockholm:20261202T043000
-SUMMARY:New Jersey Devils – San Jose Sharks 5–2
-DESCRIPTION:NHL. Slutresultat 5–2. Svenskar: Jesper Boqvist\, Jesper Brat
- t\, Alexander Wennberg\, Ivar Stenberg. https://patv.se/match/new-jersey-d
- evils-san-jose-sharks-1-dec/
-URL:https://patv.se/match/new-jersey-devils-san-jose-sharks-1-dec/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020449@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T010000
@@ -212,5 +201,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Alexander Wennberg\, Ivar
   Stenberg\, Jesper Boqvist\, Jesper Bratt. https://patv.se/match/san-jose-
  sharks-new-jersey-devils-4-jan/
 URL:https://patv.se/match/san-jose-sharks-new-jersey-devils-4-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020695@patv.se
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Stockholm:20270108T010000
+DTEND;TZID=Europe/Stockholm:20270108T040000
+SUMMARY:New Jersey Devils – Columbus Blue Jackets (Viaplay eller Disney+?
+ )
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Jesper Boqvist\, Jesper Bratt\, Isac Lundeström. https://patv.se/mat
+ ch/new-jersey-devils-columbus-blue-jackets-7-jan/
+URL:https://patv.se/match/new-jersey-devils-columbus-blue-jackets-7-jan/
 END:VEVENT
 END:VCALENDAR

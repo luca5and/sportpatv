@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020436@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261202T010000
-DTEND;TZID=Europe/Stockholm:20261202T040000
-SUMMARY:Detroit Red Wings – Calgary Flames 1–3
-DESCRIPTION:NHL. Slutresultat 1–3. Svenskar: Albert Johansson\, Andreas E
- nglund\, Anton Johansson\, Lucas Raymond\, Viktor Arvidsson\, William Wall
- inder\, Mikael Backlund. https://patv.se/match/detroit-red-wings-calgary-f
- lames-1-dec/
-URL:https://patv.se/match/detroit-red-wings-calgary-flames-1-dec/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020450@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T010000
@@ -193,14 +181,13 @@ URL:https://patv.se/match/new-york-rangers-detroit-red-wings-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020643@patv.se
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Stockholm:20261231T200000
 DTEND;TZID=Europe/Stockholm:20261231T230000
-SUMMARY:Detroit Red Wings – Carolina Hurricanes (Disney+)
-DESCRIPTION:NHL. TV i Sverige: Disney+ (bör sändas). Svenskar: Albert Joh
- ansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\, Viktor Arvids
- son\, William Wallinder. https://patv.se/match/detroit-red-wings-carolina-
- hurricanes-31-dec/
+SUMMARY:Detroit Red Wings – Carolina Hurricanes 3–5
+DESCRIPTION:NHL. Slutresultat 3–5. Svenskar: Albert Johansson\, Anton Joh
+ ansson\, Lucas Raymond\, Simon Edvinsson\, Viktor Arvidsson\, William Wall
+ inder. https://patv.se/match/detroit-red-wings-carolina-hurricanes-31-dec/
 URL:https://patv.se/match/detroit-red-wings-carolina-hurricanes-31-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -227,5 +214,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Nils Lundkvist\, Oskar B
  n\, Viktor Arvidsson\, William Wallinder. https://patv.se/match/dallas-sta
  rs-detroit-red-wings-4-jan/
 URL:https://patv.se/match/dallas-stars-detroit-red-wings-4-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020694@patv.se
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Stockholm:20270108T010000
+DTEND;TZID=Europe/Stockholm:20270108T040000
+SUMMARY:Detroit Red Wings – Utah Mammoth (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Albert Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\
+ , Viktor Arvidsson\, William Wallinder\, Kevin Stenlund. https://patv.se/m
+ atch/detroit-red-wings-utah-mammoth-7-jan/
+URL:https://patv.se/match/detroit-red-wings-utah-mammoth-7-jan/
 END:VEVENT
 END:VCALENDAR

@@ -25,18 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020439@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261202T010000
-DTEND;TZID=Europe/Stockholm:20261202T040000
-SUMMARY:Washington Capitals – Vancouver Canucks 3–0
-DESCRIPTION:NHL. Slutresultat 3–0. Svenskar: Rasmus Sandin\, Timothy Lilj
- egren\, Elias Pettersson #25\, Elias Pettersson #40\, Jonathan Lekkerimäk
- i\, Liam Ohgren\, Linus Karlsson\, Tom Willander. https://patv.se/match/wa
- shington-capitals-vancouver-canucks-1-dec/
-URL:https://patv.se/match/washington-capitals-vancouver-canucks-1-dec/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020456@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T020000
@@ -172,13 +160,13 @@ URL:https://patv.se/match/new-york-islanders-washington-capitals-30-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020645@patv.se
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Stockholm:20261231T200000
 DTEND;TZID=Europe/Stockholm:20261231T230000
-SUMMARY:Columbus Blue Jackets – Washington Capitals (Disney+)
-DESCRIPTION:NHL. TV i Sverige: Disney+. Svenskar: Isac Lundeström\, Rasmus
-  Sandin\, Timothy Liljegren. https://patv.se/match/columbus-blue-jackets-w
- ashington-capitals-31-dec/
+SUMMARY:Columbus Blue Jackets – Washington Capitals 3–8
+DESCRIPTION:NHL. Slutresultat 3–8. Svenskar: Isac Lundeström\, Rasmus Sa
+ ndin\, Timothy Liljegren. https://patv.se/match/columbus-blue-jackets-wash
+ ington-capitals-31-dec/
 URL:https://patv.se/match/columbus-blue-jackets-washington-capitals-31-dec/
 END:VEVENT
 BEGIN:VEVENT

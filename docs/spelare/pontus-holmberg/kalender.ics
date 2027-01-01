@@ -186,13 +186,13 @@ URL:https://patv.se/match/tampa-bay-lightning-nashville-predators-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020644@patv.se
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Stockholm:20261231T200000
 DTEND;TZID=Europe/Stockholm:20261231T230000
-SUMMARY:Tampa Bay Lightning – Montréal Canadiens (Disney+)
-DESCRIPTION:NHL. TV i Sverige: Disney+ (bör sändas). Svenskar: Dennis Hil
- deby\, Pontus Holmberg\, Victor Hedman\, Adam Engström\, Oliver Kapanen. 
- https://patv.se/match/tampa-bay-lightning-montreal-canadiens-31-dec/
+SUMMARY:Tampa Bay Lightning – Montréal Canadiens 1–4
+DESCRIPTION:NHL. Slutresultat 1–4. Svenskar: Dennis Hildeby\, Pontus Holm
+ berg\, Victor Hedman\, Adam Engstrom\, Oliver Kapanen. https://patv.se/mat
+ ch/tampa-bay-lightning-montreal-canadiens-31-dec/
 URL:https://patv.se/match/tampa-bay-lightning-montreal-canadiens-31-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -217,5 +217,18 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Adam Larsson\, Dennis Hil
  deby\, Pontus Holmberg\, Victor Hedman. https://patv.se/match/seattle-krak
  en-tampa-bay-lightning-5-jan/
 URL:https://patv.se/match/seattle-kraken-tampa-bay-lightning-5-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020702@patv.se
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Stockholm:20270108T030000
+DTEND;TZID=Europe/Stockholm:20270108T060000
+SUMMARY:Vancouver Canucks – Tampa Bay Lightning (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Elias Pettersson #25\, Elias Pettersson #40\, Jonathan Lekkerimäki\,
+  Liam Öhgren\, Linus Karlsson\, Tom Willander\, Dennis Hildeby\, Pontus H
+ olmberg\, Victor Hedman. https://patv.se/match/vancouver-canucks-tampa-bay
+ -lightning-7-jan/
+URL:https://patv.se/match/vancouver-canucks-tampa-bay-lightning-7-jan/
 END:VEVENT
 END:VCALENDAR

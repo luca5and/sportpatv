@@ -165,4 +165,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Adam Engström\, Oliver K
  blackhawks-4-jan/
 URL:https://patv.se/match/montreal-canadiens-chicago-blackhawks-4-jan/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020696@patv.se
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Stockholm:20270108T010000
+DTEND;TZID=Europe/Stockholm:20270108T040000
+SUMMARY:New York Rangers – Chicago Blackhawks (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Marcus Pettersson\, Mika Zibanejad\, Anton Frondell. https://patv.se/
+ match/new-york-rangers-chicago-blackhawks-7-jan/
+URL:https://patv.se/match/new-york-rangers-chicago-blackhawks-7-jan/
+END:VEVENT
 END:VCALENDAR

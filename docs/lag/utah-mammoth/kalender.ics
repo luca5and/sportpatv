@@ -157,12 +157,12 @@ URL:https://patv.se/match/utah-mammoth-new-jersey-devils-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020647@patv.se
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Stockholm:20270101T000000
 DTEND;TZID=Europe/Stockholm:20270101T030000
-SUMMARY:Utah Mammoth – Colorado Avalanche (Disney+)
-DESCRIPTION:NHL. TV i Sverige: Disney+. Svenskar: Kevin Stenlund\, Gabriel 
- Landeskog. https://patv.se/match/utah-mammoth-colorado-avalanche-31-dec/
+SUMMARY:Utah Mammoth – Colorado Avalanche 2–1
+DESCRIPTION:NHL. Slutresultat 2–1. Svenskar: Kevin Stenlund\, Gabriel Lan
+ deskog. https://patv.se/match/utah-mammoth-colorado-avalanche-31-dec/
 URL:https://patv.se/match/utah-mammoth-colorado-avalanche-31-dec/
 END:VEVENT
 BEGIN:VEVENT
@@ -187,5 +187,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Kevin Stenlund\, André B
  urakovsky\, Fabian Zetterlund\, Linus Ullmark\, Samuel Ersson\, William Ek
  lund. https://patv.se/match/utah-mammoth-ottawa-senators-5-jan/
 URL:https://patv.se/match/utah-mammoth-ottawa-senators-5-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020694@patv.se
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Stockholm:20270108T010000
+DTEND;TZID=Europe/Stockholm:20270108T040000
+SUMMARY:Detroit Red Wings – Utah Mammoth (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Albert Johansson\, Anton Johansson\, Lucas Raymond\, Simon Edvinsson\
+ , Viktor Arvidsson\, William Wallinder\, Kevin Stenlund. https://patv.se/m
+ atch/detroit-red-wings-utah-mammoth-7-jan/
+URL:https://patv.se/match/detroit-red-wings-utah-mammoth-7-jan/
 END:VEVENT
 END:VCALENDAR

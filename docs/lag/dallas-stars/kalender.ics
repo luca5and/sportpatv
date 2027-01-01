@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020442@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261202T034000
-DTEND;TZID=Europe/Stockholm:20261202T064000
-SUMMARY:Seattle Kraken – Dallas Stars 2–4
-DESCRIPTION:NHL. Slutresultat 2–4. Svenskar: Adam Larsson\, Nils Lundkvis
- t\, Oskar Bäck. https://patv.se/match/seattle-kraken-dallas-stars-1-dec/
-URL:https://patv.se/match/seattle-kraken-dallas-stars-1-dec/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020457@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T040000
@@ -157,13 +147,13 @@ URL:https://patv.se/match/ottawa-senators-dallas-stars-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020649@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270101T000000Z
 DTSTART;TZID=Europe/Stockholm:20270101T030000
 DTEND;TZID=Europe/Stockholm:20270101T060000
-SUMMARY:Dallas Stars – New York Rangers (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Nils Lundkvist\, Oskar B
- äck\, Marcus Pettersson\, Mika Zibanejad. https://patv.se/match/dallas-st
- ars-new-york-rangers-31-dec/
+SUMMARY:Dallas Stars – New York Rangers 4–5
+DESCRIPTION:NHL. Slutresultat 4–5. Svenskar: Nils Lundkvist\, Oskar Bäck
+ \, Marcus Pettersson\, Mika Zibanejad. https://patv.se/match/dallas-stars-
+ new-york-rangers-31-dec/
 URL:https://patv.se/match/dallas-stars-new-york-rangers-31-dec/
 END:VEVENT
 BEGIN:VEVENT

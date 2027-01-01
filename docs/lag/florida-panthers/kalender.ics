@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020438@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261202T010000
-DTEND;TZID=Europe/Stockholm:20261202T040000
-SUMMARY:New York Islanders – Florida Panthers 3–6
-DESCRIPTION:NHL. Slutresultat 3–6. Svenskar: Emil Heineman\, Pierre Engva
- ll\, Simon Holmstrom\, Victor Eklund\, Gustav Forsling\, Jacob Markstrom. 
- https://patv.se/match/new-york-islanders-florida-panthers-1-dec/
-URL:https://patv.se/match/new-york-islanders-florida-panthers-1-dec/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020448@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261204T010000
@@ -201,5 +190,17 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Andreas Englund\, Mikael
  Backlund\, Gustav Forsling\, Jacob Markström. https://patv.se/match/calga
  ry-flames-florida-panthers-5-jan/
 URL:https://patv.se/match/calgary-flames-florida-panthers-5-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020701@patv.se
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=Europe/Stockholm:20270108T020000
+DTEND;TZID=Europe/Stockholm:20270108T050000
+SUMMARY:Edmonton Oilers – Florida Panthers (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Filip Hållander\, Mattias Ekholm\, Mattias Janmark\, Gustav Forsling
+ \, Jacob Markström. https://patv.se/match/edmonton-oilers-florida-panther
+ s-7-jan/
+URL:https://patv.se/match/edmonton-oilers-florida-panthers-7-jan/
 END:VEVENT
 END:VCALENDAR
