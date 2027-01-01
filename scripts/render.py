@@ -733,7 +733,7 @@ def render_index(events, registry, updated):
         "{{UPDATED_TOP}}": UPDATED_TOP,
         "{{PAGE_JSONLD}}": json_ld(webpage_ld("Svenskar på TV idag", SITE["base_url"] + "/")),
         "{{SITE_JSONLD}}": json_ld({"@context": "https://schema.org", "@type": "WebSite",
-                                    "name": SITE["name"], "alternateName": ["patv.se", "Svenskar på TV"],
+                                    "name": SITE["name"], "alternateName": ["PåTV", "patv", "patv.se", "Svenskar på TV"],
                                     "url": SITE["base_url"] + "/", "inLanguage": "sv-SE"}),
         "{{LIST}}": "".join(event_html(e) for e in first),
         "{{PLAYER_LINKS}}": links,
