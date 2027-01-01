@@ -348,6 +348,29 @@
    "score": null
   },
   {
+   "id": "562056",
+   "start": "2027-01-01T15:00:00Z",
+   "status": "SCHEDULED",
+   "matchday": 25,
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "home": {
+    "id": 68,
+    "name": "Norwich City FC",
+    "shortName": "Norwich",
+    "tla": "NOR"
+   },
+   "away": {
+    "id": 1126,
+    "name": "Lincoln City FC",
+    "shortName": "Lincoln City",
+    "tla": "LIN"
+   },
+   "score": null
+  },
+  {
    "id": "562058",
    "start": "2027-01-01T15:00:00Z",
    "status": "SCHEDULED",
@@ -436,29 +459,6 @@
     "name": "West Ham United FC",
     "shortName": "West Ham",
     "tla": "WHU"
-   },
-   "score": null
-  },
-  {
-   "id": "562056",
-   "start": "2027-01-01T15:00:00Z",
-   "status": "SCHEDULED",
-   "matchday": 25,
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "home": {
-    "id": 68,
-    "name": "Norwich City FC",
-    "shortName": "Norwich",
-    "tla": "NOR"
-   },
-   "away": {
-    "id": 1126,
-    "name": "Lincoln City FC",
-    "shortName": "Lincoln City",
-    "tla": "LIN"
    },
    "score": null
   },
