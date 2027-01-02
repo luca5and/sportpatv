@@ -28,32 +28,6 @@
    }
   },
   {
-   "id": "562054",
-   "start": "2027-01-01T15:00:00Z",
-   "status": "FINISHED",
-   "matchday": 25,
-   "competition": {
-    "code": "ELC",
-    "name": "Championship"
-   },
-   "home": {
-    "id": 332,
-    "name": "Birmingham City FC",
-    "shortName": "Birmingham",
-    "tla": "BIR"
-   },
-   "away": {
-    "id": 325,
-    "name": "Portsmouth FC",
-    "shortName": "Portsmouth",
-    "tla": "POR"
-   },
-   "score": {
-    "home": 2,
-    "away": 1
-   }
-  },
-  {
    "id": "562050",
    "start": "2027-01-01T15:00:00Z",
    "status": "FINISHED",
@@ -158,7 +132,7 @@
    }
   },
   {
-   "id": "562049",
+   "id": "562054",
    "start": "2027-01-01T15:00:00Z",
    "status": "FINISHED",
    "matchday": 25,
@@ -167,19 +141,19 @@
     "name": "Championship"
    },
    "home": {
-    "id": 343,
-    "name": "Middlesbrough FC",
-    "shortName": "Middlesbrough",
-    "tla": "MID"
+    "id": 332,
+    "name": "Birmingham City FC",
+    "shortName": "Birmingham",
+    "tla": "BIR"
    },
    "away": {
-    "id": 1081,
-    "name": "Preston North End FC",
-    "shortName": "Preston NE",
-    "tla": "PNE"
+    "id": 325,
+    "name": "Portsmouth FC",
+    "shortName": "Portsmouth",
+    "tla": "POR"
    },
    "score": {
-    "home": 7,
+    "home": 2,
     "away": 1
    }
   },
@@ -284,6 +258,32 @@
    },
    "score": {
     "home": 1,
+    "away": 1
+   }
+  },
+  {
+   "id": "562049",
+   "start": "2027-01-01T15:00:00Z",
+   "status": "FINISHED",
+   "matchday": 25,
+   "competition": {
+    "code": "ELC",
+    "name": "Championship"
+   },
+   "home": {
+    "id": 343,
+    "name": "Middlesbrough FC",
+    "shortName": "Middlesbrough",
+    "tla": "MID"
+   },
+   "away": {
+    "id": 1081,
+    "name": "Preston North End FC",
+    "shortName": "Preston NE",
+    "tla": "PNE"
+   },
+   "score": {
+    "home": 7,
     "away": 1
    }
   },
@@ -455,29 +455,6 @@
    "score": null
   },
   {
-   "id": "560725",
-   "start": "2027-01-02T15:00:00Z",
-   "status": "TIMED",
-   "matchday": 19,
-   "competition": {
-    "code": "PL",
-    "name": "Premier League"
-   },
-   "home": {
-    "id": 57,
-    "name": "Arsenal FC",
-    "shortName": "Arsenal",
-    "tla": "ARS"
-   },
-   "away": {
-    "id": 349,
-    "name": "Ipswich Town FC",
-    "shortName": "Ipswich Town",
-    "tla": "IPS"
-   },
-   "score": null
-  },
-  {
    "id": "560727",
    "start": "2027-01-02T15:00:00Z",
    "status": "TIMED",
@@ -543,6 +520,29 @@
     "name": "Fulham FC",
     "shortName": "Fulham",
     "tla": "FUL"
+   },
+   "score": null
+  },
+  {
+   "id": "560725",
+   "start": "2027-01-02T15:00:00Z",
+   "status": "TIMED",
+   "matchday": 19,
+   "competition": {
+    "code": "PL",
+    "name": "Premier League"
+   },
+   "home": {
+    "id": 57,
+    "name": "Arsenal FC",
+    "shortName": "Arsenal",
+    "tla": "ARS"
+   },
+   "away": {
+    "id": 349,
+    "name": "Ipswich Town FC",
+    "shortName": "Ipswich Town",
+    "tla": "IPS"
    },
    "score": null
   },
