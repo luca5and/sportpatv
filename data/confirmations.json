@@ -1298,6 +1298,77 @@
       "single_source": true,
       "note": "En källa – visas som troligt.",
       "checked": "2026-12-31"
+    },
+    "nhl-2026020655": {
+      "title": "Detroit – Edmonton, 2 jan 21.30",
+      "service": "Disney+",
+      "channel": null,
+      "source": "https://www.disneyplus.com/sv-se",
+      "checked": "2027-01-02"
+    },
+    "nhl-2026020657": {
+      "title": "Tampa Bay – Buffalo, 3 jan 01.00",
+      "service": "Disney+",
+      "channel": null,
+      "source": "https://hurbra.se/hockey-pa-tv-idag/",
+      "single_source": true,
+      "note": "En källa – visas som troligt.",
+      "checked": "2027-01-02"
+    },
+    "560739": {
+      "title": "Sunderland – Liverpool, PL omg 20",
+      "service": "Prime Video",
+      "channel": null,
+      "source": "https://www.tvmatchen.nu/match/sunderland-liverpool-fc-1914917",
+      "source_2": "https://viaplay.se/sport/fotboll/premier-league (enda matchen i omgången som saknas i Viaplays tablå)",
+      "competition": "PL",
+      "matchday": 20,
+      "checked": "2027-01-02"
+    },
+    "560740": {
+      "title": "Crystal Palace FC – Chelsea FC, PL omg 20",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 20,
+      "checked": "2027-01-02"
+    },
+    "560737": {
+      "title": "Fulham FC – Tottenham Hotspur FC, PL omg 20",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 20,
+      "checked": "2027-01-02"
+    },
+    "560741": {
+      "title": "Ipswich Town FC – Coventry City FC, PL omg 20",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 20,
+      "checked": "2027-01-02"
+    },
+    "560733": {
+      "title": "Leeds United FC – Manchester City FC, PL omg 20",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 20,
+      "checked": "2027-01-02"
+    },
+    "560734": {
+      "title": "Manchester United FC – Newcastle United FC, PL omg 20",
+      "service": "Viaplay",
+      "channel": null,
+      "source": "https://viaplay.se/sport/fotboll/premier-league",
+      "competition": "PL",
+      "matchday": 20,
+      "checked": "2027-01-02"
     }
   }
 }
