@@ -203,4 +203,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Elias Lindholm\, Hampus L
  ns-buffalo-sabres-5-jan/
 URL:https://patv.se/match/boston-bruins-buffalo-sabres-5-jan/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020704@patv.se
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Stockholm:20270109T010000
+DTEND;TZID=Europe/Stockholm:20270109T040000
+SUMMARY:Columbus Blue Jackets – Buffalo Sabres (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Isac Lundeström\, Noah Östlund\, Rasmus Dahlin. https://patv.se/mat
+ ch/columbus-blue-jackets-buffalo-sabres-8-jan/
+URL:https://patv.se/match/columbus-blue-jackets-buffalo-sabres-8-jan/
+END:VEVENT
 END:VCALENDAR

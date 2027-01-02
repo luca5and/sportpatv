@@ -204,4 +204,15 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
  gton-capitals-6-jan/
 URL:https://patv.se/match/los-angeles-kings-washington-capitals-6-jan/
 END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020708@patv.se
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Stockholm:20270109T040000
+DTEND;TZID=Europe/Stockholm:20270109T070000
+SUMMARY:San Jose Sharks – Washington Capitals (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Alexander Wennberg\, Ivar Stenberg\, Rasmus Sandin\, Timothy Liljegre
+ n. https://patv.se/match/san-jose-sharks-washington-capitals-8-jan/
+URL:https://patv.se/match/san-jose-sharks-washington-capitals-8-jan/
+END:VEVENT
 END:VCALENDAR

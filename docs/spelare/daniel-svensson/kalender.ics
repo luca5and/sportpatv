@@ -64,4 +64,14 @@ DESCRIPTION:Bundesliga. Slutresultat 2–0. Svenskar: Daniel Svensson. http
  s://patv.se/match/rb-leipzig-dortmund-19-dec/
 URL:https://patv.se/match/rb-leipzig-dortmund-19-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:565908@patv.se
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Stockholm:20270108T203000
+DTEND;TZID=Europe/Stockholm:20270108T223000
+SUMMARY:Dortmund – Mainz (Viaplay)
+DESCRIPTION:Bundesliga. TV i Sverige: Viaplay. Svenskar: Daniel Svensson. h
+ ttps://patv.se/match/dortmund-mainz-8-jan/
+URL:https://patv.se/match/dortmund-mainz-8-jan/
+END:VEVENT
 END:VCALENDAR

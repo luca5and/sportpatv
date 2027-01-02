@@ -138,13 +138,13 @@ URL:https://patv.se/match/anaheim-ducks-toronto-maple-leafs-29-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020652@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Stockholm:20270101T220000
 DTEND;TZID=Europe/Stockholm:20270102T010000
-SUMMARY:Anaheim Ducks – New Jersey Devils (Viaplay)
-DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Anton Wahlberg\, Leo Carl
- sson\, Jesper Boqvist\, Jesper Bratt. https://patv.se/match/anaheim-ducks-
- new-jersey-devils-1-jan/
+SUMMARY:Anaheim Ducks – New Jersey Devils 3–1
+DESCRIPTION:NHL. Slutresultat 3–1. Svenskar: Anton Wahlberg\, Leo Carlsso
+ n\, Jesper Boqvist\, Jesper Bratt. https://patv.se/match/anaheim-ducks-new
+ -jersey-devils-1-jan/
 URL:https://patv.se/match/anaheim-ducks-new-jersey-devils-1-jan/
 END:VEVENT
 BEGIN:VEVENT
@@ -167,5 +167,16 @@ DESCRIPTION:NHL. TV i Sverige: Viaplay. Svenskar: Anton Wahlberg\, Leo Carl
  sson\, Filip Gustavsson\, Jesper Wallstedt\, Joel Eriksson Ek\, Jonas Brod
  in. https://patv.se/match/anaheim-ducks-minnesota-wild-5-jan/
 URL:https://patv.se/match/anaheim-ducks-minnesota-wild-5-jan/
+END:VEVENT
+BEGIN:VEVENT
+UID:nhl-2026020707@patv.se
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Stockholm:20270109T040000
+DTEND;TZID=Europe/Stockholm:20270109T070000
+SUMMARY:Anaheim Ducks – Dallas Stars (Viaplay eller Disney+?)
+DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
+ kar: Anton Wahlberg\, Leo Carlsson\, Nils Lundkvist\, Oskar Bäck. https:/
+ /patv.se/match/anaheim-ducks-dallas-stars-8-jan/
+URL:https://patv.se/match/anaheim-ducks-dallas-stars-8-jan/
 END:VEVENT
 END:VCALENDAR

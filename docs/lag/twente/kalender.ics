@@ -34,4 +34,14 @@ DESCRIPTION:Eredivisie. Slutresultat 3–2. Svenskar: Victor Edvardsen. htt
  ps://patv.se/match/go-ahead-twente-6-dec/
 URL:https://patv.se/match/go-ahead-twente-6-dec/
 END:VEVENT
+BEGIN:VEVENT
+UID:558791@patv.se
+DTSTAMP:20270102T000000Z
+DTSTART;TZID=Europe/Stockholm:20270108T200000
+DTEND;TZID=Europe/Stockholm:20270108T220000
+SUMMARY:Twente – Sittard (Viaplay)
+DESCRIPTION:Eredivisie. TV i Sverige: Viaplay. Svenskar: Kristoffer Peterso
+ n. https://patv.se/match/twente-sittard-8-jan/
+URL:https://patv.se/match/twente-sittard-8-jan/
+END:VEVENT
 END:VCALENDAR
