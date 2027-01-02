@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:560669@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261202T203000
-DTEND;TZID=Europe/Stockholm:20261202T223000
-SUMMARY:Man City – Leeds United 2–0
-DESCRIPTION:Premier League. Slutresultat 2–0. Svenskar: Gabriel Gudmundss
- on. https://patv.se/match/man-city-leeds-united-2-dec/
-URL:https://patv.se/match/man-city-leeds-united-2-dec/
-END:VEVENT
-BEGIN:VEVENT
 UID:575415@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261208T210000
@@ -76,13 +66,12 @@ URL:https://patv.se/match/man-city-tottenham-3-jan/
 END:VEVENT
 BEGIN:VEVENT
 UID:560733@patv.se
-DTSTAMP:20261231T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Stockholm:20270106T211500
 DTEND;TZID=Europe/Stockholm:20270106T231500
-SUMMARY:Leeds United – Man City (Viaplay eller Prime Video?)
-DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
- räftat). Svenskar: Gabriel Gudmundsson. https://patv.se/match/leeds-unite
- d-man-city-6-jan/
+SUMMARY:Leeds United – Man City (Viaplay)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay. Svenskar: Gabriel Gudmun
+ dsson. https://patv.se/match/leeds-united-man-city-6-jan/
 URL:https://patv.se/match/leeds-united-man-city-6-jan/
 END:VEVENT
 END:VCALENDAR

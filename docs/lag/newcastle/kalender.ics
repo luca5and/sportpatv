@@ -25,16 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:560670@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261202T211500
-DTEND;TZID=Europe/Stockholm:20261202T231500
-SUMMARY:Newcastle – Man United 2–1
-DESCRIPTION:Premier League. Slutresultat 2–1. Svenskar: Anthony Elanga. h
- ttps://patv.se/match/newcastle-man-united-2-dec/
-URL:https://patv.se/match/newcastle-man-united-2-dec/
-END:VEVENT
-BEGIN:VEVENT
 UID:560675@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T150000
@@ -96,13 +86,12 @@ URL:https://patv.se/match/chelsea-newcastle-3-jan/
 END:VEVENT
 BEGIN:VEVENT
 UID:560734@patv.se
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Stockholm:20270107T210000
 DTEND;TZID=Europe/Stockholm:20270107T230000
-SUMMARY:Man United – Newcastle (Viaplay eller Prime Video?)
-DESCRIPTION:Premier League. TV i Sverige: Viaplay eller Prime Video (ej bek
- räftat). Svenskar: Anthony Elanga. https://patv.se/match/man-united-newca
- stle-7-jan/
+SUMMARY:Man United – Newcastle (Viaplay)
+DESCRIPTION:Premier League. TV i Sverige: Viaplay. Svenskar: Anthony Elanga
+ . https://patv.se/match/man-united-newcastle-7-jan/
 URL:https://patv.se/match/man-united-newcastle-7-jan/
 END:VEVENT
 END:VCALENDAR

@@ -25,17 +25,6 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:nhl-2026020445@patv.se
-DTSTAMP:20261228T000000Z
-DTSTART;TZID=Europe/Stockholm:20261203T013000
-DTEND;TZID=Europe/Stockholm:20261203T043000
-SUMMARY:Montréal Canadiens – Tampa Bay Lightning 1–2
-DESCRIPTION:NHL. Slutresultat 1–2. Svenskar: Adam Engstrom\, Oliver Kapan
- en\, Dennis Hildeby\, Pontus Holmberg\, Victor Hedman. https://patv.se/mat
- ch/montreal-canadiens-tampa-bay-lightning-2-dec/
-URL:https://patv.se/match/montreal-canadiens-tampa-bay-lightning-2-dec/
-END:VEVENT
-BEGIN:VEVENT
 UID:nhl-2026020469@patv.se
 DTSTAMP:20261228T000000Z
 DTSTART;TZID=Europe/Stockholm:20261206T010000
@@ -197,14 +186,13 @@ URL:https://patv.se/match/tampa-bay-lightning-montreal-canadiens-31-dec/
 END:VEVENT
 BEGIN:VEVENT
 UID:nhl-2026020657@patv.se
-DTSTAMP:20261228T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;TZID=Europe/Stockholm:20270103T010000
 DTEND;TZID=Europe/Stockholm:20270103T040000
-SUMMARY:Tampa Bay Lightning – Buffalo Sabres (Viaplay eller Disney+?)
-DESCRIPTION:NHL. TV i Sverige: Viaplay eller Disney+ (ej bekräftat). Svens
- kar: Dennis Hildeby\, Pontus Holmberg\, Victor Hedman\, Noah Östlund\, Ra
- smus Dahlin. https://patv.se/match/tampa-bay-lightning-buffalo-sabres-2-ja
- n/
+SUMMARY:Tampa Bay Lightning – Buffalo Sabres (Disney+)
+DESCRIPTION:NHL. TV i Sverige: Disney+ (bör sändas). Svenskar: Dennis Hil
+ deby\, Pontus Holmberg\, Victor Hedman\, Noah Östlund\, Rasmus Dahlin. ht
+ tps://patv.se/match/tampa-bay-lightning-buffalo-sabres-2-jan/
 URL:https://patv.se/match/tampa-bay-lightning-buffalo-sabres-2-jan/
 END:VEVENT
 BEGIN:VEVENT
